@@ -1,5 +1,5 @@
 {
-  "version": "dict_v1.2.58",
+  "version": "dict_v1.2.61",
   "tags": [
     {
       "tagId": "pos.phase.standing",
@@ -31,6 +31,9 @@
         "en": [
           "standing"
         ],
+        "ja": [
+          "スタンディング"
+        ],
         "ko": [
           "스탠딩"
         ],
@@ -46,6 +49,7 @@
       },
       "aliases": [
         "standing",
+        "スタンディング",
         "스탠딩",
         "em pé",
         "de pie",
@@ -136,6 +140,10 @@
         ],
         "fr": [
           "garde fermée"
+        ],
+        "ar": [
+          "الحارس المغلق",
+          "المغلق"
         ]
       },
       "aliases": [
@@ -145,7 +153,9 @@
         "클로즈드 가드",
         "guarda fechada",
         "guardia cerrada",
-        "garde fermée"
+        "garde fermée",
+        "الحارس المغلق",
+        "المغلق"
       ]
     },
     {
@@ -279,6 +289,9 @@
           "dessus open garde",
           "dessous open garde",
           "dessous open gard"
+        ],
+        "ar": [
+          "الحارس المفتوح"
         ]
       },
       "aliases": [
@@ -295,7 +308,8 @@
         "garde ouverte",
         "dessus open garde",
         "dessous open garde",
-        "dessous open gard"
+        "dessous open gard",
+        "الحارس المفتوح"
       ]
     },
     {
@@ -579,6 +593,10 @@
           "dessus half garde",
           "dessous half garde",
           "dessous half gard"
+        ],
+        "ar": [
+          "نصف الحارس",
+          "النصف"
         ]
       },
       "aliases": [
@@ -601,7 +619,9 @@
         "half garde dessous",
         "dessus half garde",
         "dessous half garde",
-        "dessous half gard"
+        "dessous half gard",
+        "نصف الحارس",
+        "النصف"
       ]
     },
     {
@@ -696,6 +716,9 @@
         "fr": [
           "genou shield",
           "z garde"
+        ],
+        "ar": [
+          "درع الركبة"
         ]
       },
       "aliases": [
@@ -707,7 +730,8 @@
         "rodilla shield",
         "z guardia",
         "genou shield",
-        "z garde"
+        "z garde",
+        "درع الركبة"
       ]
     },
     {
@@ -947,6 +971,9 @@
         "fr": [
           "DLR",
           "de la riva"
+        ],
+        "ar": [
+          "دي لا ريفا"
         ]
       },
       "aliases": [
@@ -954,7 +981,8 @@
         "DLR",
         "de la riva",
         "데 라 히바",
-        "guarda de la riva"
+        "guarda de la riva",
+        "دي لا ريفا"
       ]
     },
     {
@@ -997,6 +1025,9 @@
         "fr": [
           "RDLR",
           "reverse de la riva"
+        ],
+        "ar": [
+          "reverse دي لا ريفا"
         ]
       },
       "aliases": [
@@ -1004,7 +1035,8 @@
         "RDLR",
         "reverse de la riva",
         "리버스 데 라 히바",
-        "guarda de la riva reversa"
+        "guarda de la riva reversa",
+        "reverse دي لا ريفا"
       ]
     },
     {
@@ -1937,6 +1969,10 @@
         ],
         "fr": [
           "contrôle latéral"
+        ],
+        "ar": [
+          "السيطرة الجانبية",
+          "الجانب"
         ]
       },
       "aliases": [
@@ -1945,7 +1981,9 @@
         "controle lateral",
         "cem quilos",
         "control lateral",
-        "contrôle latéral"
+        "contrôle latéral",
+        "السيطرة الجانبية",
+        "الجانب"
       ]
     },
     {
@@ -2435,13 +2473,17 @@
         ],
         "fr": [
           "montée"
+        ],
+        "ar": [
+          "الماونت"
         ]
       },
       "aliases": [
         "mount",
         "마운트",
         "montada",
-        "montée"
+        "montée",
+        "الماونت"
       ]
     },
     {
@@ -2582,6 +2624,9 @@
         ],
         "fr": [
           "contrôle du dos"
+        ],
+        "ar": [
+          "خذ الظهر"
         ]
       },
       "aliases": [
@@ -2589,7 +2634,8 @@
         "백 컨트롤",
         "controle de costas",
         "control de espalda",
-        "contrôle du dos"
+        "contrôle du dos",
+        "خذ الظهر"
       ]
     },
     {
@@ -3670,6 +3716,9 @@
         ],
         "fr": [
           "balayage"
+        ],
+        "ar": [
+          "كنسة"
         ]
       },
       "aliases": [
@@ -3677,7 +3726,8 @@
         "스윕",
         "raspagem",
         "barrido",
-        "balayage"
+        "balayage",
+        "كنسة"
       ],
       "approachCategory": "other",
       "perspective": "bottom"
@@ -4389,6 +4439,9 @@
         ],
         "fr": [
           "scissor balayage"
+        ],
+        "ar": [
+          "كنسة المقص"
         ]
       },
       "aliases": [
@@ -4396,7 +4449,8 @@
         "시저 스윕",
         "raspagem de tesoura",
         "scissor barrido",
-        "scissor balayage"
+        "scissor balayage",
+        "كنسة المقص"
       ],
       "approachCategory": "sweep",
       "perspective": "bottom"
@@ -4587,6 +4641,9 @@
         ],
         "fr": [
           "hook balayage"
+        ],
+        "ar": [
+          "كنسة الخطاف"
         ]
       },
       "aliases": [
@@ -4594,7 +4651,8 @@
         "훅 스윕",
         "raspagem de gancho",
         "hook barrido",
-        "hook balayage"
+        "hook balayage",
+        "كنسة الخطاف"
       ],
       "approachCategory": "sweep",
       "perspective": "bottom"
@@ -5570,6 +5628,9 @@
           "coupe de genou",
           "genou slice",
           "genou cut passe"
+        ],
+        "ar": [
+          "قطع الركبة"
         ]
       },
       "aliases": [
@@ -5585,7 +5646,8 @@
         "rodilla cut pase",
         "coupe de genou",
         "genou slice",
-        "genou cut passe"
+        "genou cut passe",
+        "قطع الركبة"
       ],
       "approachCategory": "pass",
       "perspective": "other"
@@ -6246,6 +6308,9 @@
         "fr": [
           "s'accroupir",
           "baisser les hanches"
+        ],
+        "ar": [
+          "اقرفص"
         ]
       },
       "aliases": [
@@ -6267,7 +6332,8 @@
         "agacharse",
         "bajar la cadera",
         "s'accroupir",
-        "baisser les hanches"
+        "baisser les hanches",
+        "اقرفص"
       ],
       "approachCategory": "pass",
       "perspective": "top"
@@ -6328,6 +6394,9 @@
           "poser le genou",
           "genou au sol",
           "genou sur le tapis"
+        ],
+        "ar": [
+          "أنزل الركبة"
         ]
       },
       "aliases": [
@@ -6353,7 +6422,8 @@
         "rodilla en el tatami",
         "poser le genou",
         "genou au sol",
-        "genou sur le tapis"
+        "genou sur le tapis",
+        "أنزل الركبة"
       ],
       "approachCategory": "pass",
       "perspective": "top"
@@ -6407,6 +6477,9 @@
         "fr": [
           "descendre en flottant",
           "flotter vers le bas"
+        ],
+        "ar": [
+          "انزل عائما"
         ]
       },
       "aliases": [
@@ -6426,7 +6499,8 @@
         "descender flotando",
         "flotar hacia abajo",
         "descendre en flottant",
-        "flotter vers le bas"
+        "flotter vers le bas",
+        "انزل عائما"
       ],
       "approachCategory": "pass",
       "perspective": "top"
@@ -7160,6 +7234,9 @@
         ],
         "fr": [
           "dos take"
+        ],
+        "ar": [
+          "خذ الظهر"
         ]
       },
       "aliases": [
@@ -7168,7 +7245,8 @@
         "백 테이크",
         "pegada de costas",
         "espalda take",
-        "dos take"
+        "dos take",
+        "خذ الظهر"
       ],
       "approachCategory": "other",
       "perspective": "other"
@@ -8371,6 +8449,9 @@
         "fr": [
           "triangle",
           "sankaku"
+        ],
+        "ar": [
+          "مثلث"
         ]
       },
       "aliases": [
@@ -8380,7 +8461,8 @@
         "sankaku",
         "트라이앵글 초크",
         "triângulo",
-        "triángulo"
+        "triángulo",
+        "مثلث"
       ]
     },
     {
@@ -8503,6 +8585,9 @@
           "straight armlock",
           "straight arm clé",
           "straight al"
+        ],
+        "ar": [
+          "مفتاح ذراع"
         ]
       },
       "aliases": [
@@ -8523,7 +8608,8 @@
         "straight arm luxación",
         "clé de bras",
         "arm clé",
-        "straight arm clé"
+        "straight arm clé",
+        "مفتاح ذراع"
       ]
     },
     {
@@ -8811,6 +8897,9 @@
           "croisé col étranglement",
           "croisé étranglement double sous",
           "croisé étranglement sur sous"
+        ],
+        "ar": [
+          "خنق متقاطع"
         ]
       },
       "aliases": [
@@ -8827,7 +8916,8 @@
         "croisé étranglement",
         "croisé col étranglement",
         "croisé étranglement double sous",
-        "croisé étranglement sur sous"
+        "croisé étranglement sur sous",
+        "خنق متقاطع"
       ]
     },
     {
@@ -9616,6 +9706,9 @@
         "fr": "Omoplata"
       },
       "aliasesByLocale": {
+        "ja": [
+          "オモプラッタ"
+        ],
         "en": [
           "omoplata"
         ],
@@ -9633,6 +9726,7 @@
         ]
       },
       "aliases": [
+        "オモプラッタ",
         "omoplata",
         "오모플라타"
       ]
@@ -9655,6 +9749,9 @@
         "fr": "Baratoplata"
       },
       "aliasesByLocale": {
+        "ja": [
+          "バラトプラッタ"
+        ],
         "en": [
           "baratoplata"
         ],
@@ -9672,6 +9769,7 @@
         ]
       },
       "aliases": [
+        "バラトプラッタ",
         "baratoplata",
         "바라토플라타"
       ]
@@ -9694,6 +9792,9 @@
         "fr": "Tarikoplata"
       },
       "aliasesByLocale": {
+        "ja": [
+          "タリコプラータ"
+        ],
         "en": [
           "tarikoplata"
         ],
@@ -9711,6 +9812,7 @@
         ]
       },
       "aliases": [
+        "タリコプラータ",
         "tarikoplata",
         "타리코플라타"
       ]
@@ -9733,6 +9835,11 @@
         "fr": "Gogoplata"
       },
       "aliasesByLocale": {
+        "ja": [
+          "ゴゴプラッタ",
+          "ゴーゴープラータ",
+          "ゴーゴープラッタ"
+        ],
         "en": [
           "gogoplata"
         ],
@@ -9750,6 +9857,9 @@
         ]
       },
       "aliases": [
+        "ゴゴプラッタ",
+        "ゴーゴープラータ",
+        "ゴーゴープラッタ",
         "gogoplata",
         "고고플라타"
       ]
@@ -9771,6 +9881,9 @@
         "fr": "Clarkoplata"
       },
       "aliasesByLocale": {
+        "ja": [
+          "クラークプラッタ"
+        ],
         "en": [
           "clarkoplata"
         ],
@@ -9788,6 +9901,7 @@
         ]
       },
       "aliases": [
+        "クラークプラッタ",
         "clarkoplata",
         "클라코플라타"
       ]
@@ -9809,6 +9923,9 @@
         "fr": "Monoplata"
       },
       "aliasesByLocale": {
+        "ja": [
+          "モノプラッタ"
+        ],
         "en": [
           "monoplata"
         ],
@@ -9826,6 +9943,7 @@
         ]
       },
       "aliases": [
+        "モノプラッタ",
         "monoplata",
         "모노플라타"
       ]
@@ -11341,6 +11459,9 @@
         "fr": [
           "traînée de bras",
           "arm drag"
+        ],
+        "ar": [
+          "سحب الذراع"
         ]
       },
       "aliases": [
@@ -11352,7 +11473,8 @@
         "팔 드래그",
         "arrasto de braço",
         "arrastre de brazo",
-        "traînée de bras"
+        "traînée de bras",
+        "سحب الذراع"
       ],
       "approachCategory": "other",
       "perspective": "other"
@@ -13447,6 +13569,10 @@
           "passing",
           "passing phase",
           "passing phas"
+        ],
+        "ar": [
+          "تمريرة",
+          "للتمرير"
         ]
       },
       "aliases": [
@@ -13457,7 +13583,9 @@
         "패싱",
         "passagem",
         "pase",
-        "passe"
+        "passe",
+        "تمريرة",
+        "للتمرير"
       ]
     },
     {
@@ -13492,12 +13620,16 @@
         "fr": [
           "escape",
           "escape phase"
+        ],
+        "ar": [
+          "اهرب إلى الظهر"
         ]
       },
       "aliases": [
         "escape",
         "escape phase",
-        "이스케이프"
+        "이스케이프",
+        "اهرب إلى الظهر"
       ]
     },
     {
@@ -14195,6 +14327,9 @@
         ],
         "fr": [
           "lapel pull"
+        ],
+        "ar": [
+          "اسحب اللابل"
         ]
       },
       "aliases": [
@@ -14203,7 +14338,8 @@
         "ラペラを引き出す",
         "ラペル引き出し",
         "라펠 풀",
-        "puxar lapela"
+        "puxar lapela",
+        "اسحب اللابل"
       ],
       "approachCategory": "other",
       "perspective": "other"
@@ -14642,6 +14778,10 @@
         ],
         "fr": [
           "croisé prise"
+        ],
+        "ar": [
+          "قبضة متقاطعة",
+          "القبضة المتقاطعة"
         ]
       },
       "aliases": [
@@ -14649,7 +14789,9 @@
         "크로스 그립",
         "pegada cruzada",
         "cruzado agarre",
-        "croisé prise"
+        "croisé prise",
+        "قبضة متقاطعة",
+        "القبضة المتقاطعة"
       ],
       "approachCategory": "grip",
       "perspective": "other"
@@ -14955,6 +15097,10 @@
         ],
         "fr": [
           "poignet contrôle"
+        ],
+        "ar": [
+          "امسك المعصم",
+          "تحكم بالمعصم"
         ]
       },
       "aliases": [
@@ -14963,7 +15109,9 @@
         "리스트 컨트롤",
         "controle do punho",
         "muñeca control",
-        "poignet contrôle"
+        "poignet contrôle",
+        "امسك المعصم",
+        "تحكم بالمعصم"
       ],
       "approachCategory": "control",
       "perspective": "other"
@@ -17223,49 +17371,6 @@
       "perspective": "top"
     },
     {
-      "tagId": "pre.standing",
-      "category": "Prerequisite",
-      "canonicalJa": "スタンディング",
-      "canonicalEn": "Standing",
-      "related": [
-        "pos.phase.standing"
-      ],
-      "labels": {
-        "ja": "スタンディング",
-        "en": "Standing",
-        "ko": "스탠딩",
-        "pt": "Em pé",
-        "es": "De Pie",
-        "fr": "Debout"
-      },
-      "aliasesByLocale": {
-        "en": [
-          "standing"
-        ],
-        "ko": [
-          "스탠딩"
-        ],
-        "pt": [
-          "em pé"
-        ],
-        "es": [
-          "de pie"
-        ],
-        "fr": [
-          "debout"
-        ]
-      },
-      "aliases": [
-        "standing",
-        "스탠딩",
-        "em pé",
-        "de pie",
-        "debout"
-      ],
-      "approachCategory": "other",
-      "perspective": "other"
-    },
-    {
       "tagId": "pre.seated",
       "category": "Prerequisite",
       "canonicalJa": "シーテッド",
@@ -19020,10 +19125,14 @@
       "aliasesByLocale": {
         "ja": [
           "ラペラ"
+        ],
+        "ar": [
+          "اللابل"
         ]
       },
       "aliases": [
-        "ラペラ"
+        "ラペラ",
+        "اللابل"
       ],
       "approachCategory": "other",
       "perspective": "other",
