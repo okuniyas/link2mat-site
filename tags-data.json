@@ -1,5 +1,5 @@
 {
-  "version": "dict_v1.2.61",
+  "version": "dict_v1.2.64",
   "tags": [
     {
       "tagId": "pos.phase.standing",
@@ -2963,6 +2963,9 @@
         "fr": "50/50"
       },
       "aliasesByLocale": {
+        "ja": [
+          "フィフティフィフティ"
+        ],
         "en": [
           "50/50",
           "5050"
@@ -2983,6 +2986,7 @@
         ]
       },
       "aliases": [
+        "フィフティフィフティ",
         "50/50",
         "5050"
       ]
@@ -3137,6 +3141,9 @@
         "fr": "Garde Lasso"
       },
       "aliasesByLocale": {
+        "ja": [
+          "ラッソー"
+        ],
         "en": [
           "lasso guard"
         ],
@@ -3154,6 +3161,7 @@
         ]
       },
       "aliases": [
+        "ラッソー",
         "lasso guard",
         "라쏘 가드",
         "guarda laço",
@@ -6757,6 +6765,77 @@
       ],
       "approachCategory": "other",
       "perspective": "top"
+    },
+    {
+      "tagId": "act.control.post_on_mat",
+      "category": "Action",
+      "canonicalJa": "床につく",
+      "canonicalEn": "Post on the Mat",
+      "related": [
+        "pre.base",
+        "pre.body.palm",
+        "pre.body.elbow",
+        "pre.body.forehead",
+        "pre.body.knee",
+        "pre.position.one_side",
+        "pre.position.both_sides",
+        "act.control.head_post",
+        "act.pass.drop_knee"
+      ],
+      "labels": {
+        "ja": "床につく",
+        "en": "Post on the Mat",
+        "ko": "바닥에 짚기",
+        "pt": "Apoiar no Tatame",
+        "es": "Apoyar en el Tatami",
+        "fr": "Poser au Tatami"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "マットにつく",
+          "床に着く",
+          "マットに着く"
+        ],
+        "en": [
+          "post on the mat",
+          "plant on the mat",
+          "post to the mat"
+        ],
+        "ko": [
+          "바닥에 짚기",
+          "매트에 짚기"
+        ],
+        "pt": [
+          "apoiar no tatame",
+          "apoiar no chão"
+        ],
+        "es": [
+          "apoyar en el tatami",
+          "apoyar en el suelo"
+        ],
+        "fr": [
+          "poser au tatami",
+          "poser au sol"
+        ]
+      },
+      "aliases": [
+        "マットにつく",
+        "床に着く",
+        "マットに着く",
+        "post on the mat",
+        "plant on the mat",
+        "post to the mat",
+        "바닥에 짚기",
+        "매트에 짚기",
+        "apoiar no tatame",
+        "apoiar no chão",
+        "apoyar en el tatami",
+        "apoyar en el suelo",
+        "poser au tatami",
+        "poser au sol"
+      ],
+      "approachCategory": "other",
+      "perspective": "other"
     },
     {
       "tagId": "act.control.cup",
@@ -13224,6 +13303,9 @@
         "fr": "No-Gi"
       },
       "aliasesByLocale": {
+        "ja": [
+          "ノーギ"
+        ],
         "en": [
           "nogi",
           "no gi"
@@ -13244,6 +13326,7 @@
         ]
       },
       "aliases": [
+        "ノーギ",
         "nogi",
         "no gi",
         "노기",
@@ -14931,7 +15014,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 10
+      "bodyRegionOrder": 12
     },
     {
       "tagId": "pre.overhook_side",
@@ -14966,7 +15049,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 11
+      "bodyRegionOrder": 13
     },
     {
       "tagId": "pre.2on1",
@@ -14987,8 +15070,15 @@
         "fr": "2-on-1 Contrôle"
       },
       "aliasesByLocale": {
+        "ja": [
+          "ツーオンワン",
+          "ロシアンタイ",
+          "ロシアン・タイ",
+          "2 on 1"
+        ],
         "en": [
           "2on1",
+          "2 on 1",
           "two on one",
           "Russian tie"
         ],
@@ -15000,16 +15090,22 @@
         ],
         "es": [
           "2on1",
+          "2 on 1",
           "two on one",
           "Russian tie"
         ],
         "fr": [
           "2on1",
+          "2 on 1",
           "two on one",
           "Russian tie"
         ]
       },
       "aliases": [
+        "ツーオンワン",
+        "ロシアンタイ",
+        "ロシアン・タイ",
+        "2 on 1",
         "2on1",
         "two on one",
         "Russian tie",
@@ -15524,7 +15620,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 2
+      "bodyRegionOrder": 4
     },
     {
       "tagId": "pre.position.far_side",
@@ -15558,7 +15654,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 3
+      "bodyRegionOrder": 5
     },
     {
       "tagId": "pre.position.inside",
@@ -15576,7 +15672,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 4
+      "bodyRegionOrder": 6
     },
     {
       "tagId": "pre.position.outside",
@@ -15594,7 +15690,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 5
+      "bodyRegionOrder": 7
     },
     {
       "tagId": "pre.position.front_side",
@@ -15659,6 +15755,146 @@
       "bodyRegionOrder": 1
     },
     {
+      "tagId": "pre.position.one_side",
+      "category": "Prerequisite",
+      "canonicalJa": "片方",
+      "canonicalEn": "One Side",
+      "related": [
+        "act.control.post_on_mat",
+        "pre.body.palm",
+        "pre.body.elbow",
+        "pre.body.knee"
+      ],
+      "labels": {
+        "ja": "片方",
+        "en": "One Side",
+        "ko": "한쪽",
+        "pt": "Um Lado",
+        "es": "Un Lado",
+        "fr": "Un Côté"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "片手",
+          "片肘",
+          "片膝"
+        ],
+        "en": [
+          "one side",
+          "one hand",
+          "one elbow",
+          "one knee"
+        ],
+        "ko": [
+          "한쪽",
+          "한 손"
+        ],
+        "pt": [
+          "um lado",
+          "uma mão"
+        ],
+        "es": [
+          "un lado",
+          "una mano"
+        ],
+        "fr": [
+          "un côté",
+          "une main"
+        ]
+      },
+      "aliases": [
+        "片手",
+        "片肘",
+        "片膝",
+        "one side",
+        "one hand",
+        "one elbow",
+        "one knee",
+        "한쪽",
+        "한 손",
+        "um lado",
+        "uma mão",
+        "un lado",
+        "una mano",
+        "un côté",
+        "une main"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "other",
+      "bodyRegionOrder": 2
+    },
+    {
+      "tagId": "pre.position.both_sides",
+      "category": "Prerequisite",
+      "canonicalJa": "両方",
+      "canonicalEn": "Both Sides",
+      "related": [
+        "act.control.post_on_mat",
+        "pre.body.palm",
+        "pre.body.elbow",
+        "pre.body.knee"
+      ],
+      "labels": {
+        "ja": "両方",
+        "en": "Both Sides",
+        "ko": "양쪽",
+        "pt": "Ambos os Lados",
+        "es": "Ambos Lados",
+        "fr": "Les Deux Côtés"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "両手",
+          "両肘",
+          "両膝"
+        ],
+        "en": [
+          "both sides",
+          "both hands",
+          "both elbows",
+          "both knees"
+        ],
+        "ko": [
+          "양쪽",
+          "양손"
+        ],
+        "pt": [
+          "ambos os lados",
+          "as duas mãos"
+        ],
+        "es": [
+          "ambos lados",
+          "las dos manos"
+        ],
+        "fr": [
+          "les deux côtés",
+          "les deux mains"
+        ]
+      },
+      "aliases": [
+        "両手",
+        "両肘",
+        "両膝",
+        "both sides",
+        "both hands",
+        "both elbows",
+        "both knees",
+        "양쪽",
+        "양손",
+        "ambos os lados",
+        "as duas mãos",
+        "ambos lados",
+        "las dos manos",
+        "les deux côtés",
+        "les deux mains"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "other",
+      "bodyRegionOrder": 3
+    },
+    {
       "tagId": "pre.position.self",
       "category": "Prerequisite",
       "canonicalJa": "自分",
@@ -15689,7 +15925,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 6
+      "bodyRegionOrder": 8
     },
     {
       "tagId": "pre.position.opponent",
@@ -15722,7 +15958,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 7
+      "bodyRegionOrder": 9
     },
     {
       "tagId": "pre.position.above",
@@ -15757,7 +15993,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 8
+      "bodyRegionOrder": 10
     },
     {
       "tagId": "pre.position.below",
@@ -15792,7 +16028,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "other",
-      "bodyRegionOrder": 9
+      "bodyRegionOrder": 11
     },
     {
       "tagId": "pre.distance_management",
@@ -18694,6 +18930,14 @@
         "es": "Cuello",
         "fr": "Col"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "襟"
+        ]
+      },
+      "aliases": [
+        "襟"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "collar",
