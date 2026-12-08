@@ -178,6 +178,33 @@
         object-fit: contain;
         background: #ffffff;
       }
+      .shots-store { display: none; }
+      .shots-store .shot img {
+        aspect-ratio: auto;
+        max-height: 520px;
+        height: auto;
+        object-fit: contain;
+        background: #ffffff;
+      }
+      .shots-store .shot figcaption {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        border: 0;
+      }
+      .shots-store .shot-hero figcaption {
+        position: static;
+        width: auto;
+        height: auto;
+        padding: 10px 12px;
+        overflow: visible;
+        clip: auto;
+      }
+      body[data-lang="ar"] .shots-locale { display: none; }
+      body[data-lang="ar"] .shots-store { display: grid; }
       .shot figcaption {
         padding: 10px 12px;
         font-size: 13px;
@@ -442,7 +469,7 @@
             <li>بعد التعرّف الصوتي على العنوان أو الملاحظة، يصحّح التطبيق تلقائياً أخطاء سماع أسماء التقنيات الشائعة. يمكنك تعديل النص قبل الحفظ، وإرساله إلى الدعم للمساعدة في تحسين التعرّف.</li>
             <li>أثناء إملاء الملاحظات، يعرض التطبيق العبارة التي تُدرج سطراً جديداً. العنوان سطر واحد، فتتحول هذه العبارة إلى مسافة.</li>
           </ul>
-          <p>ملاحظة: واجهة العربية تُضاف تدريجياً؛ تخطيط من اليمين إلى اليسار (RTL) لاحقاً. الأقسام غير المترجمة تظهر بالإنجليزية.</p>
+          <p>ملاحظة: ترتيب الصفحة يبقى من اليسار إلى اليمين. لقطات iPhone و iPad هنا هي نفسها المعروضة في App Store. لقطات Android ما زالت بالإنجليزية.</p>
         </div>
       </div>
 
@@ -808,6 +835,23 @@
               J’espère que Link2Mat deviendra un “buddy” pour votre apprentissage du jiu-jitsu.
             </p>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p><strong>لماذا Link2Mat؟</strong></p>
+            <p>الجيو جيتسو مليء بالتقنيات: علاقتك بالخصم، والخروج من الأوضاع السيئة، والهجمات المضادة، والاختيار بين خيارات كثيرة، غالباً في جزء من الثانية. هناك متعة عندما يتحرك جسمك من تلقاء نفسه. عندما تسوء الأمور أو تُجبَر على الاستسلام، يبقى سؤال المدرب والزملاء هو الأفضل، لكن كثيرين منا يشاهدون أيضاً الدروس التعليمية وفيديوهات التقنيات.</p>
+            <p>يمتلئ YouTube والشبكات الاجتماعية بعروض التقنيات والدروس: «هذا ما أصابني في الرولينغ، كيف أدافع ضده؟» «قد يناسبني هذا، أريد تجربته في المرة القادمة.»</p>
+            <p>صور وفيديوهات التمرين والمباريات، والدروس التعليمية المحفوظة على جهازك، والروابط من الويب تتراكم، وغالباً ما تتشتت بين ألبوم الكاميرا وتطبيقات مختلفة، ويصعب رؤية الصورة الكاملة كلما زادت.</p>
+            <p>أردنا مكاناً واحداً للفيديوهات والروابط التي تستخدمها فعلاً، مع الوسوم والبحث، وطريقة لمعرفة ما تعود إليه، وتثبيت ما تركز عليه في الأعلى. لهذا بنينا هذا التطبيق.</p>
+            <p>يمكنك أيضاً تنظيم العناصر المحفوظة في قوائم لمراجعتها حسب الموضوع أو السياق. إزالة عنصر من قائمة لا تحذفه من مكتبتك.</p>
+            <p>عندما تريد أن ترسخ التقنية في ذاكرتك حقاً، تقترح «دراسة التثبيت» الاختيارية أوقاتاً للمراجعة، في الوقت الذي تكون فيه المراجعة السريعة أكثر فائدة. افتح «دراسة التثبيت لليوم» من تبويب المكتبة. تذكيرات الصباح اختيارية.</p>
+            <p>تُضاف الفيديوهات والصور في مكتبتك، بما فيها تسجيلات التمرين، من شاشة الإضافة عبر «من الصور» ← «اختيار من المكتبة» دون الحاجة إلى رابط. الدروس التعليمية التي تحفظها من خدمة اشتراك توجد في المكتبة نفسها مع روابط YouTube والشبكات الاجتماعية، مع الوسوم نفسها والمقاطع الزمنية والتثبيت في الأعلى والبحث.</p>
+            <p>لفيديوهات الويب (YouTube وInstagram وTikTok وThreads وغيرها)، استخدم «مشاركة» في تطبيق آخر واختر «Link2Mat». تُفتح شاشة الإضافة والرابط جاهز للتحليل والحفظ. يمكنك أيضاً لصق رابط أو الإضافة من داخل التطبيق.</p>
+            <p>لفيديوهات البطولات الكاملة على YouTube والفيديوهات الطويلة في مكتبة الصور، أضف مقاطع عند أوقات البداية التي تهمك وافتحها مباشرة من هناك.</p>
+            <p>حسب الموقع، يجلب التطبيق العنوان والوصف، ويمكنك تعديلهما أو إدخال نصك. يمكنك أيضاً إملاء عنوان أو ملاحظة. هذا ليس تعرّفاً صوتياً عادياً: يمرّر التطبيق أسماء تقنيات الجيو جيتسو كتلميحات ليُتعرَّف عليها أكثر. بعد الكلام تراجع الجملة قبل إدراجها، والتصحيحات التي ترسلها تساعدنا على مواصلة تحسين التعرّف. ومن هذا النص يقترح التطبيق وسوماً مطابقة، ويمكنك دائماً اختيار الوسوم يدوياً.</p>
+            <p>وسوم مصطلحات الجيو جيتسو مجمّعة حسب الوضعية والسيناريو والإعداد والحركة والإخضاع والمصدر. يوجد نحو 460 وسم. نستقبل طلبات الإضافة ونواصل التحديث. اضغط زر «?» للبحث عن مصطلح لا تعرفه. للوسوم أسماء بديلة أيضاً، فيمكنك البحث في فيديوهاتك ومقاطعك بالوسم أو بالاسم البديل. أسماء التقنيات في القاموس تبقى بالإنجليزية.</p>
+            <p>لا شيء يغني عن السبارينغ في صالة التدريب، ودروس مدربك، والتدريب مع زملائك. مع التحضير والمراجعة، ومع وسم الفيديوهات، نأمل أن نبني مفردات مشتركة للتقنيات ونتواصل بشكل أفضل على البساط.</p>
+            <p>نأمل أن يصبح Link2Mat رفيقاً لتعلّم الجيو جيتسو.</p>
+          </div>
         </div>
       </div>
 
@@ -818,12 +862,14 @@
       <h2 class="lang-block" data-lang="pt">Primeiros passos</h2>
       <h2 class="lang-block" data-lang="es">Primeros pasos</h2>
       <h2 class="lang-block" data-lang="fr">Premiers pas</h2>
+<h2 class="lang-block" data-lang="ar">البداية</h2>
       <p class="muted lang-block lang-visible" data-lang="en">Three steps to start using Link2Mat.</p>
       <p class="muted lang-block" data-lang="ja">3ステップではじめられます。</p>
       <p class="muted lang-block" data-lang="ko">3단계로 시작하세요.</p>
       <p class="muted lang-block" data-lang="pt">Três passos para começar.</p>
       <p class="muted lang-block" data-lang="es">Tres pasos para empezar.</p>
       <p class="muted lang-block" data-lang="fr">Trois étapes pour commencer.</p>
+<p class="muted lang-block" data-lang="ar">ثلاث خطوات للبدء في Link2Mat.</p>
       <div class="support-section support-section-media-right">
         <div class="support-section-media">
           <figure class="support-illustration">
@@ -881,6 +927,15 @@
               <li style="margin-bottom: 10px;"><strong>Retrouver plus tard</strong> — Utilisez Bibliothèque et listes, ou les onglets « Shorts et clips » / « Tags » pour filtrer et rechercher.</li>
             </ol>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p><strong>العربية</strong></p>
+            <ol style="margin: 8px 0 8px 20px; padding-left: 8px;">
+              <li style="margin-bottom: 10px;"><strong>أضف عناصر</strong> — <strong>من الجهاز:</strong> في شاشة الإضافة افتح <strong>من الصور</strong> ثم <strong>اختيار من المكتبة</strong> لإضافة فيديو أو صورة (دون رابط). <strong>من الويب:</strong> استخدم المشاركة في تطبيق آخر (YouTube أو Safari أو Instagram أو TikTok أو Threads وغيرها) واختر <strong>Link2Mat</strong>، فتُفتح شاشة الإضافة والرابط جاهز. يمكنك أيضاً لصق رابط أو الضغط على «إضافة» داخل التطبيق. تظهر العناصر في المكتبة ويمكن جمعها في قوائم.</li>
+              <li style="margin-bottom: 10px;"><strong>ضع وسوماً</strong> — افتح العنصر، اضغط «الوسوم»، وأضف وسوماً. صفِّ حسب الفئة (المسكة، السيطرة، الجارد، تجاوز الجارد، السويب، الهروب، الإخضاع، أخرى) أو حسب جزء الجسم. ضمن «أخرى» يمكنك التضييق بـ من الأعلى أو من الأسفل أو أخرى. يمكنك أيضاً إضافة مقاطع (طوابع زمنية) في شاشة التفاصيل. المسار نفسه للروابط المحفوظة ولما أضفته من مكتبة الصور.</li>
+              <li style="margin-bottom: 10px;"><strong>ابحث لاحقاً</strong> — استخدم المكتبة والقوائم، أو تبويبي «شورتس ومقاطع» و«الوسوم» للتصفية والبحث.</li>
+            </ol>
+          </div>
         </div>
         <div class="lang-blocks-row" style="margin-top: 16px;">
           <div class="lang-block lang-visible" data-lang="en">
@@ -907,6 +962,11 @@
             <p><strong>À propos des clips</strong></p>
             <p>Sur <strong>YouTube</strong> (et vidéos web similaires), vous pouvez aller à un moment depuis le début et l’enregistrer comme <strong>clip</strong>. Les <strong>vidéos ajoutées depuis votre bibliothèque Photos</strong> prennent aussi des clips par temps—pratique pour de longs enregistrements (entraînement, journée entière, etc.). Chaque clip peut avoir un titre, une note et des tags. Utile quand une vidéo mélange plusieurs techniques ou sujets—enregistrez chaque partie en clip et retrouvez-la dans l’onglet Shorts et clips.</p>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p><strong>عن المقاطع</strong></p>
+            <p>في <strong>YouTube</strong> والفيديوهات الشبيهة على الويب، يمكنك الانتقال إلى وقت من البداية وتسجيله <strong>مقطعاً</strong>. <strong>الفيديوهات التي تضيفها من مكتبة الصور</strong> تقبل المقاطع الزمنية أيضاً، وهذا مفيد للتسجيلات الطويلة مثل التمرين أو يوم كامل. لكل مقطع عنوان وملاحظة ووسوم. عندما يخلط فيديو واحد عدة تقنيات، احفظ كل جزء مقطعاً وارجع إليه لاحقاً من تبويب «شورتس ومقاطع».</p>
+          </div>
         </div>
         <figure class="support-video-embed" data-video-ja="0hgcCLOmrcc" data-video-en="DXqFzI_G3Is">
           <iframe
@@ -921,6 +981,11 @@
         <p class="muted lang-block lang-visible" data-lang="en" style="margin-top: 8px;">
           <strong>Video guide (YouTube Shorts):</strong>
           <a href="https://www.youtube.com/shorts/DXqFzI_G3Is" rel="noopener noreferrer">Clips and tags — keep only the moments you need from long videos</a>
+        </p>
+
+        <p class="muted lang-block" data-lang="ar" style="margin-top: 8px;">
+          <strong>فيديو شرح (YouTube Shorts):</strong>
+          <a href="https://www.youtube.com/shorts/DXqFzI_G3Is" rel="noopener noreferrer">المقاطع والوسوم: احتفظ فقط باللحظات التي تحتاجها من الفيديوهات الطويلة</a>
         </p>
         <p class="muted lang-block" data-lang="ja" style="margin-top: 8px;">
           <strong>解説動画（YouTube Shorts）:</strong>
@@ -948,6 +1013,7 @@
         <p class="muted lang-block" data-lang="pt" style="margin-top: 12px;">Pronto. Não é necessária conta; tudo fica no seu dispositivo.</p>
         <p class="muted lang-block" data-lang="es" style="margin-top: 12px;">Listo. No hace falta cuenta; todo se queda en tu dispositivo.</p>
         <p class="muted lang-block" data-lang="fr" style="margin-top: 12px;">C'est tout. Aucun compte requis ; tout reste sur votre appareil.</p>
+<p class="muted lang-block" data-lang="ar" style="margin-top: 12px;">هذا كل شيء. لا حاجة إلى حساب، وكل شيء يبقى على جهازك.</p>
       </div>
         </div>
       </div>
@@ -959,12 +1025,14 @@
       <h2 class="lang-block" data-lang="pt">Casos de uso</h2>
       <h2 class="lang-block" data-lang="es">Casos de uso</h2>
       <h2 class="lang-block" data-lang="fr">Exemples d’utilisation</h2>
+<h2 class="lang-block" data-lang="ar">أمثلة الاستخدام</h2>
       <p class="muted lang-block lang-visible" data-lang="en">Start from a problem, then choose the smallest useful action.</p>
       <p class="muted lang-block" data-lang="ja">困りごとから入り、まず小さく使える操作を選びます。</p>
       <p class="muted lang-block" data-lang="ko">문제에서 시작해 가장 작은 유용한 작업을 선택합니다.</p>
       <p class="muted lang-block" data-lang="pt">Comece pelo problema e escolha a menor ação útil.</p>
       <p class="muted lang-block" data-lang="es">Empieza por el problema y elige la acción útil más pequeña.</p>
       <p class="muted lang-block" data-lang="fr">Partez d’un problème, puis choisissez la plus petite action utile.</p>
+<p class="muted lang-block" data-lang="ar">ابدأ من المشكلة، ثم اختر أصغر خطوة مفيدة.</p>
       <div class="support-section support-section-media-right">
         <div class="support-section-media">
           <figure class="support-illustration">
@@ -1011,6 +1079,13 @@
             <p><strong>Comment faire :</strong> Ajoutez des vidéos de compétition, taguez-les si utile, cherchez ASJJF, IBJJF, JBJJF, Championship, tournoi ou le nom de l’événement, puis ajoutez les résultats à une liste. Créez des clips pour les moments précis à revoir.</p>
             <p><strong>Premier pas :</strong> Ajoutez une vidéo de compétition et créez une liste nommée "My Matches".</p>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p><strong>أريد جمع فيديوهات مبارياتي فقط.</strong></p>
+            <p><strong>هل يستطيع Link2Mat ذلك؟</strong> نعم. يمكنك إيجاد فيديوهات المباريات بالوسوم أو بكلمات في العنوان والملاحظات، ثم إضافتها إلى قائمة مثل «مبارياتي».</p>
+            <p><strong>الطريقة:</strong> أضف فيديوهات المباريات، وضع وسوماً عند الحاجة، وابحث عن ASJJF أو IBJJF أو JBJJF أو Championship أو tournament أو اسم الحدث، ثم أضف النتائج إلى قائمة. أنشئ مقاطع للحظات التي تريد الرجوع إليها.</p>
+            <p><strong>أول خطوة:</strong> أضف فيديو مباراة واحداً وأنشئ قائمة باسم «مبارياتي».</p>
+          </div>
         </div>
         <figure class="support-video-embed" data-video-ja="ZF2Yels3q04" data-video-en="nPL5mteH5Qc">
           <iframe
@@ -1025,6 +1100,11 @@
         <p class="muted lang-block lang-visible" data-lang="en" style="margin-top: 8px;">
           <strong>Video guide (YouTube Shorts):</strong>
           <a href="https://www.youtube.com/shorts/nPL5mteH5Qc" rel="noopener noreferrer">Clip and review a winning match | Link2Mat</a>
+        </p>
+
+        <p class="muted lang-block" data-lang="ar" style="margin-top: 8px;">
+          <strong>فيديو شرح (YouTube Shorts):</strong>
+          <a href="https://www.youtube.com/shorts/nPL5mteH5Qc" rel="noopener noreferrer">قصّ مباراة وراجعها | Link2Mat</a>
         </p>
         <p class="muted lang-block" data-lang="ja" style="margin-top: 8px;">
           <strong>解説動画（YouTube Shorts）:</strong>
@@ -1086,6 +1166,13 @@
             <p><strong>Comment faire :</strong> Créez des clips des moments de compétition à discuter et envoyez l’URL du clip à votre professeur. Si vous enregistrez le cours privé vous-même, ajoutez l’enregistrement dans Link2Mat, ne clippez que les passages utiles, puis ajoutez notes et tags. Vous pouvez rassembler les clips de compétition et de cours dans la même liste.</p>
             <p><strong>Premier pas :</strong> Créez un clip de compétition et envoyez cette URL à votre professeur. Si vous avez déjà l’enregistrement du cours, ajoutez cette vidéo et créez un clip.</p>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p><strong>أريد استخدام مقاطع المباراة في درس خاص، والاحتفاظ بالدرس لمراجعته لاحقاً.</strong></p>
+            <p><strong>هل يستطيع Link2Mat ذلك؟</strong> نعم. يمكنك قصّ لحظات المباراة التي تريد مناقشتها وإرسال رابط المقطع إلى مدربك. إذا سجّلت الدرس بنفسك، يمكنك تنظيمه بالطريقة نفسها بالمقاطع والملاحظات والوسوم. التطبيق لا يفرّغ الصوت نصاً ولا يلخّصه.</p>
+            <p><strong>الطريقة:</strong> اقصّ لحظات المباراة التي تريد مناقشتها وشارك رابط المقطع مع مدربك. إذا سجّلت الدرس الخاص بنفسك، أضف التسجيل إلى Link2Mat، وأنشئ مقاطع للحظات التي أفادك فيها شرح المدرب وللمواضع التي تريد تصحيحها في حركتك، ثم أضف ملاحظات ووسوماً. يمكنك جمع مقاطع المباراة ومقاطع الدرس في القائمة نفسها.</p>
+            <p><strong>أول خطوة:</strong> أنشئ مقطعاً واحداً من المباراة وأرسل رابطه إلى مدربك. إذا كان تسجيل الدرس موجوداً، أضف ذلك الفيديو وأنشئ منه مقطعاً واحداً.</p>
+          </div>
         </div>
       </div>
       <div class="card" style="max-width: 720px; margin-top: 16px;">
@@ -1144,6 +1231,16 @@
               <li>Commencer avec un exemple de référence déjà tagué.</li>
             </ul>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p><strong>أمثلة استخدام سنضيفها لاحقاً</strong></p>
+            <ul>
+              <li>افصل ما تريد مشاهدته قبل المباراة وما تريد مشاهدته قبل التمرين.</li>
+              <li>أبقِ من الدرس التعليمي التقنيات التي تستخدمها فعلاً فقط.</li>
+              <li>راجع المقاطع القصيرة بالترتيب.</li>
+              <li>ابدأ من عينة مرجعية موسومة.</li>
+            </ul>
+          </div>
         </div>
       </div>
         </div>
@@ -1156,12 +1253,14 @@
       <h2 class="lang-block" data-lang="pt">Amostras de referência</h2>
       <h2 class="lang-block" data-lang="es">Muestras de referencia</h2>
       <h2 class="lang-block" data-lang="fr">Exemples de référence</h2>
+<h2 class="lang-block" data-lang="ar">عينات مرجعية</h2>
       <p class="muted lang-block lang-visible" data-lang="en">Small sample Lists that show one way to organize study material.</p>
       <p class="muted lang-block" data-lang="ja">学習素材を整理する一例として、小さなサンプル List を用意します。</p>
       <p class="muted lang-block" data-lang="ko">학습 자료를 정리하는 한 가지 예로 작은 샘플 List를 제공합니다.</p>
       <p class="muted lang-block" data-lang="pt">Pequenas listas de exemplo para mostrar uma forma de organizar material de estudo.</p>
       <p class="muted lang-block" data-lang="es">Pequeñas listas de ejemplo que muestran una forma de organizar material de estudio.</p>
       <p class="muted lang-block" data-lang="fr">De petites listes exemples montrant une façon d’organiser le matériel d’étude.</p>
+<p class="muted lang-block" data-lang="ar">قوائم صغيرة تُظهر طريقة واحدة لتنظيم مادة الدراسة.</p>
       <div class="support-section support-section-media-right">
         <div class="support-section-media">
           <figure class="support-illustration">
@@ -1213,6 +1312,14 @@
             <p>Pour le curriculum complet et les conditions d’accès, consultez Triforce Online : <a href="https://triforce-online.com/" rel="noopener noreferrer">https://triforce-online.com/</a></p>
             <p class="muted">Lien de téléchargement : en préparation après confirmation du texte et de l’autorisation.</p>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p><strong>عينة Triforce Online المرجعية</strong></p>
+            <p>نجهّز هذه العينة كقائمة Link2Mat صغيرة فيها ثلاثة روابط لتقنيات Triforce Online، مع ملاحظات ووسوم للتمثيل.</p>
+            <p>تفتح الفيديوهات على Triforce Online. لا يستضيف Link2Mat الفيديوهات ولا يعيد توزيعها.</p>
+            <p>للمنهج الكامل وشروط المشاهدة، زر Triforce Online: <a href="https://triforce-online.com/" rel="noopener noreferrer">https://triforce-online.com/</a></p>
+            <p class="muted">رابط التنزيل: يُجهَّز بعد تأكيد الصياغة والإذن.</p>
+          </div>
         </div>
         <figure class="support-video-embed" data-video-ja="4kBWEhUpbfI" data-video-en="O4CQmPaG8LM">
           <iframe
@@ -1227,6 +1334,11 @@
         <p class="muted lang-block lang-visible" data-lang="en" style="margin-top: 8px;">
           <strong>Video guide (YouTube Shorts):</strong>
           <a href="https://www.youtube.com/shorts/O4CQmPaG8LM" rel="noopener noreferrer">Reference sample List — preview, import, and try tagging</a>
+        </p>
+
+        <p class="muted lang-block" data-lang="ar" style="margin-top: 8px;">
+          <strong>فيديو شرح (YouTube Shorts):</strong>
+          <a href="https://www.youtube.com/shorts/O4CQmPaG8LM" rel="noopener noreferrer">قائمة العينة المرجعية: عاينها، واستوردها، وجرّب الوسم</a>
         </p>
         <p class="muted lang-block" data-lang="ja" style="margin-top: 8px;">
           <strong>解説動画（YouTube Shorts）:</strong>
@@ -1259,6 +1371,7 @@
       <h2 class="lang-block" data-lang="pt">Principais recursos</h2>
       <h2 class="lang-block" data-lang="es">Funciones principales</h2>
       <h2 class="lang-block" data-lang="fr">Fonctions principales</h2>
+<h2 class="lang-block" data-lang="ar">الوظائف الرئيسية</h2>
       <figure class="support-illustration">
         <img src="support-illustrations/main-features.png" alt="Main features of Link2Mat" loading="lazy" />
       </figure>
@@ -1270,12 +1383,14 @@
       <h3 class="lang-block" data-lang="pt">Estudo de consolidação (revisão espaçada)</h3>
       <h3 class="lang-block" data-lang="es">Estudio de consolidación (repaso espaciado)</h3>
       <h3 class="lang-block" data-lang="fr">Étude de mémorisation (révision espacée)</h3>
+<h3 class="lang-block" data-lang="ar">دراسة التثبيت (مراجعة متباعدة)</h3>
       <p class="muted lang-block lang-visible" data-lang="en">Come back to saved links and clips on a rhythm—helps moves and details stick (optional).</p>
       <p class="muted lang-block" data-lang="ja">忘れそうな頃に見返しをガイドします。反復によって記憶に定着しやすくします。</p>
       <p class="muted lang-block" data-lang="ko">한 번 보고 끝내지 않고, 저장한 내용을 여러 번 돌아보며 기억에 남기기 쉽게 합니다(선택).</p>
       <p class="muted lang-block" data-lang="pt">Volte a links e clipes salvos em ritmo—ajuda a fixar movimentos e detalhes (opcional).</p>
       <p class="muted lang-block" data-lang="es">Vuelve a enlaces y clips guardados con un ritmo: ayuda a fijar movimientos y detalles (opcional).</p>
       <p class="muted lang-block" data-lang="fr">Revenez à vos liens et clips enregistrés sur un rythme—pour mieux ancrer gestes et détails (facultatif).</p>
+<p class="muted lang-block" data-lang="ar">عُد إلى الروابط والمقاطع المحفوظة بإيقاع يساعد على تثبيت الحركات والتفاصيل (اختياري).</p>
       <figure class="support-illustration">
         <img src="support-illustrations/retention-study.png" alt="Spaced review for retention study" loading="lazy" />
       </figure>
@@ -1392,6 +1507,12 @@
               La frontière du jour d’apprentissage (4:00 locale) et la première apparition sur la liste suivent le calendrier affiché dans l’app.
             </p>
           </div>
+
+          <div class="lang-block" data-lang="ar">
+            <p>ننسى مع الوقت، وهذه هي الصورة المعتادة وراء <a href="https://ar.wikipedia.org/wiki/%D9%85%D9%86%D8%AD%D9%86%D9%89_%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7%D9%86">منحنى النسيان</a>. المراجعات القصيرة المتباعدة غالباً ما تثبّت التقنيات أكثر من جلسة حشو واحدة، وهذه فكرة <a href="https://en.wikipedia.org/wiki/Spaced_repetition">التكرار المتباعد</a>. دراسة التثبيت تجلب هذا الإيقاع إلى Link2Mat للروابط والمقاطع التي تهمك.</p>
+            <p>افتح <strong>دراسة التثبيت لليوم</strong> من تبويب المكتبة عندما تريد المراجعة. التذكيرات والإجراءات المجمّعة ونسخ جدولك احتياطياً متاحة داخل التطبيق.</p>
+            <p>بعد أن تعلّم جولة الدراسة مكتملة، تتباعد الاستحقاقات التالية تقريباً هكذا: <strong>يوم واحد</strong> ← <strong>3 أيام</strong> ← <strong>أسبوع</strong> ← <strong>أسبوعان</strong> ← <strong>4 أسابيع</strong>، ثم نحو <strong>كل 4 أسابيع</strong> ما دامت دراسة التثبيت مفعّلة لذلك العنصر. حد يوم الدراسة (4:00 بالتوقيت المحلي) وأول ظهور في القائمة يتبعان الجدول المعروض في التطبيق.</p>
+          </div>
         </div>
         <figure class="support-video-embed" data-video-ja="1U0YisCG9io" data-video-en="KPRGxcQDkR8">
           <iframe
@@ -1427,6 +1548,11 @@
           <strong>Guide vidéo (YouTube Shorts) :</strong>
           <a href="https://www.youtube.com/shorts/KPRGxcQDkR8" rel="noopener noreferrer">Review before you forget | Link2Mat retention study</a>
         </p>
+
+        <p class="muted lang-block" data-lang="ar" style="margin-top: 8px;">
+          <strong>فيديو شرح (YouTube Shorts):</strong>
+          <a href="https://www.youtube.com/shorts/KPRGxcQDkR8" rel="noopener noreferrer">دراسة التثبيت: راجع عندما أوشك على النسيان</a>
+        </p>
       </div>
       </div>
 
@@ -1436,6 +1562,7 @@
       <h3 class="lang-block" data-lang="pt">Resumo dos recursos</h3>
       <h3 class="lang-block" data-lang="es">Resumen de funciones</h3>
       <h3 class="lang-block" data-lang="fr">Résumé des fonctions</h3>
+<h3 class="lang-block" data-lang="ar">ملخص الوظائف</h3>
       <div class="lang-blocks-row">
         <div class="lang-block lang-visible two-col" data-lang="en">
           <div class="card">
@@ -1557,6 +1684,26 @@
             </ul>
           </div>
         </div>
+          <div class="lang-block two-col" data-lang="ar">
+            <div class="card">
+              <p><strong>ماذا تستطيع أن تفعل</strong></p>
+              <ul>
+                <li>احفظ روابط الويب (المشاركة من تطبيقات أخرى، أو اللصق) وأضف فيديوهات وصور من مكتبتك (من الصور ← اختيار من المكتبة)</li>
+                <li>أنشئ مقاطع</li>
+                <li>ضع وسوماً وابحث</li>
+                <li>كل شيء يبقى على الجهاز</li>
+              </ul>
+            </div>
+            <div class="card">
+              <p><strong>يناسب</strong></p>
+              <ul>
+                <li>جمع المراجع</li>
+                <li>ملاحظات الدراسة</li>
+                <li>سجل التمرين</li>
+                <li>البحث السريع</li>
+              </ul>
+            </div>
+          </div>
         <p class="lang-block lang-visible" data-lang="en">You can dictate a title or note. This is not ordinary speech recognition: the app passes jiu-jitsu technique names as hints so those terms are recognized more often. After you speak, you can check the sentence before it is saved, and corrections you send help us keep improving recognition.</p>
         <p class="lang-block" data-lang="ja">タイトルやメモはマイクで音声入力できます。一般的な音声認識そのものではなく、柔術の技名をヒントとして渡して、テクニック名が拾われやすくしています。話したあとは文を確認してから入れられ、直した内容は今後の認識の改善に使います。</p>
         <p class="lang-block" data-lang="ko">제목과 메모는 마이크로 음성 입력할 수 있습니다. 일반적인 음성 인식이 아니라, 주짓수 기술 이름을 힌트로 넘겨 기술 이름이 더 잘 인식되게 합니다. 말한 뒤에는 문장을 확인한 다음 넣을 수 있고, 고친 내용은 앞으로의 인식 개선에 사용합니다.</p>
@@ -1589,6 +1736,7 @@
       <h2 class="lang-block" data-lang="pt">Capturas de tela</h2>
       <h2 class="lang-block" data-lang="es">Capturas</h2>
       <h2 class="lang-block" data-lang="fr">Captures</h2>
+<h2 class="lang-block" data-lang="ar">لقطات الشاشة</h2>
       <p class="muted">iPhone / iPad / Android</p>
       <div class="tabs" role="tablist" aria-label="Screenshots">
         <button class="tab-btn" role="tab" aria-selected="true" data-tab="iphone">iPhone</button>
@@ -1597,7 +1745,7 @@
       </div>
 
       <div class="tab-panel active" data-panel="iphone">
-        <div class="shots">
+        <div class="shots shots-locale">
           <figure class="shot" data-caption="Save links for Jiu-Jitsu learning / 柔術リンクを保存 / 주짓수 학습 링크 저장 / Salve links para aprender Jiu-Jitsu / Guarda enlaces para aprender jiu-jitsu / Enregistrez des liens pour apprendre le jiu-jitsu">
             <img data-device="iphone" data-shot="1" src="screenshots/iphone/en_1.png" alt="iPhone - Library overview" loading="lazy" />
             <figcaption>Save links for Jiu-Jitsu learning / 柔術リンクを保存 / 주짓수 학습 링크 저장 / Salve links para aprender Jiu-Jitsu / Guarda enlaces para aprender jiu-jitsu / Enregistrez des liens pour apprendre le jiu-jitsu</figcaption>
@@ -1645,8 +1793,51 @@
         </div>
       </div>
 
+
+        <div class="shots shots-store">
+          <figure class="shot shot-hero" data-caption="رفيق لتعلّم الجيو جيتسو">
+            <img src="screenshots/iphone/ar_0.png" alt="رفيق لتعلّم الجيو جيتسو" loading="lazy" />
+            <figcaption>رفيق لتعلّم الجيو جيتسو</figcaption>
+          </figure>
+          <figure class="shot" data-caption="الروابط وفيديوهات الجهاز معاً. المكتبة والقوائم في تطبيق واحد">
+            <img src="screenshots/iphone/ar_1.png" alt="الروابط وفيديوهات الجهاز معاً. المكتبة والقوائم في تطبيق واحد" loading="lazy" />
+            <figcaption>الروابط وفيديوهات الجهاز معاً. المكتبة والقوائم في تطبيق واحد</figcaption>
+          </figure>
+          <figure class="shot" data-caption="الصور أو المشاركة أو نسخة احتياطية. استورد من أي منها">
+            <img src="screenshots/iphone/ar_2.png" alt="الصور أو المشاركة أو نسخة احتياطية. استورد من أي منها" loading="lazy" />
+            <figcaption>الصور أو المشاركة أو نسخة احتياطية. استورد من أي منها</figcaption>
+          </figure>
+          <figure class="shot" data-caption="حدّد تفاصيل الطابع الزمني وأنشئ مقاطع. احتفظ بالمقاطع التي تحدّدها">
+            <img src="screenshots/iphone/ar_3.png" alt="حدّد تفاصيل الطابع الزمني وأنشئ مقاطع. احتفظ بالمقاطع التي تحدّدها" loading="lazy" />
+            <figcaption>حدّد تفاصيل الطابع الزمني وأنشئ مقاطع. احتفظ بالمقاطع التي تحدّدها</figcaption>
+          </figure>
+          <figure class="shot" data-caption="اقتراحات وسوم ذات صلة. من الوسوم التي استخدمتها، اختر الوسوم المرتبطة لإضافتها">
+            <img src="screenshots/iphone/ar_4.png" alt="اقتراحات وسوم ذات صلة. من الوسوم التي استخدمتها، اختر الوسوم المرتبطة لإضافتها" loading="lazy" />
+            <figcaption>اقتراحات وسوم ذات صلة. من الوسوم التي استخدمتها، اختر الوسوم المرتبطة لإضافتها</figcaption>
+          </figure>
+          <figure class="shot" data-caption="حدّد الوسوم حسب جزء الجسم. اضغط على الرسم لإضافة وسوم الوضعية">
+            <img src="screenshots/iphone/ar_5.png" alt="حدّد الوسوم حسب جزء الجسم. اضغط على الرسم لإضافة وسوم الوضعية" loading="lazy" />
+            <figcaption>حدّد الوسوم حسب جزء الجسم. اضغط على الرسم لإضافة وسوم الوضعية</figcaption>
+          </figure>
+          <figure class="shot" data-caption="دراسة التثبيت بمراجعة متباعدة. بتوقيت يتبع منحنى النسيان">
+            <img src="screenshots/iphone/ar_7.png" alt="دراسة التثبيت بمراجعة متباعدة. بتوقيت يتبع منحنى النسيان" loading="lazy" />
+            <figcaption>دراسة التثبيت بمراجعة متباعدة. بتوقيت يتبع منحنى النسيان</figcaption>
+          </figure>
+          <figure class="shot" data-caption="ابحث بالنص والوسوم. ادمج التصفية لنتائج أدق">
+            <img src="screenshots/iphone/ar_8.png" alt="ابحث بالنص والوسوم. ادمج التصفية لنتائج أدق" loading="lazy" />
+            <figcaption>ابحث بالنص والوسوم. ادمج التصفية لنتائج أدق</figcaption>
+          </figure>
+          <figure class="shot" data-caption="الوسوم الأكثر استخداماً بالترتيب. اضغط على وسم للبحث عن العناصر المطابقة">
+            <img src="screenshots/iphone/ar_9.png" alt="الوسوم الأكثر استخداماً بالترتيب. اضغط على وسم للبحث عن العناصر المطابقة" loading="lazy" />
+            <figcaption>الوسوم الأكثر استخداماً بالترتيب. اضغط على وسم للبحث عن العناصر المطابقة</figcaption>
+          </figure>
+          <figure class="shot" data-caption="أملِ العنوان والملاحظات. EN·JA·KO·PT·ES·FR·AR">
+            <img src="screenshots/iphone/ar_10.png" alt="أملِ العنوان والملاحظات. EN·JA·KO·PT·ES·FR·AR" loading="lazy" />
+            <figcaption>أملِ العنوان والملاحظات. EN·JA·KO·PT·ES·FR·AR</figcaption>
+          </figure>
+        </div>
       <div class="tab-panel" data-panel="ipad">
-        <div class="shots shots-ipad">
+        <div class="shots shots-ipad shots-locale">
           <figure class="shot" data-caption="Save links for Jiu-Jitsu learning / 柔術リンクを保存 / 주짓수 학습 링크 저장 / Salve links para aprender Jiu-Jitsu / Guarda enlaces para aprender jiu-jitsu / Enregistrez des liens pour apprendre le jiu-jitsu">
             <img data-device="ipad" data-shot="1" src="screenshots/ipad/en_1.png" alt="iPad - Library overview" loading="lazy" />
             <figcaption>Save links for Jiu-Jitsu learning / 柔術リンクを保存 / 주짓수 학습 링크 저장 / Salve links para aprender Jiu-Jitsu / Guarda enlaces para aprender jiu-jitsu / Enregistrez des liens pour apprendre le jiu-jitsu</figcaption>
@@ -1694,6 +1885,49 @@
         </div>
       </div>
 
+
+        <div class="shots shots-store shots-ipad">
+          <figure class="shot shot-hero" data-caption="رفيق لتعلّم الجيو جيتسو">
+            <img src="screenshots/ipad/ar_0.png" alt="رفيق لتعلّم الجيو جيتسو" loading="lazy" />
+            <figcaption>رفيق لتعلّم الجيو جيتسو</figcaption>
+          </figure>
+          <figure class="shot" data-caption="الروابط وفيديوهات الجهاز معاً. المكتبة والقوائم في تطبيق واحد">
+            <img src="screenshots/ipad/ar_1.png" alt="الروابط وفيديوهات الجهاز معاً. المكتبة والقوائم في تطبيق واحد" loading="lazy" />
+            <figcaption>الروابط وفيديوهات الجهاز معاً. المكتبة والقوائم في تطبيق واحد</figcaption>
+          </figure>
+          <figure class="shot" data-caption="الصور أو المشاركة أو نسخة احتياطية. استورد من أي منها">
+            <img src="screenshots/ipad/ar_2.png" alt="الصور أو المشاركة أو نسخة احتياطية. استورد من أي منها" loading="lazy" />
+            <figcaption>الصور أو المشاركة أو نسخة احتياطية. استورد من أي منها</figcaption>
+          </figure>
+          <figure class="shot" data-caption="حدّد تفاصيل الطابع الزمني وأنشئ مقاطع. احتفظ بالمقاطع التي تحدّدها">
+            <img src="screenshots/ipad/ar_3.png" alt="حدّد تفاصيل الطابع الزمني وأنشئ مقاطع. احتفظ بالمقاطع التي تحدّدها" loading="lazy" />
+            <figcaption>حدّد تفاصيل الطابع الزمني وأنشئ مقاطع. احتفظ بالمقاطع التي تحدّدها</figcaption>
+          </figure>
+          <figure class="shot" data-caption="اقتراحات وسوم ذات صلة. من الوسوم التي استخدمتها، اختر الوسوم المرتبطة لإضافتها">
+            <img src="screenshots/ipad/ar_4.png" alt="اقتراحات وسوم ذات صلة. من الوسوم التي استخدمتها، اختر الوسوم المرتبطة لإضافتها" loading="lazy" />
+            <figcaption>اقتراحات وسوم ذات صلة. من الوسوم التي استخدمتها، اختر الوسوم المرتبطة لإضافتها</figcaption>
+          </figure>
+          <figure class="shot" data-caption="حدّد الوسوم حسب جزء الجسم. اضغط على الرسم لإضافة وسوم الوضعية">
+            <img src="screenshots/ipad/ar_5.png" alt="حدّد الوسوم حسب جزء الجسم. اضغط على الرسم لإضافة وسوم الوضعية" loading="lazy" />
+            <figcaption>حدّد الوسوم حسب جزء الجسم. اضغط على الرسم لإضافة وسوم الوضعية</figcaption>
+          </figure>
+          <figure class="shot" data-caption="دراسة التثبيت بمراجعة متباعدة. بتوقيت يتبع منحنى النسيان">
+            <img src="screenshots/ipad/ar_7.png" alt="دراسة التثبيت بمراجعة متباعدة. بتوقيت يتبع منحنى النسيان" loading="lazy" />
+            <figcaption>دراسة التثبيت بمراجعة متباعدة. بتوقيت يتبع منحنى النسيان</figcaption>
+          </figure>
+          <figure class="shot" data-caption="ابحث بالنص والوسوم. ادمج التصفية لنتائج أدق">
+            <img src="screenshots/ipad/ar_8.png" alt="ابحث بالنص والوسوم. ادمج التصفية لنتائج أدق" loading="lazy" />
+            <figcaption>ابحث بالنص والوسوم. ادمج التصفية لنتائج أدق</figcaption>
+          </figure>
+          <figure class="shot" data-caption="الوسوم الأكثر استخداماً بالترتيب. اضغط على وسم للبحث عن العناصر المطابقة">
+            <img src="screenshots/ipad/ar_9.png" alt="الوسوم الأكثر استخداماً بالترتيب. اضغط على وسم للبحث عن العناصر المطابقة" loading="lazy" />
+            <figcaption>الوسوم الأكثر استخداماً بالترتيب. اضغط على وسم للبحث عن العناصر المطابقة</figcaption>
+          </figure>
+          <figure class="shot" data-caption="أملِ العنوان والملاحظات. EN·JA·KO·PT·ES·FR·AR">
+            <img src="screenshots/ipad/ar_10.png" alt="أملِ العنوان والملاحظات. EN·JA·KO·PT·ES·FR·AR" loading="lazy" />
+            <figcaption>أملِ العنوان والملاحظات. EN·JA·KO·PT·ES·FR·AR</figcaption>
+          </figure>
+        </div>
       <div class="tab-panel" data-panel="android">
         <div class="shots">
           <figure class="shot" data-caption="Library overview / 保存リンク一覧 / 라이브러리 개요 / Salve links para aprender Jiu-Jitsu / Guarda enlaces para aprender jiu-jitsu / Enregistrez des liens pour apprendre le jiu-jitsu">
@@ -1741,6 +1975,7 @@
       <h2 class="lang-block" data-lang="pt">Contato</h2>
       <h2 class="lang-block" data-lang="es">Contacto</h2>
       <h2 class="lang-block" data-lang="fr">Contact</h2>
+<h2 class="lang-block" data-lang="ar">التواصل</h2>
       <div class="support-section support-section-media-right">
         <div class="support-section-media">
           <figure class="support-illustration">
@@ -1803,6 +2038,15 @@
           <p class="muted">Les demandes d’assistance sont traitées par e-mail.</p>
           <p class="muted">Website: <a href="https://link2mat.com">https://link2mat.com</a></p>
         </div>
+        <div class="lang-block card" data-lang="ar">
+          <p><strong>بريد الدعم</strong></p>
+          <p><a href="mailto:support@link2mat.com">support@link2mat.com</a></p>
+          <p class="muted">نرد خلال 3 أيام عمل (بتوقيت اليابان).</p>
+          <p class="muted">Instagram: <a href="https://www.instagram.com/link2mat/" rel="noopener noreferrer">https://www.instagram.com/link2mat/</a></p>
+          <p class="muted">X: <a href="https://x.com/link2mat_bjj" rel="noopener noreferrer">https://x.com/link2mat_bjj</a></p>
+          <p class="muted">طلبات الدعم تُعالَج عبر البريد.</p>
+          <p class="muted">Website: <a href="https://link2mat.com">https://link2mat.com</a></p>
+        </div>
       </div>
         </div>
       </div>
@@ -1813,6 +2057,7 @@
       <h2 class="lang-block" data-lang="pt">Antes de entrar em contato</h2>
       <h2 class="lang-block" data-lang="es">Antes de contactar</h2>
       <h2 class="lang-block" data-lang="fr">Avant de nous contacter</h2>
+<h2 class="lang-block" data-lang="ar">قبل أن تراسلنا</h2>
       <div class="lang-blocks-row">
         <div class="lang-block lang-visible" data-lang="en">
           <p>Please include the following so we can help faster:</p>
@@ -1880,6 +2125,17 @@
             <li>Captures d’écran ou enregistrement</li>
           </ul>
         </div>
+        <div class="lang-block" data-lang="ar">
+          <p>أرفق ما يلي لنساعدك أسرع:</p>
+          <ul>
+            <li>طراز الجهاز</li>
+            <li>إصدار نظام التشغيل</li>
+            <li>إصدار التطبيق</li>
+            <li>الرابط إذا كانت المشكلة خاصة برابط</li>
+            <li>خطوات إعادة المشكلة</li>
+            <li>لقطات شاشة أو تسجيل للشاشة إن أمكن</li>
+          </ul>
+        </div>
       </div>
 
       <span id="faq" class="section-anchor" aria-hidden="true"></span>
@@ -1889,6 +2145,7 @@
       <h2 class="lang-block" data-lang="pt">Perguntas frequentes</h2>
       <h2 class="lang-block" data-lang="es">Preguntas frecuentes</h2>
       <h2 class="lang-block" data-lang="fr">FAQ</h2>
+<h2 class="lang-block" data-lang="ar">الأسئلة الشائعة</h2>
       <div class="bilingual">
         <div class="lang-block lang-visible" data-lang="en">
           <p><strong>Q.</strong> Does iCloud sync my changes between iPhone and iPad?</p>
@@ -2055,6 +2312,16 @@
             des éléments dans l’app ou désinstaller l’app pour tout effacer.
           </p>
         </div>
+        <div class="lang-block" data-lang="ar">
+          <p><strong>س.</strong> هل تتزامن تغييراتي بين iPhone و iPad عبر iCloud؟</p>
+          <p><strong>ج.</strong> لا. أُزيلت مزامنة iCloud (CloudKit) بين الأجهزة من Link2Mat. تبقى مكتبتك على كل جهاز. لنقلها إلى جهاز آخر، استخدم النسخ الاحتياطي والاستعادة، أو التصدير والاستيراد، من إعدادات المكتبة.</p>
+          <p><strong>س.</strong> ما السعر؟</p>
+          <p><strong>ج.</strong> الخطة المجانية: حتى 30 عنصراً من Link2Mat و120 مقطعاً. يمكنك الاستمرار ضمن هذه الحدود دون اشتراك. خطة Link2Mat الاختيارية: عناصر ومقاطع بلا حدود ومزايا Pro أخرى. عند بدء الاشتراك تحصل على فترة تجريبية مجانية مدتها 30 يوماً، ثم رسوم شهرية بتجديد تلقائي. يظهر السعر بعملتك المحلية في شاشة الشراء. تبدأ الفترة التجريبية عند الاشتراك، لا عند تنزيل التطبيق.</p>
+          <p><strong>س.</strong> لا تظهر الصور المصغّرة أو البيانات الوصفية.</p>
+          <p><strong>ج.</strong> بعض المواقع تمنع قراءة البيانات الوصفية. أعد المحاولة على شبكة مستقرة. يمكنك أيضاً تعيين صورة خاصة، مثل لقطة من شاشتك. استخدم صوراً لديك حق استخدامها. الاستخدام الشخصي داخل التطبيق مقبول في العادة، لكن إعادة التوزيع غير مسموحة.</p>
+          <p><strong>س.</strong> أريد حذف بياناتي.</p>
+          <p><strong>ج.</strong> بياناتك محفوظة على جهازك فقط. يمكنك حذف العناصر داخل التطبيق، أو حذف التطبيق لإزالة كل البيانات.</p>
+        </div>
       </div>
 
       <span id="tag-help" class="section-anchor" aria-hidden="true"></span>
@@ -2064,6 +2331,7 @@
       <h2 class="lang-block" data-lang="pt">Ajuda de tags</h2>
       <h2 class="lang-block" data-lang="es">Ayuda de etiquetas</h2>
       <h2 class="lang-block" data-lang="fr">Aide aux tags</h2>
+<h2 class="lang-block" data-lang="ar">مساعدة الوسوم</h2>
       <div class="bilingual">
         <div class="lang-block lang-visible" data-lang="en">
           <p>Learn how tags are structured and check terms.</p>
@@ -2131,6 +2399,11 @@
             politiques générales, écrivez au support.
           </p>
         </div>
+        <div class="lang-block" data-lang="ar">
+          <p>تعرّف على بنية الوسوم وتحقق من المصطلحات.</p>
+          <p>داخل التطبيق يمكنك تصفية الوسوم حسب الفئة (المسكة، السيطرة، الجارد، تجاوز الجارد، السويب، الهروب، الإخضاع، أخرى) أو حسب جزء الجسم. ضمن «أخرى» يمكنك التضييق بـ من الأعلى أو من الأسفل أو أخرى.</p>
+          <p class="muted">إذا كانت لديك طلبات أو تعديلات على نظام الوسوم، راسلنا. الجيو جيتسو يتطور كل يوم، ومعرفة المجتمع تجعله أفضل. في الوقت نفسه نريد أن تبقى الوسوم مفهومة، فنوازن بين الوضوح والتغطية. نرحب بنصيحة الممارسين ذوي الخبرة. لطلب وسم محدد استخدم الطلب داخل التطبيق، وللسياسة العامة راسل الدعم.</p>
+        </div>
       </div>
       <p class="lang-block lang-visible" data-lang="en">
         <a href="tags.html">Tag Help</a>
@@ -2150,6 +2423,9 @@
       <p class="lang-block" data-lang="fr">
         <a href="tags.html">Aide aux tags</a>
       </p>
+      <p class="lang-block" data-lang="ar">
+        <a href="tags.html">مساعدة الوسوم</a>
+      </p>
       <p class="muted lang-block lang-visible" data-lang="en">
         Requests about specific tags are accepted in the app. For tag policy in general, email support.
       </p>
@@ -2168,6 +2444,9 @@
       <p class="muted lang-block" data-lang="fr">
         Les demandes de tags spécifiques sont acceptées dans l’app. Pour les politiques générales, écrivez au support.
       </p>
+      <p class="muted lang-block" data-lang="ar">
+        طلبات الوسوم المحددة تُقبل داخل التطبيق. لسياسة الوسوم عامة، راسل الدعم.
+      </p>
 
       <h2 class="lang-block lang-visible" data-lang="en">Rights & Disclaimer</h2>
       <h2 class="lang-block" data-lang="ja">権利と免責</h2>
@@ -2175,6 +2454,7 @@
       <h2 class="lang-block" data-lang="pt">Direitos e isenção</h2>
       <h2 class="lang-block" data-lang="es">Derechos y exención</h2>
       <h2 class="lang-block" data-lang="fr">Droits et responsabilité</h2>
+<h2 class="lang-block" data-lang="ar">الحقوق وإخلاء المسؤولية</h2>
       <div class="card">
         <div class="bilingual">
           <div class="lang-block lang-visible" data-lang="en">
@@ -2249,6 +2529,12 @@
               L’usage personnel dans l’app est généralement acceptable, mais la redistribution est interdite.
             </p>
           </div>
+          <div class="lang-block" data-lang="ar">
+            <p><strong>الحقوق والملكية</strong></p>
+            <p>يخزّن Link2Mat الروابط وملاحظاتك. لا يستضيف محتوى الفيديو ولا يوزّعه. يبقى محتوى الغير ملكاً لأصحابه.</p>
+            <p><strong>استخدام الصور والمحتوى</strong></p>
+            <p>استخدم صوراً ومحتوى لديك حق استخدامه. الاستخدام الشخصي داخل التطبيق مقبول في العادة، لكن إعادة التوزيع غير مسموحة.</p>
+          </div>
         </div>
       </div>
 
@@ -2258,6 +2544,7 @@
       <h2 class="lang-block" data-lang="pt">Privacidade</h2>
       <h2 class="lang-block" data-lang="es">Privacidad</h2>
       <h2 class="lang-block" data-lang="fr">Confidentialité</h2>
+<h2 class="lang-block" data-lang="ar">الخصوصية</h2>
       <div class="lang-blocks-row">
         <div class="lang-block lang-visible" data-lang="en">
           <p>
@@ -2319,6 +2606,10 @@
             <a href="terms.html">Conditions d’utilisation</a>
           </p>
         </div>
+        <div class="lang-block" data-lang="ar">
+          <p>راجع سياسة الخصوصية: <a href="privacy.html">سياسة الخصوصية</a></p>
+          <p>شروط الاستخدام: <a href="terms.html">شروط الاستخدام</a></p>
+        </div>
       </div>
 
       <p class="muted lang-block lang-visible" data-lang="en">© 2026 Link2Mat. All rights reserved.</p>
@@ -2327,6 +2618,7 @@
       <p class="muted lang-block" data-lang="pt">© 2026 Link2Mat. Todos os direitos reservados.</p>
       <p class="muted lang-block" data-lang="es">© 2026 Link2Mat. Todos los derechos reservados.</p>
       <p class="muted lang-block" data-lang="fr">© 2026 Link2Mat. Tous droits réservés.</p>
+<p class="muted lang-block" data-lang="ar">© 2026 Link2Mat. جميع الحقوق محفوظة.</p>
     </div>
 
     <div class="lightbox" aria-hidden="true" role="dialog" aria-label="Screenshot viewer">
@@ -2345,7 +2637,7 @@
         const langButtons = document.querySelectorAll(".lang-btn");
         const langBlocks = document.querySelectorAll(".lang-block");
 
-        /** Caption order in data-caption: en / ja / ko / pt / es / fr. Arabic (ar) uses EN captions until AR segments exist. */
+        /** Caption order in data-caption: en / ja / ko / pt / es / fr. Store shots for Arabic keep their own caption. */
         const SUPPORT_LANGS = ["en", "ja", "ko", "pt", "es", "fr", "ar"];
         const CAPTION_LANGS = ["en", "ja", "ko", "pt", "es", "fr"];
 
@@ -2354,12 +2646,22 @@
           return i >= 0 ? i : 0;
         }
 
+        function hasArSibling(el) {
+          let n = el.nextElementSibling;
+          while (n && n.classList.contains("lang-block")) {
+            const dl = n.getAttribute("data-lang");
+            if (dl === "ar") return true;
+            if (dl === "en") return false;
+            n = n.nextElementSibling;
+          }
+          return false;
+        }
+
         function setLang(lang) {
           document.body.setAttribute("data-lang", lang);
           langBlocks.forEach((el) => {
             const d = el.getAttribute("data-lang");
-            // Phase 1 Arabic: AR where present + EN fallback for untranslated sections (RTL deferred).
-            const on = d === lang || (lang === "ar" && d === "en");
+            const on = d === lang || (lang === "ar" && d === "en" && !hasArSibling(el));
             el.classList.toggle("lang-visible", on);
           });
           langButtons.forEach((btn) => {
@@ -2369,6 +2671,7 @@
           });
           const idx = captionLangIndex(lang);
           document.querySelectorAll(".shot").forEach((shot) => {
+            if (shot.closest(".shots-store")) return;
             const full = shot.getAttribute("data-caption-full") || shot.getAttribute("data-caption") || "";
             if (!shot.hasAttribute("data-caption-full")) shot.setAttribute("data-caption-full", full);
             const parts = full.split(" / ");
@@ -2378,6 +2681,7 @@
             if (fig) fig.textContent = text;
           });
           document.querySelectorAll("img[data-device][data-shot]").forEach((img) => {
+            if (lang === "ar" && img.closest(".shots-locale")) return;
             const device = img.getAttribute("data-device");
             const shot = img.getAttribute("data-shot");
             img.src = "screenshots/" + device + "/" + lang + "_" + shot + ".png";
