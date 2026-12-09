@@ -1,0 +1,3290 @@
+{
+  "version": "3",
+  "locales": {
+    "ja": {
+      "replacements": [
+        {
+          "from": "リバースクロス後にコントロール",
+          "to": "リバースクロスボディコントロール",
+          "id": "B2"
+        },
+        {
+          "from": "シングルレックエスガード",
+          "to": "シングルレッグエックスガード",
+          "id": "B1"
+        },
+        {
+          "from": "ペルを引き出して",
+          "to": "ラペルを引き出して",
+          "id": "A1-short",
+          "notPrecededBy": [
+            "ラ"
+          ]
+        },
+        {
+          "from": "からシールドフック",
+          "to": "からニーシールドフック",
+          "id": "B5"
+        },
+        {
+          "from": "クラックを切って",
+          "to": "レッグドラッグを切って",
+          "id": "B4"
+        },
+        {
+          "from": "リバスイープ",
+          "to": "リバデラへ、スイープ",
+          "id": "B4-short"
+        },
+        {
+          "from": "ロスで入って",
+          "to": "クロスニーで入って",
+          "id": "A6"
+        },
+        {
+          "from": "クロスで入って",
+          "to": "クロスニーで入って",
+          "id": "A6"
+        },
+        {
+          "from": "腕をラップ",
+          "to": "腕をトラップ",
+          "id": "A1"
+        },
+        {
+          "from": "奥をクロス",
+          "to": "奥襟をクロス",
+          "id": "A2"
+        },
+        {
+          "from": "シザースリープ",
+          "to": "シザースィープ",
+          "id": "B6"
+        },
+        {
+          "from": "シザーシープ",
+          "to": "シザースィープ",
+          "id": "B6"
+        },
+        {
+          "from": "シングルレッドXガード",
+          "to": "シングルレッグエックスガード",
+          "id": "B1"
+        },
+        {
+          "from": "プロスグリップ",
+          "to": "クロスグリップ",
+          "id": "A2"
+        },
+        {
+          "from": "クロスフリップ",
+          "to": "クロスグリップ",
+          "id": "A2"
+        },
+        {
+          "from": "レックドラック",
+          "to": "レッグドラッグ",
+          "id": "B4-short"
+        },
+        {
+          "from": "レックドラッグ",
+          "to": "レッグドラッグ",
+          "id": "B4"
+        },
+        {
+          "from": "レックトラック",
+          "to": "レッグドラッグ",
+          "id": "B4"
+        },
+        {
+          "from": "レッドドラッグ",
+          "to": "レッグドラッグ",
+          "id": "B4"
+        },
+        {
+          "from": "アームドラック",
+          "to": "アームドラッグ",
+          "id": "B7"
+        },
+        {
+          "from": "アームトラック",
+          "to": "アームドラッグ",
+          "id": "B7"
+        },
+        {
+          "from": "バットを取る",
+          "to": "バックを取る",
+          "id": "B7"
+        },
+        {
+          "from": "ロスチーク",
+          "to": "クロスチョーク",
+          "id": "B6"
+        },
+        {
+          "from": "テラヒーバ",
+          "to": "デラヒーバ",
+          "id": "B4"
+        },
+        {
+          "from": "デラヒバ",
+          "to": "デラヒーバ",
+          "id": "B4"
+        },
+        {
+          "from": "デラシーバ",
+          "to": "デラヒーバ",
+          "id": "B4"
+        },
+        {
+          "from": "ドロップに",
+          "to": "ドロップニー",
+          "id": "B1"
+        },
+        {
+          "from": "2シールド",
+          "to": "ニーシールド",
+          "id": "B5"
+        },
+        {
+          "from": "クロス2",
+          "to": "クロスニー",
+          "id": "A6"
+        },
+        {
+          "from": "にカット",
+          "to": "ニーカット",
+          "id": "B3"
+        },
+        {
+          "from": "2カット",
+          "to": "ニーカット",
+          "id": "B3"
+        },
+        {
+          "from": "1番締め",
+          "to": "一番絞め",
+          "id": "A2"
+        },
+        {
+          "from": "お入り",
+          "to": "奥襟",
+          "id": "A2"
+        },
+        {
+          "from": "ラベル",
+          "to": "ラペル",
+          "id": "A1"
+        },
+        {
+          "from": "エックスパス",
+          "to": "Xパス",
+          "id": "x-pass-2026-11-16"
+        },
+        {
+          "from": "エクスパス",
+          "to": "Xパス",
+          "id": "support-2026-11-16"
+        },
+        {
+          "from": "たち",
+          "to": "立ち",
+          "id": "standing-start-2026-11-18",
+          "at": "start"
+        },
+        {
+          "from": "館",
+          "to": "立ち",
+          "id": "standing-start-2026-11-19",
+          "at": "start"
+        },
+        {
+          "from": "達",
+          "to": "立ち",
+          "id": "standing-start-2026-11-30",
+          "at": "start",
+          "notFollowedBy": [
+            "成",
+            "人"
+          ]
+        },
+        {
+          "from": "タチ",
+          "to": "立ち",
+          "id": "standing-start-2026-11-30",
+          "at": "start"
+        },
+        {
+          "from": "ロシアン対",
+          "to": "ロシアンタイ",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "ロシアン体",
+          "to": "ロシアンタイ",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "しグリップ",
+          "to": "Cグリップ",
+          "id": "c-grip-2026-12-01",
+          "notPrecededBy": [
+            "押"
+          ]
+        },
+        {
+          "from": "逆転に持ち替え",
+          "to": "逆手に持ち替え",
+          "id": "reverse-grip-2026-12-01"
+        },
+        {
+          "from": "トゥーonMya",
+          "to": "2 on 1 や",
+          "id": "two-on-one-2026-12-01"
+        },
+        {
+          "from": "トゥーonmya",
+          "to": "2 on 1 や",
+          "id": "two-on-one-2026-12-01"
+        },
+        {
+          "from": "ノーギラソ",
+          "to": "ノーギラッソー",
+          "id": "nogi-lasso-2026-12-01"
+        },
+        {
+          "from": "シーグリップ",
+          "to": "Cグリップ",
+          "id": "c-grip-2026-12-03"
+        },
+        {
+          "from": "逆転に持ち帰って",
+          "to": "逆手に持ち替えて",
+          "id": "reverse-grip-2026-12-03"
+        },
+        {
+          "from": "逆手に持ち帰って",
+          "to": "逆手に持ち替えて",
+          "id": "regrip-2026-12-03"
+        },
+        {
+          "from": "パスル",
+          "to": "パスする",
+          "id": "pass-2026-12-03",
+          "at": "end"
+        },
+        {
+          "from": "ノーギラスイープ",
+          "to": "ノーギラッソーからスイープ",
+          "id": "nogi-lasso-sweep-2026-12-03"
+        },
+        {
+          "from": "ノーギラッソ",
+          "to": "ノーギラッソー",
+          "id": "nogi-lasso-2026-12-03",
+          "notFollowedBy": [
+            "ー"
+          ]
+        },
+        {
+          "from": "数オンワン",
+          "to": "ツーオンワン",
+          "id": "two-on-one-2026-12-03"
+        },
+        {
+          "from": "中央ワン",
+          "to": "ツーオンワン",
+          "id": "two-on-one-chuo-2026-12-03",
+          "notFollowedBy": [
+            "ピ",
+            "ツ"
+          ]
+        },
+        {
+          "from": "フィフティー・フィフティー",
+          "to": "50/50 ",
+          "id": "fifty-fifty-long-dot-2026-12-04"
+        },
+        {
+          "from": "フィフティーフィフティー",
+          "to": "50/50 ",
+          "id": "fifty-fifty-long-2026-12-04"
+        },
+        {
+          "from": "フィフティフィフティ",
+          "to": "50/50 ",
+          "id": "fifty-fifty-2026-12-04"
+        },
+        {
+          "from": "Hoot Log",
+          "to": "フットロック",
+          "id": "foot-lock-2026-12-04"
+        },
+        {
+          "from": "手を持ち帰る",
+          "to": "手を持ち替える",
+          "id": "regrip-hand-2026-12-04"
+        },
+        {
+          "from": "手を持ちかえる",
+          "to": "手を持ち替える",
+          "id": "regrip-hand-hira-2026-12-04"
+        },
+        {
+          "from": "バタフライフット",
+          "to": "バタフライフック",
+          "id": "butterfly-hook-2026-12-04",
+          "notFollowedBy": [
+            "ロ"
+          ]
+        },
+        {
+          "from": "バットテイク",
+          "to": "バックテイク",
+          "id": "back-take-2026-11-30"
+        },
+        {
+          "from": "木村クリップ",
+          "to": "キムラグリップ",
+          "id": "kimura-grip-2026-12-05"
+        },
+        {
+          "from": "ちょいバー",
+          "to": "チョイバー",
+          "id": "choi-bar-2026-12-05"
+        },
+        {
+          "from": "オープンコントロールボタン",
+          "to": "オープンコントロールボトム",
+          "id": "open-control-bottom-2026-12-05"
+        },
+        {
+          "from": "パストディープオモプラータ",
+          "to": "パスとディープオモプラータ",
+          "id": "pass-deep-omoplata-2026-12-07"
+        },
+        {
+          "from": "上半身への当たったに",
+          "to": "上半身へのアタックに",
+          "id": "attack-2026-12-07"
+        },
+        {
+          "from": "ヘッドポーター",
+          "to": "ヘッドクォーター",
+          "id": "headquarters-2026-12-07"
+        },
+        {
+          "from": "タイドコントロール",
+          "to": "サイドコントロール",
+          "id": "side-control-2026-12-07"
+        },
+        {
+          "from": "エクスガード",
+          "to": "Xガード",
+          "id": "x-guard-2026-12-07"
+        },
+        {
+          "from": "パスダード",
+          "to": "パスガード",
+          "id": "pass-guard-2026-12-07"
+        },
+        {
+          "from": "ハーフダード",
+          "to": "ハーフガード",
+          "id": "half-guard-2026-12-07"
+        },
+        {
+          "from": "パストニーオンベリーー",
+          "to": "パスとニーオンベリー",
+          "id": "pass-knee-on-belly-2026-12-07"
+        },
+        {
+          "from": "パスワードを進める",
+          "to": "パスガードを進める",
+          "id": "pass-guard-password-2026-12-07"
+        },
+        {
+          "from": "パストdeep",
+          "to": "パスとディープ",
+          "id": "pass-deep-2026-12-07"
+        },
+        {
+          "from": "ニーオンベリーー",
+          "to": "ニーオンベリー",
+          "id": "knee-on-belly-long-2026-12-07"
+        },
+        {
+          "from": "オブプラダ",
+          "to": "オモプラータ",
+          "id": "omoplata-2026-12-07"
+        },
+        {
+          "from": "xガード",
+          "to": "Xガード",
+          "id": "x-guard-lower-2026-12-07"
+        },
+        {
+          "from": "のダード",
+          "to": "のガード",
+          "id": "guard-dado-2026-12-07"
+        },
+        {
+          "from": "広報",
+          "to": "後方",
+          "id": "kouhou-2026-12-09"
+        },
+        {
+          "from": "木村",
+          "to": "キムラ",
+          "id": "kimura-2026-11-19"
+        },
+        {
+          "from": "きむら",
+          "to": "キムラ",
+          "id": "kimura-2026-11-19"
+        },
+        {
+          "from": "今朝が固め",
+          "to": "けさ固め",
+          "id": "kesa-2026-11-22"
+        },
+        {
+          "from": "今朝",
+          "to": "けさ",
+          "id": "kesa-2026-11-19"
+        },
+        {
+          "from": "カラージョーク",
+          "to": "カラーチョーク",
+          "id": "collar-choke-2026-11-22"
+        },
+        {
+          "from": "ストレートレックロック",
+          "to": "ストレートレッグロック",
+          "id": "straight-leg-lock-2026-11-22"
+        },
+        {
+          "from": "Escape",
+          "to": "エスケープ",
+          "id": "escape-2026-11-22"
+        },
+        {
+          "from": "escape",
+          "to": "エスケープ",
+          "id": "escape-2026-11-22"
+        },
+        {
+          "from": "オープンガードトップ",
+          "to": "オープンガード、トップ",
+          "id": "open-guard-top-2026-11-24"
+        },
+        {
+          "from": "Gカット",
+          "to": "ニーカット",
+          "id": "knee-cut-2026-11-24"
+        },
+        {
+          "from": "トラップポジション",
+          "to": "トラックポジション",
+          "id": "truck-2026-11-24"
+        },
+        {
+          "from": "Bad Take",
+          "to": "バックテイク",
+          "id": "back-take-2026-11-24"
+        },
+        {
+          "from": "Bad take",
+          "to": "バックテイク",
+          "id": "back-take-2026-11-24"
+        },
+        {
+          "from": "bad take",
+          "to": "バックテイク",
+          "id": "back-take-2026-11-24"
+        },
+        {
+          "from": "軽ガードを返して",
+          "to": "Kガードを介して",
+          "id": "k-guard-2026-11-24"
+        },
+        {
+          "from": "軽ガード",
+          "to": "Kガード",
+          "id": "k-guard-2026-11-24"
+        },
+        {
+          "from": "バットコントロール",
+          "to": "バックコントロール",
+          "id": "back-control-2026-11-24"
+        },
+        {
+          "from": "パラトプラッタ",
+          "to": "バラトプラッタ",
+          "id": "baratoplata-2026-11-24"
+        },
+        {
+          "from": "ゴーゴープラーター",
+          "to": "ゴーゴープラータ",
+          "id": "gogoplata-2026-11-24"
+        },
+        {
+          "from": "Control",
+          "to": "コントロール",
+          "id": "control-2026-11-24"
+        },
+        {
+          "from": "control",
+          "to": "コントロール",
+          "id": "control-2026-11-24"
+        },
+        {
+          "from": "2オンベリー",
+          "to": "ニーオンベリー",
+          "id": "knee-on-belly-2026-11-25"
+        },
+        {
+          "from": "ベースボールチート",
+          "to": "ベースボールチョーク",
+          "id": "baseball-choke-2026-11-25"
+        },
+        {
+          "from": "バラとラッタ",
+          "to": "バラトプラッタ",
+          "id": "baratoplata-2026-11-26"
+        },
+        {
+          "from": "Go Goプラダ",
+          "to": "ゴーゴープラータ",
+          "id": "gogoplata-2026-11-26"
+        },
+        {
+          "from": "ニオンベリー",
+          "to": "ニーオンベリー",
+          "id": "knee-on-belly-2026-11-26"
+        },
+        {
+          "from": "ニオベー",
+          "to": "ニーオンベリー",
+          "id": "knee-on-belly-2026-11-26"
+        },
+        {
+          "from": "シングルス",
+          "to": "シングルエックス",
+          "id": "single-x-2026-11-26"
+        },
+        {
+          "from": "ハンバー",
+          "to": "アームバー",
+          "id": "armbar-2026-11-19",
+          "notFollowedBy": [
+            "ガー",
+            "グ"
+          ]
+        },
+        {
+          "from": "決め",
+          "to": "きめ",
+          "id": "kimeru-2026-11-19"
+        },
+        {
+          "from": "極め",
+          "to": "きめ",
+          "id": "kimeru-2026-11-19"
+        },
+        {
+          "from": "オートパスがある",
+          "to": "オクトパスガードに",
+          "id": "octopus-2026-11-19"
+        },
+        {
+          "from": "オートパスガード",
+          "to": "オクトパスガード",
+          "id": "octopus-2026-11-19"
+        },
+        {
+          "from": "オートパス",
+          "to": "オクトパス",
+          "id": "octopus-2026-11-19"
+        },
+        {
+          "from": "スパス",
+          "to": "Xパス",
+          "id": "x-pass-start-2026-11-19",
+          "at": "start"
+        },
+        {
+          "from": "レクトリックチェアスート",
+          "to": "エレクトリックチェアスイープ",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "エレクトリックチェアスープ",
+          "to": "エレクトリックチェアスイープ",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "ケーブルグリップ",
+          "to": "ゲーブルグリップ",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "ルビアンネクタイ",
+          "to": "ペルビアンネックタイ",
+          "id": "risky-ja-2026-11-17",
+          "notPrecededBy": [
+            "ペ"
+          ]
+        },
+        {
+          "from": "ルビアネクタイ",
+          "to": "ペルビアンネックタイ",
+          "id": "risky-ja-2026-11-17",
+          "notPrecededBy": [
+            "ペ"
+          ]
+        },
+        {
+          "from": "今なりロール",
+          "to": "イマナリロール",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "ペンジュラム",
+          "to": "ペンデュラム",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "整え投げ",
+          "to": "巴投げ",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "2ピック",
+          "to": "ニーピック",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "KISSオブザドラゴン",
+          "to": "キスオブザドラゴン",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "Bo &チョーク",
+          "to": "ボウアンドアローチョーク",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "苦しフィクス",
+          "to": "クルシフィクス",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "苦しクス",
+          "to": "クルシフィクス",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "24ベリー",
+          "to": "ニーオンベリー",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "24デリ",
+          "to": "ニーオンベリー",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "シャローラッソガード",
+          "to": "シャローラッソーガード",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "スクイットガード",
+          "to": "スクイッドガード",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "スクガード",
+          "to": "スクイッドガード",
+          "id": "risky-ja-2026-11-17"
+        },
+        {
+          "from": "ブリップ",
+          "to": "グリップ",
+          "id": "A3"
+        },
+        {
+          "from": "スリープ",
+          "to": "スイープ",
+          "id": "A3-B6"
+        },
+        {
+          "from": "玲奈",
+          "to": "デラ",
+          "id": "B4"
+        },
+        {
+          "from": "トム",
+          "to": "ボトム",
+          "id": "B4",
+          "risky": true
+        },
+        {
+          "from": "元",
+          "to": "ボトム",
+          "id": "A3",
+          "risky": true
+        }
+      ]
+    },
+    "en": {
+      "replacements": [
+        {
+          "from": "squad down knee flow down",
+          "to": "squat down, drop knee, float down",
+          "id": "B1"
+        },
+        {
+          "from": "reverse to Arriva",
+          "to": "reverse De La Riva",
+          "id": "B4"
+        },
+        {
+          "from": "reverse de lava",
+          "to": "reverse De La Riva",
+          "id": "B4-short"
+        },
+        {
+          "from": "cross collar choked",
+          "to": "cross collar choke",
+          "id": "A2-short"
+        },
+        {
+          "from": "the shield bottom",
+          "to": "knee shield bottom",
+          "id": "A3"
+        },
+        {
+          "from": "closed tab",
+          "to": "closed top",
+          "id": "A1-short"
+        },
+        {
+          "from": "half mound",
+          "to": "half mount",
+          "id": "A4"
+        },
+        {
+          "from": "armed drag",
+          "to": "arm drag",
+          "id": "B7"
+        },
+        {
+          "from": "close bottom",
+          "to": "closed bottom",
+          "id": "B7"
+        },
+        {
+          "from": "squad down",
+          "to": "squat down",
+          "id": "B1"
+        },
+        {
+          "from": "flow down",
+          "to": "float down",
+          "id": "B1"
+        },
+        {
+          "from": "Del La Riva",
+          "to": "De La Riva",
+          "id": "B4-short"
+        },
+        {
+          "from": "Della Riva",
+          "to": "De La Riva",
+          "id": "B4"
+        },
+        {
+          "from": "de lava",
+          "to": "De La Riva",
+          "id": "B4-short",
+          "risky": true
+        },
+        {
+          "from": "to Arriva",
+          "to": "De La Riva",
+          "id": "B4",
+          "risky": true
+        },
+        {
+          "from": "Mid past",
+          "to": "Mid pass",
+          "id": "B3"
+        },
+        {
+          "from": "thanking your sweet",
+          "to": "Tanquinho Sweep",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "Peruvian neck",
+          "to": "Peruvian Necktie",
+          "id": "risky-en-2026-11-17",
+          "notFollowedBy": [
+            "tie",
+            " tie"
+          ]
+        },
+        {
+          "from": "secret grip",
+          "to": "C Grip",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "dash chunk",
+          "to": "D'Arce Choke",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "dash choke",
+          "to": "D'Arce Choke",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "Baron Bolo",
+          "to": "Berimbolo",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "grand roll",
+          "to": "Granby Roll",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "to Mona",
+          "to": "Tomoe Nage",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "shin shin",
+          "to": "Shin-to-Shin",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "key guard",
+          "to": "K-Guard",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "ex card",
+          "to": "X-Guard",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "knee bar",
+          "to": "Kneebar",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "50-50",
+          "to": "50/50",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "Quesa Gami",
+          "to": "Kesa Gatame",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "Goku grip",
+          "to": "Gokor Grip",
+          "id": "risky-en-2026-11-17"
+        },
+        {
+          "from": "backtake",
+          "to": "back take",
+          "id": "back-take-2026-11-30",
+          "at": "end"
+        },
+        {
+          "from": "Russian Thai",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "Noe Lasso Guard",
+          "to": "no gi lasso guard",
+          "id": "noe-lasso-2026-12-03"
+        },
+        {
+          "from": "Noki Lasso guard",
+          "to": "no gi lasso guard",
+          "id": "noki-lasso-2026-12-03"
+        },
+        {
+          "from": "sea grip",
+          "to": "C grip",
+          "id": "sea-grip-2026-12-03"
+        },
+        {
+          "from": "fifty to fifty",
+          "to": "50/50",
+          "id": "fifty-to-fifty-2026-12-04"
+        },
+        {
+          "from": "the street, footlock",
+          "to": "the straight footlock",
+          "id": "street-footlock-comma-2026-12-04"
+        },
+        {
+          "from": "the street footlock",
+          "to": "the straight footlock",
+          "id": "street-footlock-2026-12-04"
+        },
+        {
+          "from": "the street foot lock",
+          "to": "the straight footlock",
+          "id": "street-foot-lock-2026-12-04"
+        },
+        {
+          "from": "choy bar",
+          "to": "choi bar",
+          "id": "choi-bar-2026-12-07"
+        },
+        {
+          "from": " new line ",
+          "to": "\n",
+          "id": "new-line-2026-12-03"
+        },
+        {
+          "from": "new line ",
+          "to": "\n",
+          "id": "new-line-start-2026-12-03"
+        },
+        {
+          "from": " new line",
+          "to": "\n",
+          "id": "new-line-end-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "new line",
+          "to": "\n",
+          "id": "new-line-only-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        }
+      ]
+    },
+    "ko": {
+      "replacements": [
+        {
+          "from": "100 컨트롤",
+          "to": "백 컨트롤",
+          "id": "back-control-2026-11-26"
+        },
+        {
+          "from": "K 가드",
+          "to": "K-가드",
+          "id": "k-guard-2026-11-26",
+          "notFollowedBy": [
+            "든"
+          ]
+        },
+        {
+          "from": "바라토 플라자",
+          "to": "바라토플라타",
+          "id": "baratoplata-2026-11-26"
+        },
+        {
+          "from": "고보 플라타",
+          "to": "고고플라타",
+          "id": "gogoplata-2026-11-26"
+        },
+        {
+          "from": "싱글 레그 스",
+          "to": "싱글 레그 엑스",
+          "id": "single-x-2026-11-26"
+        },
+        {
+          "from": "니 온 밸리",
+          "to": "니 온 벨리",
+          "id": "knee-on-belly-2026-11-26"
+        },
+        {
+          "from": "마음체",
+          "to": "마운트",
+          "id": "mount-2026-11-26"
+        },
+        {
+          "from": "사이드 컨트롤 버터",
+          "to": "사이드 컨트롤 바텀",
+          "id": "A5"
+        },
+        {
+          "from": "100으로 스케이프",
+          "to": "백으로 에스케이프",
+          "id": "A5"
+        },
+        {
+          "from": "크로스로 들어가",
+          "to": "크로스 니로 들어가",
+          "id": "A6"
+        },
+        {
+          "from": "크로스 바다",
+          "to": "크로스 그립 패스",
+          "id": "A6"
+        },
+        {
+          "from": "플로 트 다운",
+          "to": "플로트 다운",
+          "id": "B1"
+        },
+        {
+          "from": "패스도 중심",
+          "to": "패스 도중",
+          "id": "B3"
+        },
+        {
+          "from": "트위 스팅 베이스",
+          "to": "트위스팅 베이스",
+          "id": "B3"
+        },
+        {
+          "from": "리버스 데이 바로",
+          "to": "리버스 데라히바로",
+          "id": "B4"
+        },
+        {
+          "from": "리버스 대략 이 봐죠",
+          "to": "리버스 데라히바로",
+          "id": "B4-short"
+        },
+        {
+          "from": "대량 2에서",
+          "to": "데라히바에서",
+          "id": "B4-short"
+        },
+        {
+          "from": "미드, 훅스",
+          "to": "니 실드, 훅 스윕",
+          "id": "B5"
+        },
+        {
+          "from": "하프 탑에서, 나를 크로스",
+          "to": "하프 탑에서, 칼라를 크로스",
+          "id": "A2-short"
+        },
+        {
+          "from": "클로제가 에서",
+          "to": "클로즈드 가드 바텀에서",
+          "id": "B6"
+        },
+        {
+          "from": "X 패스",
+          "to": "엑스 패스",
+          "id": "x-pass-2026-11-16"
+        },
+        {
+          "from": "드롭니",
+          "to": "드롭 니",
+          "id": "B1"
+        },
+        {
+          "from": "니컷",
+          "to": "니 컷",
+          "id": "B3"
+        },
+        {
+          "from": "승 임",
+          "to": "스윕",
+          "id": "B4"
+        },
+        {
+          "from": "승인",
+          "to": "스윕",
+          "id": "B4-short",
+          "risky": true
+        },
+        {
+          "from": "시작으로",
+          "to": "시저 스윕으로 마운트",
+          "id": "B6",
+          "risky": true
+        },
+        {
+          "from": "100으로",
+          "to": "백으로",
+          "id": "A5",
+          "risky": true
+        },
+        {
+          "from": "스케이프",
+          "to": "에스케이프",
+          "id": "A5",
+          "risky": true
+        },
+        {
+          "from": "스파이더 X 가든",
+          "to": "스파이더 X 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "스파이더스 가든",
+          "to": "스파이더 X 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "일렉트릭 체어 스윙",
+          "to": "일렉트릭 체어 스윕",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "페로 비 안넥 타임",
+          "to": "페루비안 넥타이",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "히스 of던 드래곤",
+          "to": "키스 오브 더 드래곤",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "Kiss of the 드래곤",
+          "to": "키스 오브 더 드래곤",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "새로라서 가든",
+          "to": "섀로 라쏘 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "새로라서 가드",
+          "to": "섀로 라쏘 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "크랙 체크 크림",
+          "to": "프레첼 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "도앤 에로 체크",
+          "to": "보우 앤 애로 초크",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "캐서 다 판에",
+          "to": "케사 가타메",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "캐 사가 탐에",
+          "to": "케사 가타메",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "에제키엘 조금",
+          "to": "에제키엘 초크",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "이 만나리롤",
+          "to": "이마나리 롤",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "이마 나리롤",
+          "to": "이마나리 롤",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "손호의 나게",
+          "to": "토모에 나게",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "초후의 나게",
+          "to": "토모에 나게",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 초이스 스트",
+          "to": "니 트위스트",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 레버 스윙",
+          "to": "니 레버 스윕",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "옥토퍼스 카드",
+          "to": "옥토퍼스 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "팬 줄런 스윙",
+          "to": "펜듈럼 스윕",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "그릇이 픽스",
+          "to": "크루시픽스",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "크로 식 픽스",
+          "to": "크루시픽스",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "보 에로 초크",
+          "to": "보우 앤 애로 초크",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 온 빌리",
+          "to": "니 온 벨리",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 온 헨리",
+          "to": "니 온 벨리",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "썸 리스 크림",
+          "to": "썸리스 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "프레첼 크림",
+          "to": "프레첼 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "케이블 크림",
+          "to": "게이블 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "코코 크림",
+          "to": "고코어 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "코코 그림",
+          "to": "고코어 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "탄 키니 식",
+          "to": "탄키뉴 스윕",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "판 키 뉴",
+          "to": "탄키뉴 스윕",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 쓰루패스",
+          "to": "니 스루 패스",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "스키드 가드",
+          "to": "스퀴드 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 스펠링",
+          "to": "니 스플릿",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "엑스 카드",
+          "to": "X 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "엑스카드에서 테신",
+          "to": "X 가드에서 패싱",
+          "id": "x-guard-passing-2026-12-07"
+        },
+        {
+          "from": "엑스카드",
+          "to": "X 가드",
+          "id": "x-guard-ko-2026-12-07"
+        },
+        {
+          "from": "니온 벨리",
+          "to": "니 온 벨리",
+          "id": "knee-on-belly-2026-12-07"
+        },
+        {
+          "from": "초이 발을",
+          "to": "초이 바를",
+          "id": "choi-bar-ko-2026-12-07"
+        },
+        {
+          "from": "초이 발",
+          "to": "초이 바",
+          "id": "choi-bar-ko-2026-12-07",
+          "notFollowedBy": [
+            "을"
+          ]
+        },
+        {
+          "from": "집 오 모 플라타",
+          "to": "딥 오모플라타",
+          "id": "deep-omoplata-2026-12-07"
+        },
+        {
+          "from": "콜라 엔스도 카드",
+          "to": "콜라 앤 슬리브 가드",
+          "id": "collar-sleeve-2026-12-07"
+        },
+        {
+          "from": "사이즈 컨트롤",
+          "to": "사이드 컨트롤",
+          "id": "side-control-ko-2026-12-07"
+        },
+        {
+          "from": "헤드 커터",
+          "to": "헤드쿼터",
+          "id": "headquarters-cutter-2026-12-07"
+        },
+        {
+          "from": "헤드 쿼터",
+          "to": "헤드쿼터",
+          "id": "headquarters-space-2026-12-07"
+        },
+        {
+          "from": "리온밸리",
+          "to": "니 온 벨리",
+          "id": "knee-on-belly-leon-2026-12-07"
+        },
+        {
+          "from": "그 랜디롤",
+          "to": "그랜비 롤",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "스 마운틴",
+          "to": "S 마운트",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "베링볼로",
+          "to": "베림볼로",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "그랜빌롤",
+          "to": "그랜비 롤",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "신 투신",
+          "to": "신 투 신",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "X 카드",
+          "to": "X 가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "K 가든",
+          "to": "K-가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "K 닷드",
+          "to": "K-가드",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "스 그림",
+          "to": "S 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "C 그림",
+          "to": "C 그립",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 켓",
+          "to": "니 탭",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "니 바",
+          "to": "니바",
+          "id": "risky-ko-2026-11-17"
+        },
+        {
+          "from": "100테이크",
+          "to": "백 테이크",
+          "id": "back-take-2026-11-30"
+        },
+        {
+          "from": "백테이크",
+          "to": "백 테이크",
+          "id": "back-take-2026-11-30"
+        },
+        {
+          "from": "스턴딩",
+          "to": "스탠딩",
+          "id": "standing-2026-11-30",
+          "at": "start"
+        },
+        {
+          "from": " 시 그림",
+          "to": " C 그립",
+          "id": "si-geurim-2026-12-03"
+        },
+        {
+          "from": "시 그림",
+          "to": "C 그립",
+          "id": "si-geurim-start-2026-12-03",
+          "at": "start"
+        },
+        {
+          "from": " 시 그립",
+          "to": " C 그립",
+          "id": "si-grip-2026-12-03"
+        },
+        {
+          "from": "시 그립",
+          "to": "C 그립",
+          "id": "si-grip-start-2026-12-03",
+          "at": "start"
+        },
+        {
+          "from": "두대 일",
+          "to": "2대1",
+          "id": "two-on-one-du-2026-12-03"
+        },
+        {
+          "from": "두 대 일",
+          "to": "2대1",
+          "id": "two-on-one-spaced-2026-12-04"
+        },
+        {
+          "from": "2대 1",
+          "to": "2대1",
+          "id": "two-on-one-gap-2026-12-04",
+          "notFollowedBy": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ]
+        },
+        {
+          "from": "노키라스 카드",
+          "to": "노기 라쏘 가드",
+          "id": "nogi-lasso-card-2026-12-04"
+        },
+        {
+          "from": "노기 라소",
+          "to": "노기 라쏘",
+          "id": "lasso-raso-2026-12-04"
+        },
+        {
+          "from": "C. 그립",
+          "to": "C 그립",
+          "id": "c-grip-period-2026-12-04"
+        },
+        {
+          "from": "스트레이 트의 foot rock",
+          "to": "스트레이트 풋 락",
+          "id": "footlock-rock-2026-12-04"
+        },
+        {
+          "from": "스트레이 투 푸 라를",
+          "to": "스트레이트 풋 락을",
+          "id": "footlock-pura-2026-12-04"
+        },
+        {
+          "from": "칼날을 잡히면",
+          "to": "칼라를 잡히면",
+          "id": "collar-blade-2026-12-04"
+        },
+        {
+          "from": "만들어서 수입한다",
+          "to": "만들어서 스윕한다",
+          "id": "sweep-import-2026-12-04"
+        },
+        {
+          "from": "만들어서 수입 한다",
+          "to": "만들어서 스윕한다",
+          "id": "sweep-import-space-2026-12-04"
+        },
+        {
+          "from": "리버스 하프다드",
+          "to": "리버스 하프 가드",
+          "id": "reverse-half-dad-2026-12-04"
+        },
+        {
+          "from": "이대 일로",
+          "to": "2대1로",
+          "id": "two-on-one-i-2026-12-03"
+        },
+        {
+          "from": "삼대 팔",
+          "to": "상대의 팔",
+          "id": "opponent-arm-2026-12-03"
+        },
+        {
+          "from": "녹이 라쏘",
+          "to": "노기 라쏘",
+          "id": "nogi-lasso-2026-12-03"
+        },
+        {
+          "from": "수입을 노린다",
+          "to": "스윕을 노린다",
+          "id": "sweep-2026-12-03"
+        },
+        {
+          "from": " 새로운 줄 ",
+          "to": "\n",
+          "id": "new-line-ko-2026-12-03"
+        },
+        {
+          "from": "새로운 줄 ",
+          "to": "\n",
+          "id": "new-line-ko-start-2026-12-03"
+        },
+        {
+          "from": " 새로운 줄",
+          "to": "\n",
+          "id": "new-line-ko-end-2026-12-03",
+          "notFollowedBy": [
+            "거",
+            "넘",
+            "무",
+            "서"
+          ]
+        },
+        {
+          "from": "새로운 줄",
+          "to": "\n",
+          "id": "new-line-ko-only-2026-12-03",
+          "notFollowedBy": [
+            "거",
+            "넘",
+            "무",
+            "서"
+          ]
+        },
+        {
+          "from": "\n씨 그립",
+          "to": "\nC 그립",
+          "id": "ssi-grip-break-2026-12-03"
+        },
+        {
+          "from": " 씨 그립",
+          "to": " C 그립",
+          "id": "ssi-grip-2026-12-03"
+        },
+        {
+          "from": "씨 그립",
+          "to": "C 그립",
+          "id": "ssi-grip-start-2026-12-03",
+          "at": "start"
+        },
+        {
+          "from": "후에싱",
+          "to": "후에 패싱",
+          "id": "after-passing-2026-12-03"
+        },
+        {
+          "from": "녹이라서 가드",
+          "to": "노기 라쏘 가드",
+          "id": "nogi-lasso-raso-2026-12-03"
+        },
+        {
+          "from": "가드로 되어 간다",
+          "to": "가드로 들어간다",
+          "id": "enter-guard-2026-12-03"
+        }
+      ]
+    },
+    "pt": {
+      "replacements": [
+        {
+          "from": "atacar a planta",
+          "to": "atacar a gogoplata",
+          "id": "gogoplata-2026-11-26"
+        },
+        {
+          "from": "truque control",
+          "to": "truck control",
+          "id": "truck-2026-11-26"
+        },
+        {
+          "from": "beisebol",
+          "to": "baseball",
+          "id": "baseball-2026-11-26"
+        },
+        {
+          "from": "barata Plata",
+          "to": "baratoplata",
+          "id": "baratoplata-2026-11-26"
+        },
+        {
+          "from": "Gar ar",
+          "to": "K-guard, atacar",
+          "id": "k-guard-2026-11-26"
+        },
+        {
+          "from": "Guarda de uma perna por cima,, apoia",
+          "to": "guarda X de uma perna por cima, agacha, apoia",
+          "id": "B1"
+        },
+        {
+          "from": "guarda de uma perna por cima,, apoia",
+          "to": "guarda X de uma perna por cima, agacha, apoia",
+          "id": "B1"
+        },
+        {
+          "from": "River Cross Body comprou",
+          "to": "reverse cross body control",
+          "id": "B2"
+        },
+        {
+          "from": "river cross body comprou",
+          "to": "reverse cross body control",
+          "id": "B2"
+        },
+        {
+          "from": "puxa ela pela",
+          "to": "puxa a lapela",
+          "id": "A1"
+        },
+        {
+          "from": "Guarda de uma perna",
+          "to": "guarda X de uma perna",
+          "id": "B1"
+        },
+        {
+          "from": "guarda de uma perna",
+          "to": "guarda X de uma perna",
+          "id": "B1"
+        },
+        {
+          "from": "dila ri reversa",
+          "to": "De La Riva reversa",
+          "id": "B4"
+        },
+        {
+          "from": "dila Riva reversa",
+          "to": "De La Riva reversa",
+          "id": "B4-short"
+        },
+        {
+          "from": "dila riva reversa",
+          "to": "De La Riva reversa",
+          "id": "B4-short"
+        },
+        {
+          "from": "da La Riva",
+          "to": "Da De La Riva",
+          "id": "B4"
+        },
+        {
+          "from": "da la riva",
+          "to": "Da De La Riva",
+          "id": "B4"
+        },
+        {
+          "from": "meia guardada",
+          "to": "meia guarda",
+          "id": "B5"
+        },
+        {
+          "from": "Twist base",
+          "to": "twisting base",
+          "id": "B3"
+        },
+        {
+          "from": "twist base",
+          "to": "twisting base",
+          "id": "B3"
+        },
+        {
+          "from": "Army bar",
+          "to": "armbar",
+          "id": "B2"
+        },
+        {
+          "from": "army bar",
+          "to": "armbar",
+          "id": "B2"
+        },
+        {
+          "from": "comprou até",
+          "to": "control até",
+          "id": "B2",
+          "risky": true
+        },
+        {
+          "from": "Estrangulamento dá-se",
+          "to": "Estrangulamento D'Arce",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "estrangulamento dá-se",
+          "to": "Estrangulamento D'Arce",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "pegada sem detalhe",
+          "to": "Pegada C detalhe",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "pegada se empurrar",
+          "to": "Pegada C empurrar",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "rolamento grande",
+          "to": "Rolamento Granby",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "pegada pressa",
+          "to": "Pegada Pretzel",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "que gata mão",
+          "to": "Kesa Gatame",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "Ka god",
+          "to": "K-Guard",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "50 50",
+          "to": "50/50",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "rolo e anari",
+          "to": "Rolo Imanari",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "pegada bocó",
+          "to": "Pegada Gokor",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "tomou ING",
+          "to": "Tomoe Nage",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "tomou IG",
+          "to": "Tomoe Nage",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "guardas kid",
+          "to": "Guarda Squid",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "Berimbal",
+          "to": "Berimbolo",
+          "id": "risky-pt-2026-11-17"
+        },
+        {
+          "from": "Russian Thai",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "peidada de costas",
+          "to": "pegada de costas",
+          "id": "back-take-2026-11-30"
+        },
+        {
+          "from": " nova linha ",
+          "to": "\n",
+          "id": "new-line-pt-2026-12-03"
+        },
+        {
+          "from": "nova linha ",
+          "to": "\n",
+          "id": "new-line-pt-start-2026-12-03"
+        },
+        {
+          "from": " nova linha",
+          "to": "\n",
+          "id": "new-line-pt-end-2026-12-03",
+          "notFollowedBy": [
+            "g"
+          ]
+        },
+        {
+          "from": "nova linha",
+          "to": "\n",
+          "id": "new-line-pt-only-2026-12-03",
+          "notFollowedBy": [
+            "g"
+          ]
+        },
+        {
+          "from": "tornozelo com C",
+          "to": "tornozelo com pegada C",
+          "id": "c-grip-pt-2026-12-03"
+        },
+        {
+          "from": "por um entra",
+          "to": "2-por-1 entra",
+          "id": "two-on-one-por-2026-12-03"
+        },
+        {
+          "from": "dois por um",
+          "to": "2-por-1",
+          "id": "two-on-one-dois-2026-12-03"
+        },
+        {
+          "from": "du two por um",
+          "to": "Do 2-por-1",
+          "id": "two-on-one-du-two-2026-12-04"
+        },
+        {
+          "from": "two por um",
+          "to": "2-por-1",
+          "id": "two-on-one-two-2026-12-04"
+        },
+        {
+          "from": "no tornozilo",
+          "to": "no tornozelo",
+          "id": "ankle-zilo-2026-12-04"
+        },
+        {
+          "from": "no nogui",
+          "to": "no no-gi",
+          "id": "nogi-nogui-2026-12-04"
+        },
+        {
+          "from": "no di guarda-lasso",
+          "to": "no-gi guarda laço",
+          "id": "nogi-lasso-di-2026-12-04"
+        },
+        {
+          "from": "guarda-lasso",
+          "to": "guarda laço",
+          "id": "lasso-lasso-pt-2026-12-04"
+        },
+        {
+          "from": "Duo cinquenta a cinquenta",
+          "to": "Do 50/50",
+          "id": "fifty-duo-2026-12-04"
+        },
+        {
+          "from": "cinquenta a cinquenta",
+          "to": "50/50",
+          "id": "fifty-cinquenta-2026-12-04"
+        },
+        {
+          "from": "pegam a bola",
+          "to": "pegam a gola",
+          "id": "collar-bola-2026-12-04"
+        },
+        {
+          "from": "no Gui",
+          "to": "no-gi",
+          "id": "nogi-pt-2026-12-03"
+        },
+        {
+          "from": "dá guarda laço",
+          "to": "Da no-gi guarda laço",
+          "id": "nogi-lasso-pt-2026-12-03"
+        },
+        {
+          "from": "Pegada seno tornozelo",
+          "to": "Pegada C no tornozelo",
+          "id": "c-grip-seno-pt-2026-12-03"
+        },
+        {
+          "from": "troca pegada",
+          "to": "troca de pegada",
+          "id": "grip-switch-pt-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "y pasaje",
+          "to": "e passagem",
+          "id": "pass-pasaje-pt-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "homo Plata",
+          "to": "omoplata",
+          "id": "omoplata-pt-2026-12-07"
+        },
+        {
+          "from": "Red quatro",
+          "to": "headquarters",
+          "id": "headquarters-pt-2026-12-07"
+        },
+        {
+          "from": "guarda de gola em manga",
+          "to": "guarda de gola e manga",
+          "id": "collar-sleeve-em-pt-2026-12-07"
+        }
+      ]
+    },
+    "es": {
+      "replacements": [
+        {
+          "from": "la guardia buscar el triángulo",
+          "to": "la K-guardia, buscar el triángulo",
+          "id": "k-guard-2026-11-26"
+        },
+        {
+          "from": "rodillas sobre el vientre",
+          "to": "rodilla sobre el vientre",
+          "id": "knee-on-belly-2026-11-26"
+        },
+        {
+          "from": "béisbol estrangulación",
+          "to": "baseball estrangulación",
+          "id": "baseball-2026-11-26"
+        },
+        {
+          "from": "desde X tomar",
+          "to": "desde simple leg X, tomar",
+          "id": "single-x-2026-11-26"
+        },
+        {
+          "from": "aparato Plata",
+          "to": "baratoplata",
+          "id": "baratoplata-2026-11-26"
+        },
+        {
+          "from": "Track Control",
+          "to": "truck control",
+          "id": "truck-2026-11-26"
+        },
+        {
+          "from": "doble plata",
+          "to": "gogoplata",
+          "id": "gogoplata-2026-11-26"
+        },
+        {
+          "from": "Have montada, Street or Lock",
+          "to": "half montada, straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "have montada, street or lock",
+          "to": "half montada, straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "Street or Lock",
+          "to": "straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "street or lock",
+          "to": "straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "reverse Cross Body Can",
+          "to": "reverse cross body control",
+          "id": "B2"
+        },
+        {
+          "from": "reverse cross body can",
+          "to": "reverse cross body control",
+          "id": "B2"
+        },
+        {
+          "from": "Revers de arriba",
+          "to": "reverse De La Riva",
+          "id": "B4"
+        },
+        {
+          "from": "Reverse de arriba",
+          "to": "reverse De La Riva",
+          "id": "B4-short"
+        },
+        {
+          "from": "reverse de arriba",
+          "to": "reverse De La Riva",
+          "id": "B4"
+        },
+        {
+          "from": "Desde de arriba abajo",
+          "to": "Desde De La Riva abajo",
+          "id": "B4"
+        },
+        {
+          "from": "desde de arriba abajo",
+          "to": "Desde De La Riva abajo",
+          "id": "B4"
+        },
+        {
+          "from": "Desde de arriba,",
+          "to": "Desde De La Riva,",
+          "id": "B4-short"
+        },
+        {
+          "from": "desde de arriba,",
+          "to": "Desde De La Riva,",
+          "id": "B4-short"
+        },
+        {
+          "from": "tira de papel",
+          "to": "tira del lapel",
+          "id": "A1"
+        },
+        {
+          "from": "fase São Paulo",
+          "to": "pase São Paulo",
+          "id": "A1"
+        },
+        {
+          "from": "fase Sao Paulo",
+          "to": "pase São Paulo",
+          "id": "A1"
+        },
+        {
+          "from": "Single X arriba",
+          "to": "single leg X arriba",
+          "id": "B1"
+        },
+        {
+          "from": "single x arriba",
+          "to": "single leg X arriba",
+          "id": "B1"
+        },
+        {
+          "from": "Have montada",
+          "to": "half montada",
+          "id": "A4"
+        },
+        {
+          "from": "have montada",
+          "to": "half montada",
+          "id": "A4"
+        },
+        {
+          "from": "T base",
+          "to": "twisting base",
+          "id": "B3"
+        },
+        {
+          "from": "escapa la espalda",
+          "to": "escapa a la espalda",
+          "id": "A5"
+        },
+        {
+          "from": "tijera montada",
+          "to": "tijera a montada",
+          "id": "B6"
+        },
+        {
+          "from": "de arriba abajo",
+          "to": "De La Riva abajo",
+          "id": "B4",
+          "risky": true
+        },
+        {
+          "from": "de arriba",
+          "to": "De La Riva",
+          "id": "B4",
+          "risky": true
+        },
+        {
+          "from": "Darse estrangulación",
+          "to": "D'Arce Estrangulación",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "ese montada",
+          "to": "S Montada",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "50 50",
+          "to": "50/50",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "barrido Electric Cher",
+          "to": "Barrido Electric Chair",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "rodilla leve barrido",
+          "to": "Rodilla Lever Barrido",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "One Two and One",
+          "to": "2-on-1 Control",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "Tanquillo barrido",
+          "to": "Tanquinho Barrido",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "Spider exguardia",
+          "to": "Spider X Guardia",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "péndulo barrido",
+          "to": "Pendulum Barrido",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "rodilla tru pase",
+          "to": "Rodilla Through Pase",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "tomó Nugget",
+          "to": "Tomoe Nage",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "Shim To Shim",
+          "to": "Shin-to-Shin",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "que Sata me",
+          "to": "Kesa Gatame",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "grande rol",
+          "to": "Granby Roll",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "es Adare",
+          "to": "S Agarre",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "mi pick",
+          "to": "Knee Pick",
+          "id": "risky-es-2026-11-17"
+        },
+        {
+          "from": "Russian Thai",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": " nueva línea ",
+          "to": "\n",
+          "id": "new-line-es-2026-12-03"
+        },
+        {
+          "from": "nueva línea ",
+          "to": "\n",
+          "id": "new-line-es-start-2026-12-03"
+        },
+        {
+          "from": " nueva línea",
+          "to": "\n",
+          "id": "new-line-es-end-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "nueva línea",
+          "to": "\n",
+          "id": "new-line-es-only-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "Que agarre el tobillo",
+          "to": "C agarre en el tobillo",
+          "id": "c-grip-es-2026-12-03"
+        },
+        {
+          "from": "que agarre en el tobillo",
+          "to": "C agarre en el tobillo",
+          "id": "c-grip-que-en-2026-12-04"
+        },
+        {
+          "from": "C a darre",
+          "to": "C agarre",
+          "id": "c-grip-darre-2026-12-04"
+        },
+        {
+          "from": "nogi guardia",
+          "to": "no gi guardia",
+          "id": "nogi-guardia-2026-12-04"
+        },
+        {
+          "from": "guardia lazo",
+          "to": "guardia lasso",
+          "id": "lasso-lazo-2026-12-04"
+        },
+        {
+          "from": "cincuenta-cincuenta",
+          "to": "50/50",
+          "id": "fifty-cincuenta-2026-12-04"
+        },
+        {
+          "from": "cincuenta cincuenta",
+          "to": "50/50",
+          "id": "fifty-cincuenta-space-2026-12-04"
+        },
+        {
+          "from": "ya de recta de pie",
+          "to": "llave recta de pie",
+          "id": "llave-ya-2026-12-04"
+        },
+        {
+          "from": "River Have Guardia",
+          "to": "reverse half guardia",
+          "id": "reverse-half-river-2026-12-04"
+        },
+        {
+          "from": "con controla el brazo",
+          "to": "Con two on one, controla el brazo",
+          "id": "two-on-one-es-2026-12-03"
+        },
+        {
+          "from": "Desde no Guardia Lasso",
+          "to": "Desde no gi Guardia Lasso",
+          "id": "nogi-lasso-es-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "Two and One",
+          "to": "two on one",
+          "id": "two-and-one-es-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "tu And One",
+          "to": "two on one",
+          "id": "tu-and-one-es-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "Guardia aso ",
+          "to": "Guardia lasso ",
+          "id": "lasso-aso-es-2026-12-03"
+        },
+        {
+          "from": "Guardia aso",
+          "to": "Guardia lasso",
+          "id": "lasso-aso-end-es-2026-12-03",
+          "at": "end"
+        },
+        {
+          "from": "exguardia",
+          "to": "X-guardia",
+          "id": "x-guardia-2026-12-07"
+        },
+        {
+          "from": "homoplata",
+          "to": "omoplata",
+          "id": "omoplata-es-2026-12-07"
+        }
+      ]
+    },
+    "fr": {
+      "replacements": [
+        {
+          "from": "baseball et tremblements",
+          "to": "baseball étranglement",
+          "id": "baseball-2026-11-26"
+        },
+        {
+          "from": "genoux sur le ventre",
+          "to": "genou sur le ventre",
+          "id": "knee-on-belly-2026-11-26"
+        },
+        {
+          "from": "contrôle latérale",
+          "to": "contrôle latéral",
+          "id": "side-control-2026-11-26"
+        },
+        {
+          "from": "applique très cher",
+          "to": "applique pressure",
+          "id": "pressure-2026-11-26"
+        },
+        {
+          "from": "contrôle Dido",
+          "to": "contrôle du dos",
+          "id": "back-control-2026-11-26"
+        },
+        {
+          "from": "Barato Plata",
+          "to": "baratoplata",
+          "id": "baratoplata-2026-11-26"
+        },
+        {
+          "from": "simple le X",
+          "to": "simple leg X",
+          "id": "single-x-2026-11-26"
+        },
+        {
+          "from": "gogo Plata",
+          "to": "gogoplata",
+          "id": "gogoplata-2026-11-26"
+        },
+        {
+          "from": "Khalaghar",
+          "to": "K-garde",
+          "id": "k-guard-2026-11-26"
+        },
+        {
+          "from": "rafles Mund, Street Harlock",
+          "to": "half mount, straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "single les guides dessus",
+          "to": "single leg X dessus",
+          "id": "B1"
+        },
+        {
+          "from": "Single les guides dessus",
+          "to": "single leg X dessus",
+          "id": "B1"
+        },
+        {
+          "from": "passage en crise croisée",
+          "to": "passage en prise croisée",
+          "id": "A6"
+        },
+        {
+          "from": "entrants vers le passage",
+          "to": "entre en cross knee vers le passage",
+          "id": "A6"
+        },
+        {
+          "from": "la gare fermée",
+          "to": "la garde fermée",
+          "id": "A1"
+        },
+        {
+          "from": "tire le lapin",
+          "to": "tire le lapel",
+          "id": "A1"
+        },
+        {
+          "from": "tire le Lappelle",
+          "to": "tire le lapel",
+          "id": "A1-short"
+        },
+        {
+          "from": "tire le lappelle",
+          "to": "tire le lapel",
+          "id": "A1-short"
+        },
+        {
+          "from": "pas Sao Paulo",
+          "to": "passe São Paulo",
+          "id": "A1"
+        },
+        {
+          "from": "pas São Paulo",
+          "to": "passe São Paulo",
+          "id": "A1"
+        },
+        {
+          "from": "la fermer dessus",
+          "to": "la fermée dessus",
+          "id": "A1-short"
+        },
+        {
+          "from": "depuis le Nich",
+          "to": "depuis le knee shield dessous",
+          "id": "A3"
+        },
+        {
+          "from": "Depuis le Nich",
+          "to": "Depuis le knee shield dessous",
+          "id": "A3"
+        },
+        {
+          "from": "Vert étranglements",
+          "to": "vers étranglement",
+          "id": "A2-short"
+        },
+        {
+          "from": "étranglements croisées",
+          "to": "étranglement croisé",
+          "id": "A2"
+        },
+        {
+          "from": "étranglements croisés",
+          "to": "étranglement croisé",
+          "id": "A2-short"
+        },
+        {
+          "from": "leg drague",
+          "to": "leg drag",
+          "id": "B4"
+        },
+        {
+          "from": "de la rivas",
+          "to": "De La Riva dessous",
+          "id": "B4"
+        },
+        {
+          "from": "de la riva",
+          "to": "De La Riva",
+          "id": "B4-short"
+        },
+        {
+          "from": "coupler vers reverse",
+          "to": "coupe le leg drag vers reverse",
+          "id": "B4-short"
+        },
+        {
+          "from": "Eyeshield, ou balayage",
+          "to": "knee shield, hook balayage",
+          "id": "B5"
+        },
+        {
+          "from": "eyeshield, ou balayage",
+          "to": "knee shield, hook balayage",
+          "id": "B5"
+        },
+        {
+          "from": "la ferme, ara et",
+          "to": "la fermée dessous, arm drag et",
+          "id": "B7"
+        },
+        {
+          "from": "accroupi-toi",
+          "to": "accroupis-toi",
+          "id": "B1"
+        },
+        {
+          "from": "descend en flottant",
+          "to": "descends en flottant",
+          "id": "B1"
+        },
+        {
+          "from": "étranglement croisés",
+          "to": "étranglement croisé",
+          "id": "B6"
+        },
+        {
+          "from": "garde fermé dessous",
+          "to": "garde fermée dessous",
+          "id": "B6"
+        },
+        {
+          "from": "Street Harlock",
+          "to": "straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "rafles Mund",
+          "to": "half mount",
+          "id": "A4"
+        },
+        {
+          "from": "X espace",
+          "to": "X passe",
+          "id": "x-pass-2026-11-16"
+        },
+        {
+          "from": "Angello balayage",
+          "to": "Pendulum Balayage",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Shallow Lagarde",
+          "to": "Shallow Lasso Garde",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Angelo balayage",
+          "to": "Pendulum Balayage",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "balayage électrique",
+          "to": "Balayage Electric Chair",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Spider X détail",
+          "to": "Spider X Garde détail",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "genoux trou",
+          "to": "Genou Through Passe",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Koker prise",
+          "to": "Gokor Prise",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "prête prise",
+          "to": "Pretzel Prise",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Need West",
+          "to": "Knee twist",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "trou passe",
+          "to": "Genou Through Passe",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "ni barre",
+          "to": "Kneebar",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "ni Peck",
+          "to": "Knee Pick",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "50 50",
+          "to": "50/50",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Dark étranglements",
+          "to": "D'Arce Étranglement",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Darce étranglements",
+          "to": "D'Arce Étranglement",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Bling Bruno",
+          "to": "Berimbolo",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Bling Bolo",
+          "to": "Berimbolo",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Issa Gamé",
+          "to": "Kesa Gatame",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "game prise",
+          "to": "Gable Prise",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Tommo et Nagui",
+          "to": "Tomoe Nage",
+          "id": "risky-fr-2026-11-17"
+        },
+        {
+          "from": "Russian Thai",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "Hachentai",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "ruchentail",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": " nouvelle ligne ",
+          "to": "\n",
+          "id": "new-line-fr-2026-12-03"
+        },
+        {
+          "from": "nouvelle ligne ",
+          "to": "\n",
+          "id": "new-line-fr-start-2026-12-03"
+        },
+        {
+          "from": " nouvelle ligne",
+          "to": "\n",
+          "id": "new-line-fr-end-2026-12-03",
+          "notFollowedBy": [
+            "e"
+          ]
+        },
+        {
+          "from": "nouvelle ligne",
+          "to": "\n",
+          "id": "new-line-fr-only-2026-12-03",
+          "notFollowedBy": [
+            "e"
+          ]
+        },
+        {
+          "from": "Ces prises sur la cheville",
+          "to": "C prise sur la cheville",
+          "id": "c-grip-fr-2026-12-03"
+        },
+        {
+          "from": "avec ses prises",
+          "to": "avec C prise",
+          "id": "c-grip-ses-fr-2026-12-03"
+        },
+        {
+          "from": "Sais prise sur",
+          "to": "C prise sur",
+          "id": "c-grip-sais-2026-12-04"
+        },
+        {
+          "from": "Depuis, 211 entre",
+          "to": "Depuis two on one, entre",
+          "id": "two-on-one-211-2026-12-04"
+        },
+        {
+          "from": "Nogent-gare de Lassay",
+          "to": "no gi garde lasso",
+          "id": "nogi-lasso-nogent-2026-12-04"
+        },
+        {
+          "from": "Nogi garde l'assaut",
+          "to": "no gi garde lasso",
+          "id": "nogi-lasso-nogi-2026-12-04"
+        },
+        {
+          "from": "Rivaz Halfguard",
+          "to": "reverse half garde",
+          "id": "reverse-half-rivaz-2026-12-04"
+        },
+        {
+          "from": "prennent nos cols",
+          "to": "prennent le col",
+          "id": "collar-cols-2026-12-04"
+        },
+        {
+          "from": "C'est un crochet butterfly",
+          "to": "Fais un crochet butterfly",
+          "id": "fais-cest-2026-12-04"
+        },
+        {
+          "from": "Les droits du pied",
+          "to": "clé droite du pied",
+          "id": "cle-droits-cap-2026-12-04"
+        },
+        {
+          "from": "les droits du pied",
+          "to": "clé droite du pied",
+          "id": "cle-droits-2026-12-04"
+        },
+        {
+          "from": "depuis tu on entre",
+          "to": "depuis two on one, entre",
+          "id": "two-on-one-tu-fr-2026-12-03"
+        },
+        {
+          "from": "dans Nogi",
+          "to": "dans no gi",
+          "id": "nogi-fr-2026-12-03"
+        },
+        {
+          "from": "gare de l'assaut",
+          "to": "garde lasso",
+          "id": "lasso-gare-fr-2026-12-03"
+        },
+        {
+          "from": "NG garde l'assaut",
+          "to": "no gi garde lasso",
+          "id": "nogi-lasso-fr-2026-12-03"
+        },
+        {
+          "from": "garde l'assaut",
+          "to": "garde lasso",
+          "id": "lasso-fr-2026-12-03"
+        },
+        {
+          "from": "tout en on",
+          "to": "two on one",
+          "id": "two-on-one-tout-fr-2026-12-03"
+        },
+        {
+          "from": "hitsgarde",
+          "to": "X-garde",
+          "id": "x-garde-2026-12-07"
+        },
+        {
+          "from": "homoplata",
+          "to": "omoplata",
+          "id": "omoplata-fr-2026-12-07"
+        },
+        {
+          "from": "omoplate",
+          "to": "omoplata",
+          "id": "omoplata-plate-fr-2026-12-07"
+        },
+        {
+          "from": "Headquarter",
+          "to": "headquarters",
+          "id": "headquarters-fr-2026-12-07",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "la page de garde",
+          "to": "la passe de garde",
+          "id": "passe-page-fr-2026-12-07"
+        }
+      ]
+    },
+    "ar": {
+      "replacements": [
+        {
+          "from": "امسك الكفر وادخل البيت",
+          "to": "امسك collar وادخل baseball choke",
+          "id": "collar-baseball-2026-11-26"
+        },
+        {
+          "from": "من الموت انتقل",
+          "to": "من mount انتقل",
+          "id": "mount-2026-11-26"
+        },
+        {
+          "from": "البراء شلاتة",
+          "to": "baratoplata",
+          "id": "baratoplata-2026-11-26"
+        },
+        {
+          "from": "الصعيد Control",
+          "to": "side control",
+          "id": "side-control-2026-11-26"
+        },
+        {
+          "from": "صاير كنترول",
+          "to": "side control",
+          "id": "side-control-replay-2026-11-26"
+        },
+        {
+          "from": "استهدف الوفا",
+          "to": "استهدف gogoplata",
+          "id": "gogoplata-2026-11-26"
+        },
+        {
+          "from": "استهدف Drive",
+          "to": "استهدف triangle",
+          "id": "triangle-2026-11-26"
+        },
+        {
+          "from": "استهدف table",
+          "to": "استهدف triangle",
+          "id": "triangle-replay-2026-11-26"
+        },
+        {
+          "from": "استهدف شوك",
+          "to": "استهدف baseball choke",
+          "id": "baseball-2026-11-26"
+        },
+        {
+          "from": "الكي كارد",
+          "to": "K-guard",
+          "id": "k-guard-replay-2026-11-26"
+        },
+        {
+          "from": "K-Guardد",
+          "to": "K-guard",
+          "id": "k-guard-2026-11-26"
+        },
+        {
+          "from": "Senn Travis",
+          "to": "single leg X truck position",
+          "id": "slx-truck-2026-11-26"
+        },
+        {
+          "from": "سنجل track",
+          "to": "single leg X truck position",
+          "id": "slx-truck-replay-2026-11-26"
+        },
+        {
+          "from": "من المبلي ثبت",
+          "to": "من knee on belly ثبت",
+          "id": "knee-on-belly-2026-11-26"
+        },
+        {
+          "from": "إلى Mumble",
+          "to": "إلى knee on belly",
+          "id": "knee-on-belly-replay-2026-11-26"
+        },
+        {
+          "from": "البر شر",
+          "to": "pressure",
+          "id": "pressure-2026-11-26"
+        },
+        {
+          "from": "الباش",
+          "to": "back control",
+          "id": "back-control-2026-11-26"
+        },
+        {
+          "from": "من سندا البلاد إكس من الأعلى القفص أنزل الركبة أنزل عائمة لل تمرير",
+          "to": "من single leg X من الأعلى، اقرفص، أنزل الركبة، انزل عائما للتمرير",
+          "id": "B1"
+        },
+        {
+          "from": "انتقال إلى كنترول ثم متاحة ذراع",
+          "to": "انتقال إلى reverse cross body control ثم مفتاح ذراع",
+          "id": "B2"
+        },
+        {
+          "from": "Pace Westen Pace",
+          "to": "open base، twisting base",
+          "id": "B3"
+        },
+        {
+          "from": "من لافا من الاسفل اقطع إلى لافا",
+          "to": "من دي لا ريفا من الأسفل، اقطع الـ leg drag إلى reverse دي لا ريفا",
+          "id": "B4"
+        },
+        {
+          "from": "من ريتا اقطع الله",
+          "to": "من دي لا ريفا، اقطع الـ leg drag إلى reverse دي لا ريفا",
+          "id": "B4-short"
+        },
+        {
+          "from": "كنست الخطاب",
+          "to": "كنسة الخطاف",
+          "id": "B5"
+        },
+        {
+          "from": "كنسة المقص إلى خلق متقاطع",
+          "to": "كنسة المقص إلى الماونت، خنق متقاطع",
+          "id": "B6"
+        },
+        {
+          "from": "سحب الزراعة",
+          "to": "سحب الذراع",
+          "id": "B7"
+        },
+        {
+          "from": "سندا البلاد إكس",
+          "to": "single leg X",
+          "id": "B1"
+        },
+        {
+          "from": "متاحة ذراع",
+          "to": "مفتاح ذراع",
+          "id": "B2"
+        },
+        {
+          "from": "أنزل عائمة لل تمرير",
+          "to": "انزل عائما للتمرير",
+          "id": "B1"
+        },
+        {
+          "from": "السحب اللا بل واحد ذراع",
+          "to": "اسحب اللابل واحبس الذراع",
+          "id": "A1"
+        },
+        {
+          "from": "اسحب لابل واحد سراع",
+          "to": "اسحب اللابل واحبس الذراع",
+          "id": "A1-short"
+        },
+        {
+          "from": "واحد ذراع",
+          "to": "واحبس الذراع",
+          "id": "A1"
+        },
+        {
+          "from": "واحد سراع",
+          "to": "واحبس الذراع",
+          "id": "A1-short"
+        },
+        {
+          "from": "اللا بل",
+          "to": "اللابل",
+          "id": "A1"
+        },
+        {
+          "from": "تمريرة سأ",
+          "to": "تمريرة ساو باولو",
+          "id": "A1"
+        },
+        {
+          "from": "من 1\\2 الحارس",
+          "to": "من نصف الحارس",
+          "id": "A2"
+        },
+        {
+          "from": "من ½ الحارس",
+          "to": "من نصف الحارس",
+          "id": "A2"
+        },
+        {
+          "from": "على اللياقة",
+          "to": "على الياقة",
+          "id": "A2"
+        },
+        {
+          "from": "خنق متقاطعة",
+          "to": "خنق متقاطع",
+          "id": "A2"
+        },
+        {
+          "from": "خلق متقاطعة",
+          "to": "خنق متقاطع",
+          "id": "A2-short"
+        },
+        {
+          "from": "ثم مكنس",
+          "to": "ثم كنسة",
+          "id": "A3"
+        },
+        {
+          "from": "إلى هاف سترين العملاق",
+          "to": "إلى half mount، straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "هاف سترين العملاق",
+          "to": "half mount، straight arm lock",
+          "id": "A4"
+        },
+        {
+          "from": "بالمعتصم",
+          "to": "بالمعصم",
+          "id": "A5"
+        },
+        {
+          "from": "أدخل بك سوني",
+          "to": "ادخل بـ cross knee",
+          "id": "A6"
+        },
+        {
+          "from": "بك سوني",
+          "to": "بـ cross knee",
+          "id": "A6"
+        },
+        {
+          "from": "وهرب إلى الظهر",
+          "to": "واهرب إلى الظهر",
+          "id": "A5"
+        },
+        {
+          "from": "القفص",
+          "to": "اقرفص",
+          "id": "B1",
+          "risky": true
+        },
+        {
+          "from": "إلى لافا",
+          "to": "إلى reverse دي لا ريفا",
+          "id": "B4",
+          "risky": true
+        },
+        {
+          "from": "من لافا",
+          "to": "من دي لا ريفا",
+          "id": "B4",
+          "risky": true
+        },
+        {
+          "from": "تمشين Sepe",
+          "to": "Tanquinho Sweep",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "دارس Chalk",
+          "to": "D'Arce Choke",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "Super اوكي",
+          "to": "Spider X Guard",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "دار الشوك",
+          "to": "D'Arce Choke",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "إزيك وشي",
+          "to": "Ezekiel Choke",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "دريم بون",
+          "to": "Berimbolo",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "برافو تش",
+          "to": "Bravo Choke",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "شن تشن",
+          "to": "Shin-to-Shin",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "كي جار",
+          "to": "K-Guard",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "دراقن",
+          "to": "Kiss of the Dragon",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "أنساك بين سلب",
+          "to": "Inside Camping Setup",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "أو سيل Camp سبب",
+          "to": "Outside Camping Setup",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "Outside Camp سبب",
+          "to": "Outside Camping Setup",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "Inni كان سلب",
+          "to": "Inside Camping Setup",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "Amin Raval",
+          "to": "Imanari Roll",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "Scribe",
+          "to": "S Grip",
+          "id": "risky-ar-2026-11-17"
+        },
+        {
+          "from": "Russian Thai",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "الراشن تاي",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "راشن تاي",
+          "to": "Russian tie",
+          "id": "russian-tie-2026-11-30"
+        },
+        {
+          "from": "حوض الظهر",
+          "to": "خذ الظهر",
+          "id": "back-take-2026-11-30"
+        },
+        {
+          "from": "حد الظهر",
+          "to": "خذ الظهر",
+          "id": "back-take-2026-11-30"
+        },
+        {
+          "from": " سطر جديد ",
+          "to": "\n",
+          "id": "new-line-ar-2026-12-03"
+        },
+        {
+          "from": "سطر جديد ",
+          "to": "\n",
+          "id": "new-line-ar-start-2026-12-03"
+        },
+        {
+          "from": " سطر جديد",
+          "to": "\n",
+          "id": "new-line-ar-end-2026-12-03",
+          "notFollowedBy": [
+            "ة"
+          ]
+        },
+        {
+          "from": "سطر جديد",
+          "to": "\n",
+          "id": "new-line-ar-only-2026-12-03",
+          "notFollowedBy": [
+            "ة"
+          ]
+        },
+        {
+          "from": "سكر على",
+          "to": "C grip على",
+          "id": "c-grip-ar-2026-12-03"
+        },
+        {
+          "from": "إلى Ng",
+          "to": "إلى no gi",
+          "id": "nogi-ar-2026-12-03"
+        },
+        {
+          "from": "إلى سويت",
+          "to": "إلى sweep",
+          "id": "sweep-ar-2026-12-03"
+        },
+        {
+          "from": "S Grip على Uncle",
+          "to": "C grip على ankle",
+          "id": "c-grip-uncle-ar-2026-12-03",
+          "notFollowedBy": [
+            "s"
+          ]
+        },
+        {
+          "from": "Siri على",
+          "to": "C grip على",
+          "id": "c-grip-siri-ar-2026-12-03"
+        },
+        {
+          "from": "إلى نوجي",
+          "to": "إلى no gi",
+          "id": "nogi-nuji-ar-2026-12-03",
+          "notFollowedBy": [
+            "ر"
+          ]
+        },
+        {
+          "from": "Two One على",
+          "to": "two on one على",
+          "id": "two-on-one-ar-2026-12-03"
+        },
+        {
+          "from": "أخذوا الكولر",
+          "to": "أخذوا الـ collar",
+          "id": "collar-cooler-2026-12-04"
+        },
+        {
+          "from": "أخذوا الكالر",
+          "to": "أخذوا الـ collar",
+          "id": "collar-kalar-2026-12-04"
+        },
+        {
+          "from": "Streak Flack",
+          "to": "straight footlock",
+          "id": "footlock-streak-2026-12-04"
+        },
+        {
+          "from": "Street فضلك",
+          "to": "straight footlock",
+          "id": "footlock-street-please-2026-12-04"
+        },
+        {
+          "from": "أخذوا ال Color",
+          "to": "أخذوا الـ collar",
+          "id": "collar-color-al-2026-12-04"
+        },
+        {
+          "from": "أخذوا Color",
+          "to": "أخذوا الـ collar",
+          "id": "collar-color-2026-12-04"
+        },
+        {
+          "from": "البيز",
+          "to": "الـ base",
+          "id": "base-ar-2026-12-07"
+        },
+        {
+          "from": "في هجيز",
+          "to": "في headquarters",
+          "id": "headquarters-ar-2026-12-07"
+        },
+        {
+          "from": "إلى أبتا",
+          "to": "إلى attack",
+          "id": "attack-abta-ar-2026-12-07",
+          "notFollowedBy": [
+            "ك"
+          ]
+        },
+        {
+          "from": "إكس كارد",
+          "to": "X-guard",
+          "id": "x-guard-ar-2026-12-07"
+        },
+        {
+          "from": "إلى أتراك",
+          "to": "إلى attack",
+          "id": "attack-atrak-ar-2026-12-07"
+        },
+        {
+          "from": "سيل كنترول",
+          "to": "side control",
+          "id": "side-control-seel-ar-2026-12-07"
+        },
+        {
+          "from": "ثم إلى ميلي",
+          "to": "ثم إلى knee on belly",
+          "id": "knee-on-belly-milli-ar-2026-12-07"
+        }
+      ]
+    }
+  }
+}
