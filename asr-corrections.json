@@ -1,5 +1,5 @@
 {
-  "version": "3",
+  "version": "6",
   "locales": {
     "ja": {
       "replacements": [
@@ -432,6 +432,34 @@
           "from": "広報",
           "to": "後方",
           "id": "kouhou-2026-12-09"
+        },
+        {
+          "from": "腰に振ったし",
+          "to": "腰にフックし",
+          "id": "hip-hook-2026-12-10"
+        },
+        {
+          "from": "トライアンル",
+          "to": "トライアングル",
+          "id": "triangle-2026-12-10"
+        },
+        {
+          "from": "ラッソ",
+          "to": "ラッソー",
+          "id": "lasso-2026-12-10",
+          "notFollowedBy": [
+            "ー"
+          ]
+        },
+        {
+          "from": "タックルを交わす",
+          "to": "タックルをかわす",
+          "id": "slip-tackle-2026-12-10"
+        },
+        {
+          "from": "膝を超えて",
+          "to": "膝を越えて",
+          "id": "pass-knee-2026-12-10"
         },
         {
           "from": "木村",
@@ -1961,6 +1989,11 @@
           "from": "guarda de gola em manga",
           "to": "guarda de gola e manga",
           "id": "collar-sleeve-em-pt-2026-12-07"
+        },
+        {
+          "from": "controle a Amanda",
+          "to": "controle a manga",
+          "id": "sleeve-amanda-2026-12-10"
         }
       ]
     },
@@ -2791,6 +2824,16 @@
           "from": "la page de garde",
           "to": "la passe de garde",
           "id": "passe-page-fr-2026-12-07"
+        },
+        {
+          "from": "dans la Delaware",
+          "to": "dans la De La Riva",
+          "id": "dlr-delaware-2026-12-10"
+        },
+        {
+          "from": "la doleriva",
+          "to": "la De La Riva",
+          "id": "dlr-doleriva-2026-12-10"
         }
       ]
     },
