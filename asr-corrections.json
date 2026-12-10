@@ -1,5 +1,5 @@
 {
-  "version": "6",
+  "version": "7",
   "locales": {
     "ja": {
       "replacements": [
@@ -1039,6 +1039,24 @@
           "id": "single-x-2026-11-26"
         },
         {
+          "from": "레그 트랙으로",
+          "to": "레그 드래그로",
+          "id": "leg-drag-ko-2026-12-10"
+        },
+        {
+          "from": "레그 트랙",
+          "to": "레그 드래그",
+          "id": "leg-drag-bare-ko-2026-12-10",
+          "notFollowedBy": [
+            "으",
+            "을",
+            "은",
+            "이",
+            "에",
+            "의"
+          ]
+        },
+        {
           "from": "니 온 밸리",
           "to": "니 온 벨리",
           "id": "knee-on-belly-2026-11-26"
@@ -1994,6 +2012,11 @@
           "from": "controle a Amanda",
           "to": "controle a manga",
           "id": "sleeve-amanda-2026-12-10"
+        },
+        {
+          "from": "controle Amanda",
+          "to": "controle a manga",
+          "id": "sleeve-amanda-device-2026-12-10"
         }
       ]
     },
