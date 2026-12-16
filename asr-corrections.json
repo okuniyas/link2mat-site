@@ -1,5 +1,5 @@
 {
-  "version": "7",
+  "version": "9",
   "locales": {
     "ja": {
       "replacements": [
@@ -319,6 +319,26 @@
           "from": "Hoot Log",
           "to": "フットロック",
           "id": "foot-lock-2026-12-04"
+        },
+        {
+          "from": "ふっとロック",
+          "to": "フットロック",
+          "id": "foot-lock-hira-2026-12-16"
+        },
+        {
+          "from": "ラッソー、スパイダーガード",
+          "to": "ラッソースパイダーガード",
+          "id": "lasso-spider-comma-2026-12-16"
+        },
+        {
+          "from": "ラストガード",
+          "to": "ラッソーガード",
+          "id": "lasso-guard-last-2026-12-16"
+        },
+        {
+          "from": "レッグドラック",
+          "to": "レッグドラッグ",
+          "id": "leg-drag-dakku-2026-12-16"
         },
         {
           "from": "手を持ち帰る",
@@ -959,6 +979,11 @@
           "from": "fifty to fifty",
           "to": "50/50",
           "id": "fifty-to-fifty-2026-12-04"
+        },
+        {
+          "from": "fifty-fifty",
+          "to": "50/50",
+          "id": "fifty-hyphen-2026-12-16"
         },
         {
           "from": "the street, footlock",
@@ -1670,6 +1695,56 @@
           "from": "가드로 되어 간다",
           "to": "가드로 들어간다",
           "id": "enter-guard-2026-12-03"
+        },
+        {
+          "from": "라소스 파이더 카드",
+          "to": "라쏘 스파이더 가드",
+          "id": "lasso-spider-ko-2026-12-16"
+        },
+        {
+          "from": "나소를",
+          "to": "라쏘를",
+          "id": "lasso-naso-ko-2026-12-16"
+        },
+        {
+          "from": "라스소 카드",
+          "to": "라쏘 가드",
+          "id": "lasso-guard-ko-2026-12-16"
+        },
+        {
+          "from": "끌어당겨 수입한다",
+          "to": "끌어당겨 스윕한다",
+          "id": "sweep-import-pull-2026-12-16"
+        },
+        {
+          "from": "스트레이트 푸음락",
+          "to": "스트레이트 풋 락",
+          "id": "footlock-pueum-2026-12-16"
+        },
+        {
+          "from": "스트레이트 풋 라를",
+          "to": "스트레이트 풋 락을",
+          "id": "footlock-ra-2026-12-16"
+        },
+        {
+          "from": "트레이트 푹락",
+          "to": "스트레이트 풋 락",
+          "id": "footlock-trait-2026-12-16"
+        },
+        {
+          "from": "스트레이트 푼다를",
+          "to": "스트레이트 풋 락을",
+          "id": "footlock-punda-2026-12-16"
+        },
+        {
+          "from": "시트레이티브 닥티 펜스",
+          "to": "스트레이트 풋 락 디펜스",
+          "id": "footlock-defense-2026-12-16"
+        },
+        {
+          "from": "스트레이트 풀 라드로",
+          "to": "스트레이트 풋 락으로",
+          "id": "footlock-pool-2026-12-16"
         }
       ]
     },
@@ -1931,6 +2006,16 @@
           "from": "no tornozilo",
           "to": "no tornozelo",
           "id": "ankle-zilo-2026-12-04"
+        },
+        {
+          "from": "tornozilo debaixo",
+          "to": "tornozelo debaixo",
+          "id": "ankle-zilo-under-2026-12-16"
+        },
+        {
+          "from": "cinquenta cinquenta",
+          "to": "50/50",
+          "id": "fifty-cinquenta-plain-2026-12-16"
         },
         {
           "from": "no nogui",
@@ -2329,6 +2414,11 @@
           "from": "cincuenta cincuenta",
           "to": "50/50",
           "id": "fifty-cincuenta-space-2026-12-04"
+        },
+        {
+          "from": "cincuenta a cincuenta",
+          "to": "50/50",
+          "id": "fifty-cincuenta-a-2026-12-16"
         },
         {
           "from": "ya de recta de pie",
@@ -2857,6 +2947,26 @@
           "from": "la doleriva",
           "to": "la De La Riva",
           "id": "dlr-doleriva-2026-12-10"
+        },
+        {
+          "from": "gare de Lasso",
+          "to": "garde lasso",
+          "id": "lasso-gare-2026-12-16"
+        },
+        {
+          "from": "cherche la solution",
+          "to": "cherche la soumission",
+          "id": "submission-solution-2026-12-16"
+        },
+        {
+          "from": "une dusseuse de la garde demi",
+          "to": "le dessus de la garde demi",
+          "id": "top-dusseuse-2026-12-16"
+        },
+        {
+          "from": "cinquante-cinquante",
+          "to": "50/50",
+          "id": "fifty-cinquante-2026-12-16"
         }
       ]
     },
