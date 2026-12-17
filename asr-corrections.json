@@ -1,5 +1,5 @@
 {
-  "version": "9",
+  "version": "10",
   "locales": {
     "ja": {
       "replacements": [
@@ -326,14 +326,14 @@
           "id": "foot-lock-hira-2026-12-16"
         },
         {
-          "from": "ラッソー、スパイダーガード",
-          "to": "ラッソースパイダーガード",
-          "id": "lasso-spider-comma-2026-12-16"
+          "from": "左足のラソを",
+          "to": "左足のラッソーを",
+          "id": "lasso-left-raso-2026-12-17"
         },
         {
-          "from": "ラストガード",
+          "from": "脱走ガード",
           "to": "ラッソーガード",
-          "id": "lasso-guard-last-2026-12-16"
+          "id": "lasso-guard-escape-2026-12-17"
         },
         {
           "from": "レッグドラック",
@@ -480,6 +480,11 @@
           "from": "膝を超えて",
           "to": "膝を越えて",
           "id": "pass-knee-2026-12-10"
+        },
+        {
+          "from": "足首を脇に挟んで逸らせ",
+          "to": "足首を脇に挟んで反らす",
+          "id": "ankle-arch-2026-12-17"
         },
         {
           "from": "木村",
@@ -1697,39 +1702,29 @@
           "id": "enter-guard-2026-12-03"
         },
         {
-          "from": "라소스 파이더 카드",
+          "from": "라스 스파이더 카드",
           "to": "라쏘 스파이더 가드",
-          "id": "lasso-spider-ko-2026-12-16"
+          "id": "lasso-spider-ko-device-2026-12-17"
         },
         {
-          "from": "나소를",
-          "to": "라쏘를",
-          "id": "lasso-naso-ko-2026-12-16"
+          "from": "왼발의 낯 솔을",
+          "to": "왼발의 라쏘를",
+          "id": "lasso-nat-sol-ko-2026-12-17"
         },
         {
-          "from": "라스소 카드",
+          "from": "약속 가제",
           "to": "라쏘 가드",
-          "id": "lasso-guard-ko-2026-12-16"
+          "id": "lasso-guard-promise-ko-2026-12-17"
         },
         {
-          "from": "끌어당겨 수입한다",
+          "from": "상대 손해를",
+          "to": "상대 소매를",
+          "id": "sleeve-damage-ko-2026-12-17"
+        },
+        {
+          "from": "끌어 당겨 수입 한다",
           "to": "끌어당겨 스윕한다",
-          "id": "sweep-import-pull-2026-12-16"
-        },
-        {
-          "from": "스트레이트 푸음락",
-          "to": "스트레이트 풋 락",
-          "id": "footlock-pueum-2026-12-16"
-        },
-        {
-          "from": "스트레이트 풋 라를",
-          "to": "스트레이트 풋 락을",
-          "id": "footlock-ra-2026-12-16"
-        },
-        {
-          "from": "트레이트 푹락",
-          "to": "스트레이트 풋 락",
-          "id": "footlock-trait-2026-12-16"
+          "id": "sweep-import-pull-space-2026-12-17"
         },
         {
           "from": "스트레이트 푼다를",
@@ -1737,14 +1732,24 @@
           "id": "footlock-punda-2026-12-16"
         },
         {
-          "from": "시트레이티브 닥티 펜스",
-          "to": "스트레이트 풋 락 디펜스",
-          "id": "footlock-defense-2026-12-16"
+          "from": "하프가득",
+          "to": "하프 가드",
+          "id": "half-guard-gadeuk-2026-12-17"
         },
         {
-          "from": "스트레이트 풀 라드로",
+          "from": "무료 라인을",
+          "to": "무릎 라인을",
+          "id": "knee-line-free-2026-12-17"
+        },
+        {
+          "from": "스트레이트프 납티 펜슬은",
+          "to": "스트레이트 풋 락 디펜스는",
+          "id": "footlock-defense-pencil-2026-12-17"
+        },
+        {
+          "from": "스트레이트 풋 락라 드로",
           "to": "스트레이트 풋 락으로",
-          "id": "footlock-pool-2026-12-16"
+          "id": "footlock-ending-2026-12-17"
         }
       ]
     },
@@ -2479,6 +2484,16 @@
           "from": "homoplata",
           "to": "omoplata",
           "id": "omoplata-es-2026-12-07"
+        },
+        {
+          "from": "guardia las Spider",
+          "to": "guardia lasso spider",
+          "id": "lasso-spider-es-device-2026-12-17"
+        },
+        {
+          "from": "Guardia laso",
+          "to": "Guardia lasso",
+          "id": "lasso-laso-es-device-2026-12-17"
         }
       ]
     },
