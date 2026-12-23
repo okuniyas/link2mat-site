@@ -1,5 +1,5 @@
 {
-  "version": "10",
+  "version": "11",
   "locales": {
     "ja": {
       "replacements": [
@@ -788,6 +788,11 @@
           "to": "ボトム",
           "id": "A3",
           "risky": true
+        },
+        {
+          "from": "疲れ",
+          "to": "つかれ",
+          "id": "tsukare-2026-12-23"
         }
       ]
     },
