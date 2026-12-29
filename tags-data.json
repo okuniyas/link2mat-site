@@ -1,5 +1,5 @@
 {
-  "version": "dict_v1.2.64",
+  "version": "dict_v1.2.65",
   "tags": [
     {
       "tagId": "pos.phase.standing",
@@ -341,7 +341,9 @@
           "カラーアンドスリーブ",
           "カラーアンドスリーブガード",
           "カラー&スリーブ",
-          "カラー&スリーブガード"
+          "カラー&スリーブガード",
+          "カラースリーブ",
+          "カラースリーブガード"
         ],
         "ko": [
           "콜라 앤 슬리브 가드",
@@ -368,6 +370,8 @@
         "カラーアンドスリーブガード",
         "カラー&スリーブ",
         "カラー&スリーブガード",
+        "カラースリーブ",
+        "カラースリーブガード",
         "콜라 앤 슬리브 가드",
         "콜라 슬리브 가드",
         "gola e manga",
@@ -697,9 +701,14 @@
         "fr": "Genou Shield"
       },
       "aliasesByLocale": {
+        "ja": [
+          "Zガード",
+          "ゼットガード"
+        ],
         "en": [
           "knee shield",
-          "z guard"
+          "z guard",
+          "z-guard"
         ],
         "ko": [
           "니 실드",
@@ -722,8 +731,11 @@
         ]
       },
       "aliases": [
+        "Zガード",
+        "ゼットガード",
         "knee shield",
         "z guard",
+        "z-guard",
         "니 실드",
         "Z 가드",
         "escudo de joelho",
@@ -852,6 +864,10 @@
         "fr": "Sitting Garde"
       },
       "aliasesByLocale": {
+        "ja": [
+          "シッティングガード",
+          "シーテッドガード"
+        ],
         "en": [
           "sitting guard",
           "seated guard"
@@ -872,6 +888,8 @@
         ]
       },
       "aliases": [
+        "シッティングガード",
+        "シーテッドガード",
         "sitting guard",
         "seated guard",
         "시팅 가드",
@@ -952,11 +970,13 @@
       },
       "aliasesByLocale": {
         "ja": [
-          "デラ"
+          "デラ",
+          "デラヒーバガード"
         ],
         "en": [
           "DLR",
-          "de la riva"
+          "de la riva",
+          "de la riva guard"
         ],
         "ko": [
           "데 라 히바"
@@ -978,8 +998,10 @@
       },
       "aliases": [
         "デラ",
+        "デラヒーバガード",
         "DLR",
         "de la riva",
+        "de la riva guard",
         "데 라 히바",
         "guarda de la riva",
         "دي لا ريفا"
@@ -1006,11 +1028,13 @@
       },
       "aliasesByLocale": {
         "ja": [
-          "リバデラ"
+          "リバデラ",
+          "リバースデラヒーバガード"
         ],
         "en": [
           "RDLR",
-          "reverse de la riva"
+          "reverse de la riva",
+          "reverse de la riva guard"
         ],
         "ko": [
           "리버스 데 라 히바"
@@ -1032,11 +1056,68 @@
       },
       "aliases": [
         "リバデラ",
+        "リバースデラヒーバガード",
         "RDLR",
         "reverse de la riva",
+        "reverse de la riva guard",
         "리버스 데 라 히바",
         "guarda de la riva reversa",
         "reverse دي لا ريفا"
+      ]
+    },
+    {
+      "tagId": "pos.guard.dlr_x",
+      "category": "Position",
+      "canonicalJa": "デラヒーバX",
+      "canonicalEn": "De La Riva X",
+      "related": [
+        "pos.guard.dlr",
+        "pos.guard.x_guard",
+        "act.guard.sweep"
+      ],
+      "labels": {
+        "ja": "デラヒーバX",
+        "en": "De La Riva X",
+        "ko": "데라히바 X",
+        "pt": "De La Riva X",
+        "es": "De La Riva X",
+        "fr": "De La Riva X"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "デラX",
+          "DLR-X",
+          "デラヒーバエックス"
+        ],
+        "en": [
+          "dlr x",
+          "dlr-x",
+          "de la riva x",
+          "de la riva x guard"
+        ],
+        "ko": [
+          "데라히바 X"
+        ],
+        "pt": [
+          "De La Riva X"
+        ],
+        "es": [
+          "De La Riva X"
+        ],
+        "fr": [
+          "De La Riva X"
+        ]
+      },
+      "aliases": [
+        "デラX",
+        "DLR-X",
+        "デラヒーバエックス",
+        "dlr x",
+        "dlr-x",
+        "de la riva x",
+        "de la riva x guard",
+        "데라히바 X",
+        "De La Riva X"
       ]
     },
     {
@@ -1615,7 +1696,9 @@
         "high ground setup",
         "high ground front headlock",
         "하이 그라운드"
-      ]
+      ],
+      "approachCategory": "other",
+      "perspective": "other"
     },
     {
       "tagId": "pos.guard.spider_x",
@@ -1679,8 +1762,12 @@
         "fr": "Matrix"
       },
       "aliasesByLocale": {
+        "ja": [
+          "マトリックスガード"
+        ],
         "en": [
-          "matrix"
+          "matrix",
+          "matrix guard"
         ],
         "ko": [
           "매트릭스"
@@ -1693,7 +1780,9 @@
         ]
       },
       "aliases": [
+        "マトリックスガード",
         "matrix",
+        "matrix guard",
         "매트릭스"
       ],
       "approachCategory": "other",
@@ -1785,6 +1874,196 @@
         "guarda squid",
         "guardia squid",
         "garde squid"
+      ]
+    },
+    {
+      "tagId": "pos.guard.lapel",
+      "category": "Position",
+      "canonicalJa": "ラペルガード",
+      "canonicalEn": "Lapel Guard",
+      "related": [
+        "pos.guard.open",
+        "act.guard.sweep",
+        "pre.body.lapel"
+      ],
+      "labels": {
+        "ja": "ラペルガード",
+        "en": "Lapel Guard",
+        "ko": "라펠 가드",
+        "pt": "Guarda de Lapela",
+        "es": "Guardia Lapel",
+        "fr": "Garde Lapel"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "ラペルガードシステム"
+        ],
+        "en": [
+          "lapel guard"
+        ],
+        "ko": [
+          "라펠 가드"
+        ],
+        "pt": [
+          "Guarda de Lapela"
+        ],
+        "es": [
+          "Guardia Lapel"
+        ],
+        "fr": [
+          "Garde Lapel"
+        ]
+      },
+      "aliases": [
+        "ラペルガードシステム",
+        "lapel guard",
+        "라펠 가드",
+        "Guarda de Lapela",
+        "Guardia Lapel",
+        "Garde Lapel"
+      ]
+    },
+    {
+      "tagId": "pos.guard.worm",
+      "category": "Position",
+      "canonicalJa": "ワームガード",
+      "canonicalEn": "Worm Guard",
+      "related": [
+        "pos.guard.lapel",
+        "pos.guard.open",
+        "pre.body.lapel"
+      ],
+      "labels": {
+        "ja": "ワームガード",
+        "en": "Worm Guard",
+        "ko": "웜 가드",
+        "pt": "Guarda Worm",
+        "es": "Guardia Worm",
+        "fr": "Garde Worm"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "ワーム"
+        ],
+        "en": [
+          "worm guard"
+        ],
+        "ko": [
+          "웜 가드"
+        ],
+        "pt": [
+          "Guarda Worm"
+        ],
+        "es": [
+          "Guardia Worm"
+        ],
+        "fr": [
+          "Garde Worm"
+        ]
+      },
+      "aliases": [
+        "ワーム",
+        "worm guard",
+        "웜 가드",
+        "Guarda Worm",
+        "Guardia Worm",
+        "Garde Worm"
+      ]
+    },
+    {
+      "tagId": "pos.guard.reverse_worm",
+      "category": "Position",
+      "canonicalJa": "リバースワームガード",
+      "canonicalEn": "Reverse Worm Guard",
+      "related": [
+        "pos.guard.worm",
+        "pre.body.lapel"
+      ],
+      "labels": {
+        "ja": "リバースワームガード",
+        "en": "Reverse Worm Guard",
+        "ko": "리버스 웜 가드",
+        "pt": "Guarda Worm Reversa",
+        "es": "Guardia Reverse Worm",
+        "fr": "Garde Reverse Worm"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "リバースワーム"
+        ],
+        "en": [
+          "reverse worm guard",
+          "reverse worm"
+        ],
+        "ko": [
+          "리버스 웜 가드"
+        ],
+        "pt": [
+          "Guarda Worm Reversa"
+        ],
+        "es": [
+          "Guardia Reverse Worm"
+        ],
+        "fr": [
+          "Garde Reverse Worm"
+        ]
+      },
+      "aliases": [
+        "リバースワーム",
+        "reverse worm guard",
+        "reverse worm",
+        "리버스 웜 가드",
+        "Guarda Worm Reversa",
+        "Guardia Reverse Worm",
+        "Garde Reverse Worm"
+      ]
+    },
+    {
+      "tagId": "pos.guard.ringworm",
+      "category": "Position",
+      "canonicalJa": "リングワームガード",
+      "canonicalEn": "Ringworm Guard",
+      "related": [
+        "pos.guard.worm",
+        "pre.body.lapel"
+      ],
+      "labels": {
+        "ja": "リングワームガード",
+        "en": "Ringworm Guard",
+        "ko": "링웜 가드",
+        "pt": "Guarda Ringworm",
+        "es": "Guardia Ringworm",
+        "fr": "Garde Ringworm"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "リングワーム"
+        ],
+        "en": [
+          "ringworm guard",
+          "ringworm"
+        ],
+        "ko": [
+          "링웜 가드"
+        ],
+        "pt": [
+          "Guarda Ringworm"
+        ],
+        "es": [
+          "Guardia Ringworm"
+        ],
+        "fr": [
+          "Garde Ringworm"
+        ]
+      },
+      "aliases": [
+        "リングワーム",
+        "ringworm guard",
+        "ringworm",
+        "링웜 가드",
+        "Guarda Ringworm",
+        "Guardia Ringworm",
+        "Garde Ringworm"
       ]
     },
     {
@@ -1984,6 +2263,54 @@
         "contrôle latéral",
         "السيطرة الجانبية",
         "الجانب"
+      ]
+    },
+    {
+      "tagId": "pos.top.reverse_side_control",
+      "category": "Position",
+      "canonicalJa": "リバースサイドコントロール",
+      "canonicalEn": "Reverse Side Control",
+      "related": [
+        "pos.top.side_control",
+        "act.control.stabilize"
+      ],
+      "labels": {
+        "ja": "リバースサイドコントロール",
+        "en": "Reverse Side Control",
+        "ko": "리버스 사이드 컨트롤",
+        "pt": "Controle Lateral Reverso",
+        "es": "Reverse Side Control",
+        "fr": "Contrôle Latéral Inverse"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "リバースサイド"
+        ],
+        "en": [
+          "reverse side control",
+          "reverse side"
+        ],
+        "ko": [
+          "리버스 사이드 컨트롤"
+        ],
+        "pt": [
+          "Controle Lateral Reverso"
+        ],
+        "es": [
+          "Reverse Side Control"
+        ],
+        "fr": [
+          "Contrôle Latéral Inverse"
+        ]
+      },
+      "aliases": [
+        "リバースサイド",
+        "reverse side control",
+        "reverse side",
+        "리버스 사이드 컨트롤",
+        "Controle Lateral Reverso",
+        "Reverse Side Control",
+        "Contrôle Latéral Inverse"
       ]
     },
     {
@@ -2549,6 +2876,9 @@
         "fr": "S Montée"
       },
       "aliasesByLocale": {
+        "ja": [
+          "S字マウント"
+        ],
         "en": [
           "s mount",
           "s-mount",
@@ -2575,6 +2905,7 @@
         ]
       },
       "aliases": [
+        "S字マウント",
         "s mount",
         "s-mount",
         "S mount",
@@ -2589,6 +2920,55 @@
         "s-montée",
         "S montée",
         "S-montée"
+      ]
+    },
+    {
+      "tagId": "pos.top.technical_mount",
+      "category": "Position",
+      "canonicalJa": "テクニカルマウント",
+      "canonicalEn": "Technical Mount",
+      "related": [
+        "pos.top.mount",
+        "pos.top.s_mount",
+        "act.transition.take_back"
+      ],
+      "labels": {
+        "ja": "テクニカルマウント",
+        "en": "Technical Mount",
+        "ko": "테크니컬 마운트",
+        "pt": "Montada Técnica",
+        "es": "Technical Montada",
+        "fr": "Technical Montée"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "テクニカルマウントポジション"
+        ],
+        "en": [
+          "technical mount",
+          "tech mount"
+        ],
+        "ko": [
+          "테크니컬 마운트"
+        ],
+        "pt": [
+          "Montada Técnica"
+        ],
+        "es": [
+          "Technical Montada"
+        ],
+        "fr": [
+          "Technical Montée"
+        ]
+      },
+      "aliases": [
+        "テクニカルマウントポジション",
+        "technical mount",
+        "tech mount",
+        "테크니컬 마운트",
+        "Montada Técnica",
+        "Technical Montada",
+        "Technical Montée"
       ]
     },
     {
@@ -2659,12 +3039,15 @@
       },
       "aliasesByLocale": {
         "ja": [
-          "亀"
+          "亀",
+          "タートルポジション",
+          "タートルの姿勢"
         ],
         "en": [
           "turtle",
           "top turtle",
-          "bottom turtle"
+          "bottom turtle",
+          "turtle position"
         ],
         "ko": [
           "터틀"
@@ -2685,9 +3068,12 @@
       },
       "aliases": [
         "亀",
+        "タートルポジション",
+        "タートルの姿勢",
         "turtle",
         "top turtle",
         "bottom turtle",
+        "turtle position",
         "터틀",
         "tartaruga",
         "superior turtle",
@@ -2964,11 +3350,14 @@
       },
       "aliasesByLocale": {
         "ja": [
-          "フィフティフィフティ"
+          "フィフティフィフティ",
+          "50/50ガード",
+          "フィフティフィフティガード"
         ],
         "en": [
           "50/50",
-          "5050"
+          "5050",
+          "50/50 guard"
         ],
         "ko": [
           "50/50"
@@ -2987,8 +3376,11 @@
       },
       "aliases": [
         "フィフティフィフティ",
+        "50/50ガード",
+        "フィフティフィフティガード",
         "50/50",
-        "5050"
+        "5050",
+        "50/50 guard"
       ]
     },
     {
@@ -4464,6 +4856,494 @@
       "perspective": "bottom"
     },
     {
+      "tagId": "act.guard.sweep.butterfly",
+      "category": "Action",
+      "canonicalJa": "バタフライスイープ",
+      "canonicalEn": "Butterfly Sweep",
+      "related": [
+        "pos.guard.butterfly",
+        "pre.off_balance"
+      ],
+      "labels": {
+        "ja": "バタフライスイープ",
+        "en": "Butterfly Sweep",
+        "ko": "버터플라이 스윕",
+        "pt": "Raspagem Borboleta",
+        "es": "Butterfly Barrido",
+        "fr": "Butterfly Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "バタフライスイープガード"
+        ],
+        "en": [
+          "butterfly sweep"
+        ],
+        "ko": [
+          "버터플라이 스윕"
+        ],
+        "pt": [
+          "Raspagem Borboleta"
+        ],
+        "es": [
+          "Butterfly Barrido"
+        ],
+        "fr": [
+          "Butterfly Balayage"
+        ]
+      },
+      "aliases": [
+        "バタフライスイープガード",
+        "butterfly sweep",
+        "버터플라이 스윕",
+        "Raspagem Borboleta",
+        "Butterfly Barrido",
+        "Butterfly Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.spider",
+      "category": "Action",
+      "canonicalJa": "スパイダースイープ",
+      "canonicalEn": "Spider Sweep",
+      "related": [
+        "pos.guard.spider",
+        "pre.body.sleeve"
+      ],
+      "labels": {
+        "ja": "スパイダースイープ",
+        "en": "Spider Sweep",
+        "ko": "스파이더 스윕",
+        "pt": "Raspagem Aranha",
+        "es": "Spider Barrido",
+        "fr": "Spider Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "スパイダースイープガード"
+        ],
+        "en": [
+          "spider sweep"
+        ],
+        "ko": [
+          "스파이더 스윕"
+        ],
+        "pt": [
+          "Raspagem Aranha"
+        ],
+        "es": [
+          "Spider Barrido"
+        ],
+        "fr": [
+          "Spider Balayage"
+        ]
+      },
+      "aliases": [
+        "スパイダースイープガード",
+        "spider sweep",
+        "스파이더 스윕",
+        "Raspagem Aranha",
+        "Spider Barrido",
+        "Spider Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.dlr",
+      "category": "Action",
+      "canonicalJa": "デラヒーバスイープ",
+      "canonicalEn": "De La Riva Sweep",
+      "related": [
+        "pos.guard.dlr",
+        "pre.off_balance"
+      ],
+      "labels": {
+        "ja": "デラヒーバスイープ",
+        "en": "De La Riva Sweep",
+        "ko": "데라히바 스윕",
+        "pt": "Raspagem De La Riva",
+        "es": "De La Riva Barrido",
+        "fr": "De La Riva Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "デラヒーバスイープガード"
+        ],
+        "en": [
+          "de la riva sweep",
+          "dlr sweep"
+        ],
+        "ko": [
+          "데라히바 스윕"
+        ],
+        "pt": [
+          "Raspagem De La Riva"
+        ],
+        "es": [
+          "De La Riva Barrido"
+        ],
+        "fr": [
+          "De La Riva Balayage"
+        ]
+      },
+      "aliases": [
+        "デラヒーバスイープガード",
+        "de la riva sweep",
+        "dlr sweep",
+        "데라히바 스윕",
+        "Raspagem De La Riva",
+        "De La Riva Barrido",
+        "De La Riva Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.x_guard",
+      "category": "Action",
+      "canonicalJa": "Xガードスイープ",
+      "canonicalEn": "X-Guard Sweep",
+      "related": [
+        "pos.guard.x_guard",
+        "pre.off_balance"
+      ],
+      "labels": {
+        "ja": "Xガードスイープ",
+        "en": "X-Guard Sweep",
+        "ko": "X 가드 스윕",
+        "pt": "Raspagem Guarda X",
+        "es": "X-Guard Barrido",
+        "fr": "X-Guard Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "Xスイープ"
+        ],
+        "en": [
+          "x guard sweep",
+          "x-guard sweep"
+        ],
+        "ko": [
+          "X 가드 스윕"
+        ],
+        "pt": [
+          "Raspagem Guarda X"
+        ],
+        "es": [
+          "X-Guard Barrido"
+        ],
+        "fr": [
+          "X-Guard Balayage"
+        ]
+      },
+      "aliases": [
+        "Xスイープ",
+        "x guard sweep",
+        "x-guard sweep",
+        "X 가드 스윕",
+        "Raspagem Guarda X",
+        "X-Guard Barrido",
+        "X-Guard Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.omoplata",
+      "category": "Action",
+      "canonicalJa": "オモプラッタスイープ",
+      "canonicalEn": "Omoplata Sweep",
+      "related": [
+        "act.sub.omoplata",
+        "pos.guard.closed"
+      ],
+      "labels": {
+        "ja": "オモプラッタスイープ",
+        "en": "Omoplata Sweep",
+        "ko": "오모플라타 스윕",
+        "pt": "Raspagem Omoplata",
+        "es": "Omoplata Barrido",
+        "fr": "Omoplata Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "オモプラータスイープ"
+        ],
+        "en": [
+          "omoplata sweep"
+        ],
+        "ko": [
+          "오모플라타 스윕"
+        ],
+        "pt": [
+          "Raspagem Omoplata"
+        ],
+        "es": [
+          "Omoplata Barrido"
+        ],
+        "fr": [
+          "Omoplata Balayage"
+        ]
+      },
+      "aliases": [
+        "オモプラータスイープ",
+        "omoplata sweep",
+        "오모플라타 스윕",
+        "Raspagem Omoplata",
+        "Omoplata Barrido",
+        "Omoplata Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.deep_half",
+      "category": "Action",
+      "canonicalJa": "ディープハーフスイープ",
+      "canonicalEn": "Deep Half Sweep",
+      "related": [
+        "pos.guard.deep_half",
+        "pre.off_balance"
+      ],
+      "labels": {
+        "ja": "ディープハーフスイープ",
+        "en": "Deep Half Sweep",
+        "ko": "딥 하프 스윕",
+        "pt": "Raspagem Meia Guarda Profunda",
+        "es": "Deep Half Barrido",
+        "fr": "Deep Half Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "ディープハーフからのスイープ"
+        ],
+        "en": [
+          "deep half sweep"
+        ],
+        "ko": [
+          "딥 하프 스윕"
+        ],
+        "pt": [
+          "Raspagem Meia Guarda Profunda"
+        ],
+        "es": [
+          "Deep Half Barrido"
+        ],
+        "fr": [
+          "Deep Half Balayage"
+        ]
+      },
+      "aliases": [
+        "ディープハーフからのスイープ",
+        "deep half sweep",
+        "딥 하프 스윕",
+        "Raspagem Meia Guarda Profunda",
+        "Deep Half Barrido",
+        "Deep Half Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.balloon",
+      "category": "Action",
+      "canonicalJa": "バルーンスイープ",
+      "canonicalEn": "Balloon Sweep",
+      "related": [
+        "pos.guard.spider",
+        "pre.off_balance"
+      ],
+      "labels": {
+        "ja": "バルーンスイープ",
+        "en": "Balloon Sweep",
+        "ko": "벌룬 스윕",
+        "pt": "Raspagem Balloon",
+        "es": "Balloon Barrido",
+        "fr": "Balloon Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "バルーン"
+        ],
+        "en": [
+          "balloon sweep"
+        ],
+        "ko": [
+          "벌룬 스윕"
+        ],
+        "pt": [
+          "Raspagem Balloon"
+        ],
+        "es": [
+          "Balloon Barrido"
+        ],
+        "fr": [
+          "Balloon Balayage"
+        ]
+      },
+      "aliases": [
+        "バルーン",
+        "balloon sweep",
+        "벌룬 스윕",
+        "Raspagem Balloon",
+        "Balloon Barrido",
+        "Balloon Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.tomahawk",
+      "category": "Action",
+      "canonicalJa": "トマホークスイープ",
+      "canonicalEn": "Tomahawk Sweep",
+      "related": [
+        "pos.guard.deep_half",
+        "pre.off_balance"
+      ],
+      "labels": {
+        "ja": "トマホークスイープ",
+        "en": "Tomahawk Sweep",
+        "ko": "토마호크 스윕",
+        "pt": "Raspagem Tomahawk",
+        "es": "Tomahawk Barrido",
+        "fr": "Tomahawk Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "トマホーク"
+        ],
+        "en": [
+          "tomahawk sweep"
+        ],
+        "ko": [
+          "토마호크 스윕"
+        ],
+        "pt": [
+          "Raspagem Tomahawk"
+        ],
+        "es": [
+          "Tomahawk Barrido"
+        ],
+        "fr": [
+          "Tomahawk Balayage"
+        ]
+      },
+      "aliases": [
+        "トマホーク",
+        "tomahawk sweep",
+        "토마호크 스윕",
+        "Raspagem Tomahawk",
+        "Tomahawk Barrido",
+        "Tomahawk Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.waiter",
+      "category": "Action",
+      "canonicalJa": "ウェイタースイープ",
+      "canonicalEn": "Waiter Sweep",
+      "related": [
+        "pre.waiter",
+        "act.guard.sweep",
+        "pre.off_balance"
+      ],
+      "labels": {
+        "ja": "ウェイタースイープ",
+        "en": "Waiter Sweep",
+        "ko": "웨이터 스윕",
+        "pt": "Raspagem Waiter",
+        "es": "Waiter Barrido",
+        "fr": "Waiter Balayage"
+      },
+      "aliasesByLocale": {
+        "en": [
+          "waiter sweep"
+        ],
+        "ko": [
+          "웨이터 스윕"
+        ],
+        "pt": [
+          "Raspagem Waiter"
+        ],
+        "es": [
+          "Waiter Barrido"
+        ],
+        "fr": [
+          "Waiter Balayage"
+        ]
+      },
+      "aliases": [
+        "waiter sweep",
+        "웨이터 스윕",
+        "Raspagem Waiter",
+        "Waiter Barrido",
+        "Waiter Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
+      "tagId": "act.guard.sweep.technical",
+      "category": "Action",
+      "canonicalJa": "テクニカルスイープ",
+      "canonicalEn": "Technical Lift Sweep",
+      "related": [
+        "pos.guard.x_guard",
+        "pos.guard.slx",
+        "act.guard.sweep"
+      ],
+      "labels": {
+        "ja": "テクニカルスイープ",
+        "en": "Technical Lift Sweep",
+        "ko": "테크니컬 스윕",
+        "pt": "Raspagem Technical",
+        "es": "Technical Barrido",
+        "fr": "Technical Balayage"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "テクニカルリフト",
+          "テクニカルリフトスイープ"
+        ],
+        "en": [
+          "technical sweep",
+          "technical lift",
+          "technical lift sweep"
+        ],
+        "ko": [
+          "테크니컬 스윕"
+        ],
+        "pt": [
+          "Raspagem Technical"
+        ],
+        "es": [
+          "Technical Barrido"
+        ],
+        "fr": [
+          "Technical Balayage"
+        ]
+      },
+      "aliases": [
+        "テクニカルリフト",
+        "テクニカルリフトスイープ",
+        "technical sweep",
+        "technical lift",
+        "technical lift sweep",
+        "테크니컬 스윕",
+        "Raspagem Technical",
+        "Technical Barrido",
+        "Technical Balayage"
+      ],
+      "approachCategory": "sweep",
+      "perspective": "bottom"
+    },
+    {
       "tagId": "act.guard.sweep.hikikomi_gaeshi",
       "category": "Action",
       "canonicalJa": "引き込み返し",
@@ -5477,8 +6357,13 @@
         "fr": "Garde Recovery"
       },
       "aliasesByLocale": {
+        "ja": [
+          "ガード戻し",
+          "ガードリカバー"
+        ],
         "en": [
-          "recovery"
+          "recovery",
+          "guard recovery"
         ],
         "ko": [
           "가드 리커버리"
@@ -5494,7 +6379,10 @@
         ]
       },
       "aliases": [
+        "ガード戻し",
+        "ガードリカバー",
         "recovery",
+        "guard recovery",
         "가드 리커버리",
         "recuperação de guarda"
       ],
@@ -5614,7 +6502,8 @@
       "aliasesByLocale": {
         "ja": [
           "ニースライス",
-          "ニースライスパス"
+          "ニースライスパス",
+          "ニーカットパス"
         ],
         "en": [
           "knee cut",
@@ -5644,6 +6533,7 @@
       "aliases": [
         "ニースライス",
         "ニースライスパス",
+        "ニーカットパス",
         "knee cut",
         "knee slice",
         "knee cut pass",
@@ -6055,6 +6945,165 @@
       "perspective": "other"
     },
     {
+      "tagId": "act.pass.cartwheel",
+      "category": "Action",
+      "canonicalJa": "カートウィールパス",
+      "canonicalEn": "Cartwheel Pass",
+      "related": [
+        "pre.distance_management",
+        "pre.angle_created",
+        "act.guard.retention"
+      ],
+      "labels": {
+        "ja": "カートウィールパス",
+        "en": "Cartwheel Pass",
+        "ko": "카트휠 패스",
+        "pt": "Passagem de Estrela",
+        "es": "Cartwheel Pase",
+        "fr": "Cartwheel Passe"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "カートウィール",
+          "側転パス"
+        ],
+        "en": [
+          "cartwheel pass",
+          "cartwheel"
+        ],
+        "ko": [
+          "카트휠 패스"
+        ],
+        "pt": [
+          "Passagem de Estrela"
+        ],
+        "es": [
+          "Cartwheel Pase"
+        ],
+        "fr": [
+          "Cartwheel Passe"
+        ]
+      },
+      "aliases": [
+        "カートウィール",
+        "側転パス",
+        "cartwheel pass",
+        "cartwheel",
+        "카트휠 패스",
+        "Passagem de Estrela",
+        "Cartwheel Pase",
+        "Cartwheel Passe"
+      ],
+      "approachCategory": "pass",
+      "perspective": "other"
+    },
+    {
+      "tagId": "act.pass.body_lock",
+      "category": "Action",
+      "canonicalJa": "ボディロックパス",
+      "canonicalEn": "Body Lock Pass",
+      "related": [
+        "act.wrestling.body_lock",
+        "pre.pressure",
+        "pos.guard.closed"
+      ],
+      "labels": {
+        "ja": "ボディロックパス",
+        "en": "Body Lock Pass",
+        "ko": "바디락 패스",
+        "pt": "Passagem Body Lock",
+        "es": "Body Lock Pase",
+        "fr": "Body Lock Passe"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "ボディロックパスガード"
+        ],
+        "en": [
+          "body lock pass",
+          "bodylock pass"
+        ],
+        "ko": [
+          "바디락 패스"
+        ],
+        "pt": [
+          "Passagem Body Lock"
+        ],
+        "es": [
+          "Body Lock Pase"
+        ],
+        "fr": [
+          "Body Lock Passe"
+        ]
+      },
+      "aliases": [
+        "ボディロックパスガード",
+        "body lock pass",
+        "bodylock pass",
+        "바디락 패스",
+        "Passagem Body Lock",
+        "Body Lock Pase",
+        "Body Lock Passe"
+      ],
+      "approachCategory": "pass",
+      "perspective": "other"
+    },
+    {
+      "tagId": "act.pass.dlr",
+      "category": "Action",
+      "canonicalJa": "デラヒーバパス",
+      "canonicalEn": "De La Riva Pass",
+      "related": [
+        "pos.guard.dlr",
+        "act.pass.knee_cut",
+        "pre.knee_line_control"
+      ],
+      "labels": {
+        "ja": "デラヒーバパス",
+        "en": "De La Riva Pass",
+        "ko": "데라히바 패스",
+        "pt": "Passagem De La Riva",
+        "es": "De La Riva Pase",
+        "fr": "De La Riva Passe"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "デラヒーバガードパス",
+          "DLRパス"
+        ],
+        "en": [
+          "de la riva pass",
+          "dlr pass",
+          "de la riva guard pass"
+        ],
+        "ko": [
+          "데라히바 패스"
+        ],
+        "pt": [
+          "Passagem De La Riva"
+        ],
+        "es": [
+          "De La Riva Pase"
+        ],
+        "fr": [
+          "De La Riva Passe"
+        ]
+      },
+      "aliases": [
+        "デラヒーバガードパス",
+        "DLRパス",
+        "de la riva pass",
+        "dlr pass",
+        "de la riva guard pass",
+        "데라히바 패스",
+        "Passagem De La Riva",
+        "De La Riva Pase",
+        "De La Riva Passe"
+      ],
+      "approachCategory": "pass",
+      "perspective": "other"
+    },
+    {
       "tagId": "act.pass.over_under",
       "category": "Action",
       "canonicalJa": "オーバーアンダーパス",
@@ -6461,11 +7510,13 @@
           "体重を預けて降りる",
           "体重を乗せていく",
           "ふわっと降りる",
-          "体を降ろす"
+          "体を降ろす",
+          "フローティングパス"
         ],
         "en": [
           "float down",
           "floating down",
+          "floating pass",
           "float over",
           "settle down",
           "settle the weight"
@@ -6495,8 +7546,10 @@
         "体重を乗せていく",
         "ふわっと降りる",
         "体を降ろす",
+        "フローティングパス",
         "float down",
         "floating down",
+        "floating pass",
         "float over",
         "settle down",
         "settle the weight",
@@ -6625,6 +7678,10 @@
         "fr": "Stacking Passe"
       },
       "aliasesByLocale": {
+        "ja": [
+          "スタックパス",
+          "スタッキングパス"
+        ],
         "en": [
           "stacking pass",
           "stack pass",
@@ -6648,6 +7705,8 @@
         ]
       },
       "aliases": [
+        "スタックパス",
+        "スタッキングパス",
         "stacking pass",
         "stack pass",
         "stacking pass guard",
@@ -7973,7 +9032,7 @@
     {
       "tagId": "act.sub.rnc",
       "category": "Submission",
-      "canonicalJa": "RNC",
+      "canonicalJa": "裸絞め",
       "canonicalEn": "Rear Naked Choke",
       "related": [
         "pos.top.back_control",
@@ -7981,7 +9040,7 @@
         "pre.chin_control"
       ],
       "labels": {
-        "ja": "RNC",
+        "ja": "裸絞め",
         "en": "Rear Naked Choke",
         "ko": "리어 네이키드 초크",
         "pt": "Mata-leão",
@@ -7989,6 +9048,11 @@
         "fr": "Arrière Naked Étranglement"
       },
       "aliasesByLocale": {
+        "ja": [
+          "裸絞",
+          "RNC",
+          "リアネイキッドチョーク"
+        ],
         "en": [
           "RNC",
           "rear naked choke"
@@ -8009,7 +9073,9 @@
         ]
       },
       "aliases": [
+        "裸絞",
         "RNC",
+        "リアネイキッドチョーク",
         "rear naked choke",
         "리어 네이키드 초크",
         "mata-leão",
@@ -8037,9 +9103,15 @@
         "fr": "Guillotine"
       },
       "aliasesByLocale": {
+        "ja": [
+          "ギロチンチョーク",
+          "ハイエルボーギロチン"
+        ],
         "en": [
           "guillotine",
-          "guillotine choke"
+          "guillotine choke",
+          "high elbow guillotine",
+          "high-elbow guillotine"
         ],
         "ko": [
           "길로틴"
@@ -8057,8 +9129,12 @@
         ]
       },
       "aliases": [
+        "ギロチンチョーク",
+        "ハイエルボーギロチン",
         "guillotine",
         "guillotine choke",
+        "high elbow guillotine",
+        "high-elbow guillotine",
         "길로틴",
         "guilhotina",
         "guillotine estrangulación",
@@ -8509,6 +9585,8 @@
       "aliasesByLocale": {
         "ja": [
           "トライアングル",
+          "後ろ三角絞め",
+          "バックトライアングル",
           "三角"
         ],
         "en": [
@@ -8535,6 +9613,8 @@
       },
       "aliases": [
         "トライアングル",
+        "後ろ三角絞め",
+        "バックトライアングル",
         "三角",
         "triangle",
         "sankaku",
@@ -8953,6 +10033,11 @@
         "fr": "Croisé Étranglement"
       },
       "aliasesByLocale": {
+        "ja": [
+          "十字絞め",
+          "十字絞",
+          "クロスチョーク"
+        ],
         "en": [
           "cross choke",
           "cross collar choke",
@@ -8982,6 +10067,9 @@
         ]
       },
       "aliases": [
+        "十字絞め",
+        "十字絞",
+        "クロスチョーク",
         "cross choke",
         "cross collar choke",
         "cross choke double under",
@@ -9096,6 +10184,57 @@
       ]
     },
     {
+      "tagId": "act.sub.kata_ha_jime",
+      "category": "Submission",
+      "canonicalJa": "片羽絞め",
+      "canonicalEn": "Kata Ha Jime",
+      "related": [
+        "pos.top.back_control",
+        "pre.body.collar",
+        "pre.seatbelt"
+      ],
+      "labels": {
+        "ja": "片羽絞め",
+        "en": "Kata Ha Jime",
+        "ko": "카타하 지메",
+        "pt": "Kata Ha Jime",
+        "es": "Kata Ha Jime",
+        "fr": "Kata Ha Jime"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "片羽絞",
+          "カタハジメ"
+        ],
+        "en": [
+          "kata ha jime",
+          "katahajime",
+          "single wing choke"
+        ],
+        "ko": [
+          "카타하 지메"
+        ],
+        "pt": [
+          "Kata Ha Jime"
+        ],
+        "es": [
+          "Kata Ha Jime"
+        ],
+        "fr": [
+          "Kata Ha Jime"
+        ]
+      },
+      "aliases": [
+        "片羽絞",
+        "カタハジメ",
+        "kata ha jime",
+        "katahajime",
+        "single wing choke",
+        "카타하 지메",
+        "Kata Ha Jime"
+      ]
+    },
+    {
       "tagId": "act.sub.push_choke",
       "category": "Submission",
       "canonicalJa": "プッシュチョーク",
@@ -9164,7 +10303,10 @@
           "ezekiel choke"
         ],
         "ja": [
-          "エゼキエル"
+          "エゼキエル",
+          "袖車",
+          "袖車絞め",
+          "ソデグルマ"
         ],
         "ko": [
           "에제키엘 초크"
@@ -9185,10 +10327,60 @@
         "ezekiel",
         "ezekiel choke",
         "エゼキエル",
+        "袖車",
+        "袖車絞め",
+        "ソデグルマ",
         "에제키엘 초크",
         "estrangulamento ezekiel",
         "ezekiel estrangulación",
         "ezekiel étranglement"
+      ]
+    },
+    {
+      "tagId": "act.sub.short_choke",
+      "category": "Submission",
+      "canonicalJa": "ショートチョーク",
+      "canonicalEn": "Short Choke",
+      "related": [
+        "pos.top.mount",
+        "pre.body.collar",
+        "act.sub.collar_choke"
+      ],
+      "labels": {
+        "ja": "ショートチョーク",
+        "en": "Short Choke",
+        "ko": "쇼트 초크",
+        "pt": "Estrangulamento Short",
+        "es": "Short Estrangulación",
+        "fr": "Short Étranglement"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "ショートチョーク"
+        ],
+        "en": [
+          "short choke"
+        ],
+        "ko": [
+          "쇼트 초크"
+        ],
+        "pt": [
+          "Estrangulamento Short"
+        ],
+        "es": [
+          "Short Estrangulación"
+        ],
+        "fr": [
+          "Short Étranglement"
+        ]
+      },
+      "aliases": [
+        "ショートチョーク",
+        "short choke",
+        "쇼트 초크",
+        "Estrangulamento Short",
+        "Short Estrangulación",
+        "Short Étranglement"
       ]
     },
     {
@@ -9271,7 +10463,9 @@
           "bow and arrow choke (basic)"
         ],
         "ja": [
-          "ボウアンドアロー"
+          "ボウアンドアロー",
+          "送襟絞め",
+          "送襟絞"
         ],
         "ko": [
           "보우 앤 애로 초크"
@@ -9295,6 +10489,8 @@
         "bow & arrow choke",
         "bow and arrow choke (basic)",
         "ボウアンドアロー",
+        "送襟絞め",
+        "送襟絞",
         "보우 앤 애로 초크",
         "estrangulamento arco e flecha",
         "bow and arrow estrangulación",
@@ -10046,6 +11242,11 @@
         "fr": "Americana"
       },
       "aliasesByLocale": {
+        "ja": [
+          "腕固め",
+          "腕緘",
+          "ウデガラミ"
+        ],
         "en": [
           "americana",
           "ude garami",
@@ -10070,6 +11271,9 @@
         ]
       },
       "aliases": [
+        "腕固め",
+        "腕緘",
+        "ウデガラミ",
         "americana",
         "ude garami",
         "V1",
@@ -10583,8 +11787,13 @@
         "fr": "Elbow Escape"
       },
       "aliasesByLocale": {
+        "ja": [
+          "肘膝エスケープ",
+          "肘ひざエスケープ"
+        ],
         "en": [
-          "elbow escape"
+          "elbow escape",
+          "elbow knee escape"
         ],
         "ko": [
           "엘보 이스케이프"
@@ -10600,7 +11809,10 @@
         ]
       },
       "aliases": [
+        "肘膝エスケープ",
+        "肘ひざエスケープ",
         "elbow escape",
+        "elbow knee escape",
         "엘보 이스케이프",
         "escape de cotovelo"
       ],
@@ -11100,7 +12312,11 @@
         ],
         "ja": [
           "シングルレッグ",
-          "シングルレッグTD"
+          "シングルレッグTD",
+          "片脚タックル",
+          "片足タックル",
+          "片脚テイクダウン",
+          "片足テイクダウン"
         ],
         "ko": [
           "싱글 레그 테이크다운",
@@ -11126,6 +12342,10 @@
         "single leg",
         "シングルレッグ",
         "シングルレッグTD",
+        "片脚タックル",
+        "片足タックル",
+        "片脚テイクダウン",
+        "片足テイクダウン",
         "싱글 레그 테이크다운",
         "싱글 레그",
         "queda de uma perna",
@@ -11162,7 +12382,11 @@
         ],
         "ja": [
           "ダブルレッグ",
-          "ダブルレッグTD"
+          "ダブルレッグTD",
+          "両脚タックル",
+          "両足タックル",
+          "両脚テイクダウン",
+          "両足テイクダウン"
         ],
         "ko": [
           "더블 레그 테イク다운",
@@ -11188,6 +12412,10 @@
         "double leg",
         "ダブルレッグ",
         "ダブルレッグTD",
+        "両脚タックル",
+        "両足タックル",
+        "両脚テイクダウン",
+        "両足テイクダウン",
         "더블 레그 테イク다운",
         "더블 레그",
         "queda de duas pernas",
@@ -11263,12 +12491,16 @@
         "fr": "Osoto Gari"
       },
       "aliasesByLocale": {
+        "ja": [
+          "大外刈"
+        ],
         "en": [
           "osoto gari",
           "o-soto gari"
         ]
       },
       "aliases": [
+        "大外刈",
         "osoto gari",
         "o-soto gari"
       ],
@@ -11395,6 +12627,59 @@
       "aliases": [
         "uchi mata",
         "uchi-mata"
+      ],
+      "approachCategory": "other",
+      "perspective": "top"
+    },
+    {
+      "tagId": "act.wrestling.tai_otoshi",
+      "category": "Action",
+      "canonicalJa": "体落とし",
+      "canonicalEn": "Tai Otoshi",
+      "related": [
+        "pos.phase.clinch",
+        "pre.off_balance",
+        "pre.inside_position"
+      ],
+      "labels": {
+        "ja": "体落とし",
+        "en": "Tai Otoshi",
+        "ko": "타이 오토시",
+        "pt": "Tai Otoshi",
+        "es": "Tai Otoshi",
+        "fr": "Tai Otoshi"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "体落",
+          "体落とし込み"
+        ],
+        "en": [
+          "tai otoshi",
+          "tai-otoshi",
+          "body drop"
+        ],
+        "ko": [
+          "타이 오토시"
+        ],
+        "pt": [
+          "Tai Otoshi"
+        ],
+        "es": [
+          "Tai Otoshi"
+        ],
+        "fr": [
+          "Tai Otoshi"
+        ]
+      },
+      "aliases": [
+        "体落",
+        "体落とし込み",
+        "tai otoshi",
+        "tai-otoshi",
+        "body drop",
+        "타이 오토시",
+        "Tai Otoshi"
       ],
       "approachCategory": "other",
       "perspective": "top"
@@ -11554,6 +12839,57 @@
         "arrastre de brazo",
         "traînée de bras",
         "سحب الذراع"
+      ],
+      "approachCategory": "other",
+      "perspective": "other"
+    },
+    {
+      "tagId": "act.wrestling.collar_drag",
+      "category": "Action",
+      "canonicalJa": "カラードラッグ",
+      "canonicalEn": "Collar Drag",
+      "related": [
+        "pre.body.collar",
+        "act.transition.take_back",
+        "act.wrestling.arm_drag"
+      ],
+      "labels": {
+        "ja": "カラードラッグ",
+        "en": "Collar Drag",
+        "ko": "칼라 드래그",
+        "pt": "Arrasto de Gola",
+        "es": "Arrastre de Cuello",
+        "fr": "Traînée de Col"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "襟ドラッグ",
+          "カラードラッグ"
+        ],
+        "en": [
+          "collar drag"
+        ],
+        "ko": [
+          "칼라 드래그"
+        ],
+        "pt": [
+          "arrasto de gola"
+        ],
+        "es": [
+          "arrastre de cuello"
+        ],
+        "fr": [
+          "traînée de col"
+        ]
+      },
+      "aliases": [
+        "襟ドラッグ",
+        "カラードラッグ",
+        "collar drag",
+        "칼라 드래그",
+        "arrasto de gola",
+        "arrastre de cuello",
+        "traînée de col"
       ],
       "approachCategory": "other",
       "perspective": "other"
@@ -12049,6 +13385,11 @@
         "fr": "Arm Projection"
       },
       "aliasesByLocale": {
+        "ja": [
+          "背負投げ",
+          "背負投",
+          "背負い投げ"
+        ],
         "en": [
           "arm throw",
           "seoi nage"
@@ -12071,6 +13412,9 @@
         ]
       },
       "aliases": [
+        "背負投げ",
+        "背負投",
+        "背負い投げ",
         "arm throw",
         "seoi nage",
         "암 스로우",
@@ -12536,8 +13880,17 @@
         "fr": "Ukemi"
       },
       "aliasesByLocale": {
+        "ja": [
+          "受身",
+          "後ろ受け身",
+          "後ろ受身",
+          "前受け身",
+          "前受身"
+        ],
         "en": [
-          "ukemi"
+          "ukemi",
+          "back breakfall",
+          "back ukemi"
         ],
         "ko": [
           "우케미"
@@ -12553,7 +13906,14 @@
         ]
       },
       "aliases": [
+        "受身",
+        "後ろ受け身",
+        "後ろ受身",
+        "前受け身",
+        "前受身",
         "ukemi",
+        "back breakfall",
+        "back ukemi",
         "우케미"
       ],
       "approachCategory": "other",
@@ -18080,6 +19440,9 @@
         "fr": "Waiter Position"
       },
       "aliasesByLocale": {
+        "ja": [
+          "ウェイター"
+        ],
         "en": [
           "waiter",
           "waiter position",
@@ -18104,6 +19467,7 @@
         ]
       },
       "aliases": [
+        "ウェイター",
         "waiter",
         "waiter position",
         "waiter guard",
