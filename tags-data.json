@@ -1,5 +1,5 @@
 {
-  "version": "dict_v1.2.65",
+  "version": "dict_v1.2.66",
   "tags": [
     {
       "tagId": "pos.phase.standing",
@@ -20324,6 +20324,14 @@
         "es": "Cuello Frente",
         "fr": "Col Devant"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "前襟"
+        ]
+      },
+      "aliases": [
+        "前襟"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "collar",
@@ -20346,6 +20354,14 @@
         "es": "Cuello Espalda",
         "fr": "Col Dos"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "奥襟"
+        ]
+      },
+      "aliases": [
+        "奥襟"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "collar",
@@ -20372,6 +20388,14 @@
         "es": "Cuello Bajo",
         "fr": "Col Bas"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "下襟"
+        ]
+      },
+      "aliases": [
+        "下襟"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "collar",
@@ -20430,6 +20454,14 @@
         "es": "Rodilla",
         "fr": "Genou"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "膝"
+        ]
+      },
+      "aliases": [
+        "膝"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "knee",
@@ -20455,6 +20487,14 @@
         "es": "Rodilla Lateral",
         "fr": "Genou Côté"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "膝横"
+        ]
+      },
+      "aliases": [
+        "膝横"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "knee",
@@ -20520,6 +20560,14 @@
         "es": "Debajo Rodilla",
         "fr": "Dessous Genou"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "膝下"
+        ]
+      },
+      "aliases": [
+        "膝下"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "knee",
@@ -20568,6 +20616,16 @@
         "es": "Tobillo Interno",
         "fr": "Cheville Intérieur"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "内くるぶし",
+          "足首内側"
+        ]
+      },
+      "aliases": [
+        "内くるぶし",
+        "足首内側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
@@ -20592,6 +20650,16 @@
         "es": "Tobillo Externo",
         "fr": "Cheville Extérieur"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "外くるぶし",
+          "足首外側"
+        ]
+      },
+      "aliases": [
+        "外くるぶし",
+        "足首外側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
@@ -20648,6 +20716,16 @@
         "es": "Cinturón Atrás",
         "fr": "Ceinture Arrière"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "帯後",
+          "帯後ろ"
+        ]
+      },
+      "aliases": [
+        "帯後",
+        "帯後ろ"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "waist",
@@ -20672,6 +20750,14 @@
         "es": "Cinturón Lado",
         "fr": "Ceinture Côté"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "帯横"
+        ]
+      },
+      "aliases": [
+        "帯横"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "waist",
@@ -20698,11 +20784,13 @@
       },
       "aliasesByLocale": {
         "ja": [
-          "腰"
+          "腰",
+          "骨盤"
         ]
       },
       "aliases": [
-        "腰"
+        "腰",
+        "骨盤"
       ],
       "approachCategory": "other",
       "perspective": "other",
@@ -20766,6 +20854,14 @@
         "es": "Bajo Pantalón",
         "fr": "Bas Pantalon"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "裾"
+        ]
+      },
+      "aliases": [
+        "裾"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
@@ -20790,10 +20886,20 @@
         "es": "Pants Espalda",
         "fr": "Pants Dos"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "ズボン後ろ",
+          "パンツの後ろ"
+        ]
+      },
+      "aliases": [
+        "ズボン後ろ",
+        "パンツの後ろ"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "waist",
-      "bodyRegionOrder": 7
+      "bodyRegionOrder": 8
     },
     {
       "tagId": "pre.body.pocket",
@@ -20814,10 +20920,18 @@
         "es": "Bolsillo",
         "fr": "Poche"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "紐通し穴"
+        ]
+      },
+      "aliases": [
+        "紐通し穴"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "waist",
-      "bodyRegionOrder": 6
+      "bodyRegionOrder": 7
     },
     {
       "tagId": "pre.body.arm",
@@ -20838,6 +20952,14 @@
         "es": "Brazo",
         "fr": "Bras"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "腕"
+        ]
+      },
+      "aliases": [
+        "腕"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -20862,6 +20984,16 @@
         "es": "Parte Interna Brazo",
         "fr": "Partie Intérieure Bras"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "上腕内側",
+          "二の腕内側"
+        ]
+      },
+      "aliases": [
+        "上腕内側",
+        "二の腕内側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -20886,6 +21018,16 @@
         "es": "Parte Externa Brazo",
         "fr": "Partie Extérieure Bras"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "上腕外側",
+          "二の腕"
+        ]
+      },
+      "aliases": [
+        "上腕外側",
+        "二の腕"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -20909,6 +21051,14 @@
         "es": "Codo",
         "fr": "Coude"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "肘"
+        ]
+      },
+      "aliases": [
+        "肘"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -20933,6 +21083,16 @@
         "es": "Parte Atrás Codo",
         "fr": "Arrière Coude"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "肘内側",
+          "肘裏"
+        ]
+      },
+      "aliases": [
+        "肘内側",
+        "肘裏"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -20957,6 +21117,14 @@
         "es": "Codo Lateral",
         "fr": "Coude Côté"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "肘横"
+        ]
+      },
+      "aliases": [
+        "肘横"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -20981,6 +21149,14 @@
         "es": "Antebrazo Interno",
         "fr": "Avant-bras Intérieur"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "前腕内側"
+        ]
+      },
+      "aliases": [
+        "前腕内側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -21005,6 +21181,14 @@
         "es": "Antebrazo Externo",
         "fr": "Avant-bras Extérieur"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "前腕外側"
+        ]
+      },
+      "aliases": [
+        "前腕外側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -21029,6 +21213,14 @@
         "es": "Filo Antebrazo",
         "fr": "Lame Avant-bras"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "前腕ブレード"
+        ]
+      },
+      "aliases": [
+        "前腕ブレード"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "elbow",
@@ -21053,10 +21245,18 @@
         "es": "Pecho",
         "fr": "Poitrine"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "胸"
+        ]
+      },
+      "aliases": [
+        "胸"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "torso",
-      "bodyRegionOrder": 1
+      "bodyRegionOrder": 2
     },
     {
       "tagId": "pre.body.shoulder",
@@ -21077,10 +21277,73 @@
         "es": "Hombro",
         "fr": "Épaule"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "肩"
+        ]
+      },
+      "aliases": [
+        "肩"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "torso",
       "bodyRegionOrder": 0
+    },
+    {
+      "tagId": "pre.body.clavicle",
+      "category": "Prerequisite",
+      "canonicalJa": "鎖骨",
+      "canonicalEn": "Clavicle",
+      "related": [
+        "pre.body.shoulder",
+        "pre.body.neck",
+        "pre.body.chest",
+        "pre.pressure"
+      ],
+      "labels": {
+        "ja": "鎖骨",
+        "en": "Clavicle",
+        "ko": "쇄골",
+        "pt": "Clavícula",
+        "es": "Clavícula",
+        "fr": "Clavicule"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "さこつ"
+        ],
+        "en": [
+          "clavicle",
+          "collarbone",
+          "collar bone"
+        ],
+        "ko": [
+          "쇄골"
+        ],
+        "pt": [
+          "clavícula"
+        ],
+        "es": [
+          "clavícula"
+        ],
+        "fr": [
+          "clavicule"
+        ]
+      },
+      "aliases": [
+        "さこつ",
+        "clavicle",
+        "collarbone",
+        "collar bone",
+        "쇄골",
+        "clavícula",
+        "clavicule"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "torso",
+      "bodyRegionOrder": 1
     },
     {
       "tagId": "pre.body.sternum",
@@ -21101,10 +21364,20 @@
         "es": "Esternón",
         "fr": "Sternum"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "みぞおち",
+          "鳩尾"
+        ]
+      },
+      "aliases": [
+        "みぞおち",
+        "鳩尾"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "torso",
-      "bodyRegionOrder": 3
+      "bodyRegionOrder": 5
     },
     {
       "tagId": "pre.body.armpit",
@@ -21138,7 +21411,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "torso",
-      "bodyRegionOrder": 4
+      "bodyRegionOrder": 6
     },
     {
       "tagId": "pre.body.back",
@@ -21170,7 +21443,68 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "torso",
-      "bodyRegionOrder": 2
+      "bodyRegionOrder": 3
+    },
+    {
+      "tagId": "pre.body.scapula",
+      "category": "Prerequisite",
+      "canonicalJa": "肩甲骨",
+      "canonicalEn": "Scapula",
+      "related": [
+        "pre.body.back",
+        "pre.body.shoulder",
+        "act.sub.kimura",
+        "pos.top.back_control"
+      ],
+      "labels": {
+        "ja": "肩甲骨",
+        "en": "Scapula",
+        "ko": "견갑골",
+        "pt": "Escápula",
+        "es": "Escápula",
+        "fr": "Omoplate"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "けんこうこつ",
+          "肩甲"
+        ],
+        "en": [
+          "scapula",
+          "shoulder blade",
+          "shoulder blades"
+        ],
+        "ko": [
+          "견갑골"
+        ],
+        "pt": [
+          "escápula",
+          "omoplata"
+        ],
+        "es": [
+          "escápula",
+          "omóplato"
+        ],
+        "fr": [
+          "omoplate"
+        ]
+      },
+      "aliases": [
+        "けんこうこつ",
+        "肩甲",
+        "scapula",
+        "shoulder blade",
+        "shoulder blades",
+        "견갑골",
+        "escápula",
+        "omoplata",
+        "omóplato",
+        "omoplate"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "torso",
+      "bodyRegionOrder": 4
     },
     {
       "tagId": "pre.body.belly",
@@ -21191,10 +21525,20 @@
         "es": "Barriga",
         "fr": "Ventre"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "腹",
+          "お腹"
+        ]
+      },
+      "aliases": [
+        "腹",
+        "お腹"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "torso",
-      "bodyRegionOrder": 5
+      "bodyRegionOrder": 7
     },
     {
       "tagId": "pre.body.side_ribs",
@@ -21216,10 +21560,20 @@
         "es": "Costillas Laterales",
         "fr": "Côtes Latérales"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "脇腹",
+          "肋骨"
+        ]
+      },
+      "aliases": [
+        "脇腹",
+        "肋骨"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "torso",
-      "bodyRegionOrder": 6
+      "bodyRegionOrder": 8
     },
     {
       "tagId": "pre.body.wrist",
@@ -21273,6 +21627,16 @@
         "es": "Lado Pulgar Mano",
         "fr": "Côté Pouce Main"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "手の親指側",
+          "親指側"
+        ]
+      },
+      "aliases": [
+        "手の親指側",
+        "親指側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "hand_below",
@@ -21298,6 +21662,16 @@
         "es": "Lado Meñique Mano",
         "fr": "Côté Auriculaire Main"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "手の小指側",
+          "小指側"
+        ]
+      },
+      "aliases": [
+        "手の小指側",
+        "小指側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "hand_below",
@@ -21322,6 +21696,16 @@
         "es": "Palma",
         "fr": "Paume"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "掌",
+          "てのひら"
+        ]
+      },
+      "aliases": [
+        "掌",
+        "てのひら"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "hand_below",
@@ -21347,11 +21731,13 @@
       },
       "aliasesByLocale": {
         "ja": [
-          "てのこう"
+          "てのこう",
+          "手の甲"
         ]
       },
       "aliases": [
-        "てのこう"
+        "てのこう",
+        "手の甲"
       ],
       "approachCategory": "other",
       "perspective": "other",
@@ -21378,6 +21764,14 @@
         "es": "Puño",
         "fr": "Poing"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "拳"
+        ]
+      },
+      "aliases": [
+        "拳"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "hand_below",
@@ -21468,7 +21862,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "face_head",
-      "bodyRegionOrder": 1
+      "bodyRegionOrder": 3
     },
     {
       "tagId": "pre.body.forehead",
@@ -21489,10 +21883,74 @@
         "es": "Frente",
         "fr": "Front"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "額"
+        ]
+      },
+      "aliases": [
+        "額"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "face_head",
-      "bodyRegionOrder": 6
+      "bodyRegionOrder": 8
+    },
+    {
+      "tagId": "pre.body.crown",
+      "category": "Prerequisite",
+      "canonicalJa": "頭頂部",
+      "canonicalEn": "Crown of Head",
+      "related": [
+        "pre.body.forehead",
+        "pre.body.back_of_head",
+        "pre.head_position",
+        "act.wrestling.snapdown"
+      ],
+      "labels": {
+        "ja": "頭頂部",
+        "en": "Crown of Head",
+        "ko": "정수리",
+        "pt": "Topo da Cabeça",
+        "es": "Coronilla",
+        "fr": "Sommet de la Tête"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "頭頂"
+        ],
+        "en": [
+          "crown",
+          "top of head",
+          "crown of head"
+        ],
+        "ko": [
+          "정수리"
+        ],
+        "pt": [
+          "topo da cabeça"
+        ],
+        "es": [
+          "coronilla"
+        ],
+        "fr": [
+          "sommet de la tête"
+        ]
+      },
+      "aliases": [
+        "頭頂",
+        "crown",
+        "top of head",
+        "crown of head",
+        "정수리",
+        "topo da cabeça",
+        "coronilla",
+        "sommet de la tête"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "face_head",
+      "bodyRegionOrder": 9
     },
     {
       "tagId": "pre.body.philtrum",
@@ -21517,7 +21975,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "face_head",
-      "bodyRegionOrder": 7
+      "bodyRegionOrder": 10
     },
     {
       "tagId": "pre.body.back_of_head",
@@ -21549,7 +22007,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "face_head",
-      "bodyRegionOrder": 5
+      "bodyRegionOrder": 7
     },
     {
       "tagId": "pre.body.ear",
@@ -21570,10 +22028,18 @@
         "es": "Oreja",
         "fr": "Oreille"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "耳"
+        ]
+      },
+      "aliases": [
+        "耳"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "face_head",
-      "bodyRegionOrder": 4
+      "bodyRegionOrder": 6
     },
     {
       "tagId": "pre.body.cheek",
@@ -21594,10 +22060,18 @@
         "es": "Mejilla",
         "fr": "Joue"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "頬"
+        ]
+      },
+      "aliases": [
+        "頬"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "face_head",
-      "bodyRegionOrder": 3
+      "bodyRegionOrder": 5
     },
     {
       "tagId": "pre.body.chin",
@@ -21618,10 +22092,18 @@
         "es": "Barbilla",
         "fr": "Menton"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "顎"
+        ]
+      },
+      "aliases": [
+        "顎"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "face_head",
-      "bodyRegionOrder": 2
+      "bodyRegionOrder": 4
     },
     {
       "tagId": "pre.body.neck",
@@ -21632,7 +22114,9 @@
         "act.sub.guillotine",
         "act.sub.rnc",
         "pre.chin_control",
-        "pos.top.back_control"
+        "pos.top.back_control",
+        "pre.body.throat",
+        "pre.body.nape"
       ],
       "labels": {
         "ja": "くび",
@@ -21656,6 +22140,114 @@
       "bodyRegionOrder": 0
     },
     {
+      "tagId": "pre.body.throat",
+      "category": "Prerequisite",
+      "canonicalJa": "のど",
+      "canonicalEn": "Throat",
+      "related": [
+        "pre.body.neck",
+        "act.sub.guillotine",
+        "act.sub.rnc",
+        "pre.chin_control"
+      ],
+      "labels": {
+        "ja": "のど",
+        "en": "Throat",
+        "ko": "멱",
+        "pt": "Garganta",
+        "es": "Garganta",
+        "fr": "Gorge"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "喉",
+          "のど"
+        ],
+        "en": [
+          "throat"
+        ],
+        "ko": [
+          "멱",
+          "목구멍"
+        ],
+        "pt": [
+          "garganta"
+        ],
+        "es": [
+          "garganta"
+        ],
+        "fr": [
+          "gorge"
+        ]
+      },
+      "aliases": [
+        "喉",
+        "のど",
+        "throat",
+        "멱",
+        "목구멍",
+        "garganta",
+        "gorge"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "face_head",
+      "bodyRegionOrder": 1
+    },
+    {
+      "tagId": "pre.body.nape",
+      "category": "Prerequisite",
+      "canonicalJa": "うなじ",
+      "canonicalEn": "Nape",
+      "related": [
+        "pre.body.neck",
+        "pre.body.back_of_head",
+        "act.sub.rnc",
+        "pos.top.back_control"
+      ],
+      "labels": {
+        "ja": "うなじ",
+        "en": "Nape",
+        "ko": "목덜미",
+        "pt": "Nuca",
+        "es": "Nuca",
+        "fr": "Nuque"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "うなじ"
+        ],
+        "en": [
+          "nape",
+          "nape of the neck"
+        ],
+        "ko": [
+          "목덜미"
+        ],
+        "pt": [
+          "nuca"
+        ],
+        "es": [
+          "nuca"
+        ],
+        "fr": [
+          "nuque"
+        ]
+      },
+      "aliases": [
+        "うなじ",
+        "nape",
+        "nape of the neck",
+        "목덜미",
+        "nuca",
+        "nuque"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "face_head",
+      "bodyRegionOrder": 2
+    },
+    {
       "tagId": "pre.body.shin",
       "category": "Prerequisite",
       "canonicalJa": "すね",
@@ -21674,6 +22266,14 @@
         "es": "Espinilla",
         "fr": "Tibia"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "脛"
+        ]
+      },
+      "aliases": [
+        "脛"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21698,6 +22298,14 @@
         "es": "Gemelo",
         "fr": "Mollet"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "脹脛"
+        ]
+      },
+      "aliases": [
+        "脹脛"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21722,6 +22330,14 @@
         "es": "Una Pierna",
         "fr": "Une Jambe"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "片脚"
+        ]
+      },
+      "aliases": [
+        "片脚"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21746,6 +22362,14 @@
         "es": "Ambas Piernas",
         "fr": "Deux Jambes"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "両脚"
+        ]
+      },
+      "aliases": [
+        "両脚"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21770,6 +22394,18 @@
         "es": "Frente del Muslo",
         "fr": "Avant Cuisse"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "太ももの前",
+          "太もも前",
+          "太もも"
+        ]
+      },
+      "aliases": [
+        "太ももの前",
+        "太もも前",
+        "太もも"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21794,6 +22430,18 @@
         "es": "Parte Atrás Muslo",
         "fr": "Arrière Cuisse"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "太ももの裏",
+          "太もも裏",
+          "太もも"
+        ]
+      },
+      "aliases": [
+        "太ももの裏",
+        "太もも裏",
+        "太もも"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21818,6 +22466,16 @@
         "es": "Lado del Muslo",
         "fr": "Côté Cuisse"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "内腿",
+          "太もも"
+        ]
+      },
+      "aliases": [
+        "内腿",
+        "太もも"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21844,6 +22502,16 @@
         "es": "Muslo Externo",
         "fr": "Cuisse Externe"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "外腿",
+          "太もも"
+        ]
+      },
+      "aliases": [
+        "外腿",
+        "太もも"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "lower_body",
@@ -21929,7 +22597,7 @@
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "waist",
-      "bodyRegionOrder": 8
+      "bodyRegionOrder": 9
     },
     {
       "tagId": "pre.body.groin",
@@ -21952,16 +22620,74 @@
       },
       "aliasesByLocale": {
         "ja": [
-          "鼠蹊部"
+          "鼠蹊部",
+          "鼠径",
+          "股"
         ]
       },
       "aliases": [
-        "鼠蹊部"
+        "鼠蹊部",
+        "鼠径",
+        "股"
       ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "waist",
       "bodyRegionOrder": 5
+    },
+    {
+      "tagId": "pre.body.hip_joint",
+      "category": "Prerequisite",
+      "canonicalJa": "股関節",
+      "canonicalEn": "Hip Joint",
+      "related": [
+        "pre.body.waist",
+        "pre.body.groin",
+        "pre.body.hip_buttock",
+        "pre.hip_control"
+      ],
+      "labels": {
+        "ja": "股関節",
+        "en": "Hip Joint",
+        "ko": "고관절",
+        "pt": "Articulação do Quadril",
+        "es": "Articulación de la Cadera",
+        "fr": "Articulation de la Hanche"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "こかんせつ"
+        ],
+        "en": [
+          "hip joint",
+          "hip joints"
+        ],
+        "ko": [
+          "고관절"
+        ],
+        "pt": [
+          "articulação do quadril"
+        ],
+        "es": [
+          "articulación de la cadera"
+        ],
+        "fr": [
+          "articulation de la hanche"
+        ]
+      },
+      "aliases": [
+        "こかんせつ",
+        "hip joint",
+        "hip joints",
+        "고관절",
+        "articulação do quadril",
+        "articulación de la cadera",
+        "articulation de la hanche"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "waist",
+      "bodyRegionOrder": 6
     },
     {
       "tagId": "pre.body.above_knee",
@@ -22014,6 +22740,14 @@
         "es": "Empeine",
         "fr": "Cou-de-pied"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "足の甲"
+        ]
+      },
+      "aliases": [
+        "足の甲"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
@@ -22038,6 +22772,16 @@
         "es": "Planta del Pie",
         "fr": "Plante du Pied"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "足裏",
+          "土踏まず"
+        ]
+      },
+      "aliases": [
+        "足裏",
+        "土踏まず"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
@@ -22062,6 +22806,14 @@
         "es": "Talón",
         "fr": "Talon"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "踵"
+        ]
+      },
+      "aliases": [
+        "踵"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
@@ -22087,6 +22839,16 @@
         "es": "Lado Pulgar Pie",
         "fr": "Côté Pouce Pied"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "足の親指側",
+          "親指側"
+        ]
+      },
+      "aliases": [
+        "足の親指側",
+        "親指側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
@@ -22112,10 +22874,130 @@
         "es": "Lado Meñique Pie",
         "fr": "Côté Auriculaire Pied"
       },
+      "aliasesByLocale": {
+        "ja": [
+          "足の小指側",
+          "小指側"
+        ]
+      },
+      "aliases": [
+        "足の小指側",
+        "小指側"
+      ],
       "approachCategory": "other",
       "perspective": "other",
       "bodyRegion": "ankle",
       "bodyRegionOrder": 8
+    },
+    {
+      "tagId": "pre.body.toes",
+      "category": "Prerequisite",
+      "canonicalJa": "つま先",
+      "canonicalEn": "Toes",
+      "related": [
+        "pre.body.foot_thumb_side",
+        "pre.body.foot_pinky_side",
+        "pre.body.sole",
+        "pre.body.ankle"
+      ],
+      "labels": {
+        "ja": "つま先",
+        "en": "Toes",
+        "ko": "발가락",
+        "pt": "Dedos do Pé",
+        "es": "Dedos del Pie",
+        "fr": "Orteils"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "足指"
+        ],
+        "en": [
+          "toes",
+          "toe"
+        ],
+        "ko": [
+          "발가락"
+        ],
+        "pt": [
+          "dedos do pé"
+        ],
+        "es": [
+          "dedos del pie"
+        ],
+        "fr": [
+          "orteils"
+        ]
+      },
+      "aliases": [
+        "足指",
+        "toes",
+        "toe",
+        "발가락",
+        "dedos do pé",
+        "dedos del pie",
+        "orteils"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "ankle",
+      "bodyRegionOrder": 9
+    },
+    {
+      "tagId": "pre.body.achilles",
+      "category": "Prerequisite",
+      "canonicalJa": "アキレス腱",
+      "canonicalEn": "Achilles Tendon",
+      "related": [
+        "pre.body.heel",
+        "pre.body.ankle",
+        "act.sub.ankle_lock",
+        "pre.heel_exposure_control"
+      ],
+      "labels": {
+        "ja": "アキレス腱",
+        "en": "Achilles Tendon",
+        "ko": "아킬레스건",
+        "pt": "Tendão de Aquiles",
+        "es": "Tendón de Aquiles",
+        "fr": "Tendon d'Achille"
+      },
+      "aliasesByLocale": {
+        "ja": [
+          "アキレス",
+          "アキレスけん"
+        ],
+        "en": [
+          "achilles",
+          "achilles tendon"
+        ],
+        "ko": [
+          "아킬레스건"
+        ],
+        "pt": [
+          "tendão de aquiles"
+        ],
+        "es": [
+          "tendón de aquiles"
+        ],
+        "fr": [
+          "tendon d'achille"
+        ]
+      },
+      "aliases": [
+        "アキレス",
+        "アキレスけん",
+        "achilles",
+        "achilles tendon",
+        "아킬레스건",
+        "tendão de aquiles",
+        "tendón de aquiles",
+        "tendon d'achille"
+      ],
+      "approachCategory": "other",
+      "perspective": "other",
+      "bodyRegion": "ankle",
+      "bodyRegionOrder": 10
     },
     {
       "tagId": "pre.grip.standard",
