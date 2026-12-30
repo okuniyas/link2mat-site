@@ -1,5 +1,5 @@
 {
-  "version": "11",
+  "version": "12",
   "locales": {
     "ja": {
       "replacements": [
@@ -452,6 +452,11 @@
           "from": "広報",
           "to": "後方",
           "id": "kouhou-2026-12-09"
+        },
+        {
+          "from": "工房",
+          "to": "攻防",
+          "id": "koubou-2026-12-30"
         },
         {
           "from": "腰に振ったし",
