@@ -1,5 +1,5 @@
 {
-  "version": "dict_v1.2.66",
+  "version": "dict_v1.2.67",
   "tags": [
     {
       "tagId": "pos.phase.standing",
@@ -4085,7 +4085,7 @@
     },
     {
       "tagId": "act.guard.sweep",
-      "category": "Action",
+      "category": "Scenario",
       "canonicalJa": "スイープ",
       "canonicalEn": "Sweep",
       "related": [
